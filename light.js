@@ -53,7 +53,7 @@ for(const [original,release] of window.binReleases){
  if(!work)continue;
  Object.assign(work,release);
  posters[release.url]=release.cover;
- binPicks.push(work)
+ if(release.label)binPicks.push(work)
 }
 const allFor=k=>library.filter(w=>w.project===k);
 const feature={
@@ -177,7 +177,7 @@ function showProject(key){
  }
  hero.append(v,copy,still);
  const films=node('section','');films.className='films';
- const labels=key==='gaohan'?['煎鱼的 12 个细节','给 92 岁的师傅做小笼包','用边角料做 XO 酱']:['深读《孙子兵法》','泰戈尔《飞鸟集》','去云南寻找爱情'];
+ const labels=key==='gaohan'?['煎鱼的 12 个细节','给 92 岁的师傅做小笼包','用边角料做 XO 酱']:binPicks.map(w=>w.label);
  feature[key].forEach((w,n)=>{
   const a=link(w);a.className='watch';
   const art=node('div','');art.className='still';
