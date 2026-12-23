@@ -1,0 +1,6 @@
+/* Keep close icons centered independently of the surrounding font. */
+:is(#close,#xt-close,#film-close,#image-close,#close-image){position:relative!important;display:inline-grid!important;place-items:center!important;box-sizing:border-box!important;min-width:44px!important;min-height:44px!important;padding:0!important;line-height:1!important;font-size:0!important;flex-shrink:0}
+:is(#close,#xt-close,#film-close,#image-close,#close-image)::before,:is(#close,#xt-close,#film-close,#image-close,#close-image)::after{content:"";position:absolute;left:50%;top:50%;width:16px;height:2px;background:currentColor;transform:translate(-50%,-50%) rotate(45deg);pointer-events:none}
+:is(#close,#xt-close,#film-close,#image-close,#close-image)::after{transform:translate(-50%,-50%) rotate(-45deg)}
+
+:is(#film-close,#image-close,#close-image){position:sticky!important}

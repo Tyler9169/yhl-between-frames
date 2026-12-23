@@ -1,0 +1,6392 @@
+行缘大姑婆 · 星图可见页面记录
+采集日期：2026-10-14
+
+## 创作能力 · 播放量
+口径：平台固定：最新15条，全部视频，未排除营销流量
+
+- tablist:
+  - tab "达人概览":
+    - generic: 达人概览
+  - tab "商业能力":
+    - generic: 商业能力
+  - tab "创作能力" [selected]:
+    - generic: 创作能力
+  - tab "履约能力":
+    - generic: 履约能力
+  - tab "连接用户":
+    - generic: 连接用户
+- tabpanel "创作能力"
+- heading "最新15个视频表现柱状图" [level=3]
+- group "checkbox-group":
+  - checkbox "排除营销流量"
+  - generic: 排除营销流量
+- group "checkbox-group":
+  - checkbox "全部" [checked]:
+    - checkbox "全部" [checked]
+    - generic: 全部
+  - checkbox "个人视频":
+    - checkbox "个人视频"
+    - generic: 个人视频
+  - checkbox "星图视频":
+    - checkbox "星图视频"
+    - generic: 星图视频
+- generic: 播放量
+- generic: 点赞量
+- generic: 评论量
+- generic: 转发量
+- generic: 结果概览
+- generic: 最新15个视频中最低播放量
+- generic: 86.1w
+- generic: 最高播放量
+- generic: 783.8w
+- generic: 播放量均值为
+- generic: 329.2w
+- generic: 个人视频
+- generic: 星图视频
+- paragraph: 均值329.2w
+- heading "全部视频" [level=3]
+- group "checkbox-group":
+  - checkbox "全部" [checked]:
+    - checkbox "全部" [checked]
+    - generic: 全部
+  - checkbox "个人视频":
+    - checkbox "个人视频"
+    - generic: 个人视频
+  - checkbox "星图视频":
+    - checkbox "星图视频"
+    - generic: 星图视频
+- textbox "请输入关键词搜索"
+- textbox
+- textbox "开始日期"
+- generic: ~
+- textbox "结束日期"
+- generic: 全部 (59)
+- generic: 穷游旅行 (10)
+- generic: 海外旅行 (6)
+- generic: 国内旅行 (5)
+- generic: 海外城市旅行 (3)
+- generic: 出行准备 (2)
+- generic: 地方美食 (2)
+- generic: 异国旅行 (2)
+- generic: 泰国旅行 (2)
+- generic: 美食探索 (2)
+- generic: 环球旅行 (1)
+- generic: 其他 (40)
+- button "展开":
+  - generic: 展开
+- generic: 视频找不到了~
+- generic: 播放量
+- generic: "-"
+- generic: 点赞量
+- generic: "-"
+- generic: 评论量
+- generic: "-"
+- generic: "瑞士7k拿下😡这次你一定要学会！装到！ #交换100个旅途故事 #长长长假期旅行慢游 #交换世界计划 #挑战极限预算去旅行 #真实生活分享计划"
+- generic: 播放量
+- generic: 371.7w
+- generic: 点赞量
+- generic: 14.1w
+- generic: 评论量
+- generic: 4,439
+- generic: "听说大家的ip已经遍布全世界了！ 🤣都在哪？快晒一下！#交换100个旅途故事 #长长长假期旅行慢游 #交换世界计划 #国庆给生活放个长假 #全世界都知道中国人放假了"
+- generic: 播放量
+- generic: 473.1w
+- generic: 点赞量
+- generic: 9.5w
+- generic: 评论量
+- generic: 1.4w
+- generic: "3.5k拿下大兴安岭追秋！😡 有的是法子！#旅游出行逛名创#名创优品#名创新5A景区 #交换世界计划"
+- generic: 播放量
+- generic: 777.6w
+- generic: 点赞量
+- generic: 21.7w
+- generic: 评论量
+- generic: 7,777
+- generic: "适合躺平酒店便宜的免签海岛！3k攻略！ 😡普吉岛来啦！收好啦！#交换世界计划 #交换100个旅途故事 #挑战极限预算去旅行 #真实生活分享计划 #普吉岛"
+- generic: 泰国海岛游
+- generic: 泰国旅行
+- generic: 穷游旅行
+- generic: 播放量
+- generic: 547.1w
+- generic: 点赞量
+- generic: 15.8w
+- generic: 评论量
+- generic: 5,364
+- generic: "今年大兴安岭秋景好贵！但老师有的是办法！ 😡3.5k拿下啦！有没有要看攻略的！#跟着课本看秋日风光 #交换世界计划 #交换100个旅途故事 #大兴安岭的秋天 #真实生活分享计划"
+- generic: 播放量
+- generic: 430.3w
+- generic: 点赞量
+- generic: 15.8w
+- generic: 评论量
+- generic: 3,217
+- generic: "一线城市0元合集！最适合节假日的地方？ 😡毕竟溢价不高啊！#交换世界计划 #交换100个旅途故事 #真实生活分享计划 #挑战极限预算去旅行 #北上广深"
+- generic: 播放量
+- generic: 173.1w
+- generic: 点赞量
+- generic: 7.3w
+- generic: 评论量
+- generic: 1,138
+- generic: 视频找不到了~
+- generic: 异域风情
+- generic: 个人成长
+- generic: 播放量
+- generic: "-"
+- generic: 点赞量
+- generic: "-"
+- generic: 评论量
+- generic: "-"
+- button "" [disabled]:
+  - generic: 
+- list:
+  - listitem: "1"
+  - listitem: "2"
+  - listitem: "3"
+  - listitem: "4"
+  - listitem: ...
+  - listitem: "8"
+- button "":
+  - generic: 
+
+## 创作能力 · 点赞量
+口径：平台固定：最新15条，全部视频
+
+- tablist:
+  - tab "达人概览":
+    - generic: 达人概览
+  - tab "商业能力":
+    - generic: 商业能力
+  - tab "创作能力" [selected]:
+    - generic: 创作能力
+  - tab "履约能力":
+    - generic: 履约能力
+  - tab "连接用户":
+    - generic: 连接用户
+- tabpanel "创作能力"
+- heading "最新15个视频表现柱状图" [level=3]
+- group "checkbox-group":
+  - checkbox "排除营销流量"
+  - generic: 排除营销流量
+- group "checkbox-group":
+  - checkbox "全部" [checked]:
+    - checkbox "全部" [checked]
+    - generic: 全部
+  - checkbox "个人视频":
+    - checkbox "个人视频"
+    - generic: 个人视频
+  - checkbox "星图视频":
+    - checkbox "星图视频"
+    - generic: 星图视频
+- generic: 播放量
+- generic: 点赞量
+- generic: 评论量
+- generic: 转发量
+- generic: 结果概览
+- generic: 最新15个视频中最低点赞量
+- generic: 1.9w
+- generic: 最高点赞量
+- generic: 26.5w
+- generic: 点赞量均值为
+- generic: 10w
+- generic: 个人视频
+- generic: 星图视频
+- paragraph: 均值10w
+- heading "全部视频" [level=3]
+- group "checkbox-group":
+  - checkbox "全部" [checked]:
+    - checkbox "全部" [checked]
+    - generic: 全部
+  - checkbox "个人视频":
+    - checkbox "个人视频"
+    - generic: 个人视频
+  - checkbox "星图视频":
+    - checkbox "星图视频"
+    - generic: 星图视频
+- textbox "请输入关键词搜索"
+- textbox
+- textbox "开始日期"
+- generic: ~
+- textbox "结束日期"
+- generic: 全部 (59)
+- generic: 穷游旅行 (10)
+- generic: 海外旅行 (6)
+- generic: 国内旅行 (5)
+- generic: 海外城市旅行 (3)
+- generic: 出行准备 (2)
+- generic: 地方美食 (2)
+- generic: 异国旅行 (2)
+- generic: 泰国旅行 (2)
+- generic: 美食探索 (2)
+- generic: 环球旅行 (1)
+- generic: 其他 (40)
+- button "展开":
+  - generic: 展开
+- generic: 视频找不到了~
+- generic: 播放量
+- generic: "-"
+- generic: 点赞量
+- generic: "-"
+- generic: 评论量
+- generic: "-"
+- generic: "瑞士7k拿下😡这次你一定要学会！装到！ #交换100个旅途故事 #长长长假期旅行慢游 #交换世界计划 #挑战极限预算去旅行 #真实生活分享计划"
+- generic: 播放量
+- generic: 371.7w
+- generic: 点赞量
+- generic: 14.1w
+- generic: 评论量
+- generic: 4,439
+- generic: "听说大家的ip已经遍布全世界了！ 🤣都在哪？快晒一下！#交换100个旅途故事 #长长长假期旅行慢游 #交换世界计划 #国庆给生活放个长假 #全世界都知道中国人放假了"
+- generic: 播放量
+- generic: 473.1w
+- generic: 点赞量
+- generic: 9.5w
+- generic: 评论量
+- generic: 1.4w
+- generic: "3.5k拿下大兴安岭追秋！😡 有的是法子！#旅游出行逛名创#名创优品#名创新5A景区 #交换世界计划"
+- generic: 播放量
+- generic: 777.6w
+- generic: 点赞量
+- generic: 21.7w
+- generic: 评论量
+- generic: 7,777
+- generic: "适合躺平酒店便宜的免签海岛！3k攻略！ 😡普吉岛来啦！收好啦！#交换世界计划 #交换100个旅途故事 #挑战极限预算去旅行 #真实生活分享计划 #普吉岛"
+- generic: 泰国海岛游
+- generic: 泰国旅行
+- generic: 穷游旅行
+- generic: 播放量
+- generic: 547.1w
+- generic: 点赞量
+- generic: 15.8w
+- generic: 评论量
+- generic: 5,364
+- generic: "今年大兴安岭秋景好贵！但老师有的是办法！ 😡3.5k拿下啦！有没有要看攻略的！#跟着课本看秋日风光 #交换世界计划 #交换100个旅途故事 #大兴安岭的秋天 #真实生活分享计划"
+- generic: 播放量
+- generic: 430.3w
+- generic: 点赞量
+- generic: 15.8w
+- generic: 评论量
+- generic: 3,217
+- generic: "一线城市0元合集！最适合节假日的地方？ 😡毕竟溢价不高啊！#交换世界计划 #交换100个旅途故事 #真实生活分享计划 #挑战极限预算去旅行 #北上广深"
+- generic: 播放量
+- generic: 173.1w
+- generic: 点赞量
+- generic: 7.3w
+- generic: 评论量
+- generic: 1,138
+- generic: 视频找不到了~
+- generic: 异域风情
+- generic: 个人成长
+- generic: 播放量
+- generic: "-"
+- generic: 点赞量
+- generic: "-"
+- generic: 评论量
+- generic: "-"
+- button "" [disabled]:
+  - generic: 
+- list:
+  - listitem: "1"
+  - listitem: "2"
+  - listitem: "3"
+  - listitem: "4"
+  - listitem: ...
+  - listitem: "8"
+- button "":
+  - generic: 
+
+## 创作能力 · 评论量
+口径：平台固定：最新15条，全部视频
+
+- tablist:
+  - tab "达人概览":
+    - generic: 达人概览
+  - tab "商业能力":
+    - generic: 商业能力
+  - tab "创作能力" [selected]:
+    - generic: 创作能力
+  - tab "履约能力":
+    - generic: 履约能力
+  - tab "连接用户":
+    - generic: 连接用户
+- tabpanel "创作能力"
+- heading "最新15个视频表现柱状图" [level=3]
+- group "checkbox-group":
+  - checkbox "排除营销流量"
+  - generic: 排除营销流量
+- group "checkbox-group":
+  - checkbox "全部" [checked]:
+    - checkbox "全部" [checked]
+    - generic: 全部
+  - checkbox "个人视频":
+    - checkbox "个人视频"
+    - generic: 个人视频
+  - checkbox "星图视频":
+    - checkbox "星图视频"
+    - generic: 星图视频
+- generic: 播放量
+- generic: 点赞量
+- generic: 评论量
+- generic: 转发量
+- generic: 结果概览
+- generic: 最新15个视频中最低评论量
+- generic: "384"
+- generic: 最高评论量
+- generic: 1.4w
+- generic: 评论量均值为
+- generic: "4284"
+- generic: 个人视频
+- generic: 星图视频
+- paragraph: 均值4284
+- heading "全部视频" [level=3]
+- group "checkbox-group":
+  - checkbox "全部" [checked]:
+    - checkbox "全部" [checked]
+    - generic: 全部
+  - checkbox "个人视频":
+    - checkbox "个人视频"
+    - generic: 个人视频
+  - checkbox "星图视频":
+    - checkbox "星图视频"
+    - generic: 星图视频
+- textbox "请输入关键词搜索"
+- textbox
+- textbox "开始日期"
+- generic: ~
+- textbox "结束日期"
+- generic: 全部 (59)
+- generic: 穷游旅行 (10)
+- generic: 海外旅行 (6)
+- generic: 国内旅行 (5)
+- generic: 海外城市旅行 (3)
+- generic: 出行准备 (2)
+- generic: 地方美食 (2)
+- generic: 异国旅行 (2)
+- generic: 泰国旅行 (2)
+- generic: 美食探索 (2)
+- generic: 环球旅行 (1)
+- generic: 其他 (40)
+- button "展开":
+  - generic: 展开
+- generic: 视频找不到了~
+- generic: 播放量
+- generic: "-"
+- generic: 点赞量
+- generic: "-"
+- generic: 评论量
+- generic: "-"
+- generic: "瑞士7k拿下😡这次你一定要学会！装到！ #交换100个旅途故事 #长长长假期旅行慢游 #交换世界计划 #挑战极限预算去旅行 #真实生活分享计划"
+- generic: 播放量
+- generic: 371.7w
+- generic: 点赞量
+- generic: 14.1w
+- generic: 评论量
+- generic: 4,439
+- generic: "听说大家的ip已经遍布全世界了！ 🤣都在哪？快晒一下！#交换100个旅途故事 #长长长假期旅行慢游 #交换世界计划 #国庆给生活放个长假 #全世界都知道中国人放假了"
+- generic: 播放量
+- generic: 473.1w
+- generic: 点赞量
+- generic: 9.5w
+- generic: 评论量
+- generic: 1.4w
+- generic: "3.5k拿下大兴安岭追秋！😡 有的是法子！#旅游出行逛名创#名创优品#名创新5A景区 #交换世界计划"
+- generic: 播放量
+- generic: 777.6w
+- generic: 点赞量
+- generic: 21.7w
+- generic: 评论量
+- generic: 7,777
+- generic: "适合躺平酒店便宜的免签海岛！3k攻略！ 😡普吉岛来啦！收好啦！#交换世界计划 #交换100个旅途故事 #挑战极限预算去旅行 #真实生活分享计划 #普吉岛"
+- generic: 泰国海岛游
+- generic: 泰国旅行
+- generic: 穷游旅行
+- generic: 播放量
+- generic: 547.1w
+- generic: 点赞量
+- generic: 15.8w
+- generic: 评论量
+- generic: 5,364
+- generic: "今年大兴安岭秋景好贵！但老师有的是办法！ 😡3.5k拿下啦！有没有要看攻略的！#跟着课本看秋日风光 #交换世界计划 #交换100个旅途故事 #大兴安岭的秋天 #真实生活分享计划"
+- generic: 播放量
+- generic: 430.3w
+- generic: 点赞量
+- generic: 15.8w
+- generic: 评论量
+- generic: 3,217
+- generic: "一线城市0元合集！最适合节假日的地方？ 😡毕竟溢价不高啊！#交换世界计划 #交换100个旅途故事 #真实生活分享计划 #挑战极限预算去旅行 #北上广深"
+- generic: 播放量
+- generic: 173.1w
+- generic: 点赞量
+- generic: 7.3w
+- generic: 评论量
+- generic: 1,138
+- generic: 视频找不到了~
+- generic: 异域风情
+- generic: 个人成长
+- generic: 播放量
+- generic: "-"
+- generic: 点赞量
+- generic: "-"
+- generic: 评论量
+- generic: "-"
+- button "" [disabled]:
+  - generic: 
+- list:
+  - listitem: "1"
+  - listitem: "2"
+  - listitem: "3"
+  - listitem: "4"
+  - listitem: ...
+  - listitem: "8"
+- button "":
+  - generic: 
+
+## 创作能力 · 转发量
+口径：平台固定：最新15条，全部视频
+
+- tablist:
+  - tab "达人概览":
+    - generic: 达人概览
+  - tab "商业能力":
+    - generic: 商业能力
+  - tab "创作能力" [selected]:
+    - generic: 创作能力
+  - tab "履约能力":
+    - generic: 履约能力
+  - tab "连接用户":
+    - generic: 连接用户
+- tabpanel "创作能力"
+- heading "最新15个视频表现柱状图" [level=3]
+- group "checkbox-group":
+  - checkbox "排除营销流量"
+  - generic: 排除营销流量
+- group "checkbox-group":
+  - checkbox "全部" [checked]:
+    - checkbox "全部" [checked]
+    - generic: 全部
+  - checkbox "个人视频":
+    - checkbox "个人视频"
+    - generic: 个人视频
+  - checkbox "星图视频":
+    - checkbox "星图视频"
+    - generic: 星图视频
+- generic: 播放量
+- generic: 点赞量
+- generic: 评论量
+- generic: 转发量
+- generic: 结果概览
+- generic: 最新15个视频中最低转发量
+- generic: "1543"
+- generic: 最高转发量
+- generic: 21.8w
+- generic: 转发量均值为
+- generic: 5.8w
+- generic: 个人视频
+- generic: 星图视频
+- paragraph: 均值5.8w
+- heading "全部视频" [level=3]
+- group "checkbox-group":
+  - checkbox "全部" [checked]:
+    - checkbox "全部" [checked]
+    - generic: 全部
+  - checkbox "个人视频":
+    - checkbox "个人视频"
+    - generic: 个人视频
+  - checkbox "星图视频":
+    - checkbox "星图视频"
+    - generic: 星图视频
+- textbox "请输入关键词搜索"
+- textbox
+- textbox "开始日期"
+- generic: ~
+- textbox "结束日期"
+- generic: 全部 (59)
+- generic: 穷游旅行 (10)
+- generic: 海外旅行 (6)
+- generic: 国内旅行 (5)
+- generic: 海外城市旅行 (3)
+- generic: 出行准备 (2)
+- generic: 地方美食 (2)
+- generic: 异国旅行 (2)
+- generic: 泰国旅行 (2)
+- generic: 美食探索 (2)
+- generic: 环球旅行 (1)
+- generic: 其他 (40)
+- button "展开":
+  - generic: 展开
+- generic: 视频找不到了~
+- generic: 播放量
+- generic: "-"
+- generic: 点赞量
+- generic: "-"
+- generic: 评论量
+- generic: "-"
+- generic: "瑞士7k拿下😡这次你一定要学会！装到！ #交换100个旅途故事 #长长长假期旅行慢游 #交换世界计划 #挑战极限预算去旅行 #真实生活分享计划"
+- generic: 播放量
+- generic: 371.7w
+- generic: 点赞量
+- generic: 14.1w
+- generic: 评论量
+- generic: 4,439
+- generic: "听说大家的ip已经遍布全世界了！ 🤣都在哪？快晒一下！#交换100个旅途故事 #长长长假期旅行慢游 #交换世界计划 #国庆给生活放个长假 #全世界都知道中国人放假了"
+- generic: 播放量
+- generic: 473.1w
+- generic: 点赞量
+- generic: 9.5w
+- generic: 评论量
+- generic: 1.4w
+- generic: "3.5k拿下大兴安岭追秋！😡 有的是法子！#旅游出行逛名创#名创优品#名创新5A景区 #交换世界计划"
+- generic: 播放量
+- generic: 777.6w
+- generic: 点赞量
+- generic: 21.7w
+- generic: 评论量
+- generic: 7,777
+- generic: "适合躺平酒店便宜的免签海岛！3k攻略！ 😡普吉岛来啦！收好啦！#交换世界计划 #交换100个旅途故事 #挑战极限预算去旅行 #真实生活分享计划 #普吉岛"
+- generic: 泰国海岛游
+- generic: 泰国旅行
+- generic: 穷游旅行
+- generic: 播放量
+- generic: 547.1w
+- generic: 点赞量
+- generic: 15.8w
+- generic: 评论量
+- generic: 5,364
+- generic: "今年大兴安岭秋景好贵！但老师有的是办法！ 😡3.5k拿下啦！有没有要看攻略的！#跟着课本看秋日风光 #交换世界计划 #交换100个旅途故事 #大兴安岭的秋天 #真实生活分享计划"
+- generic: 播放量
+- generic: 430.3w
+- generic: 点赞量
+- generic: 15.8w
+- generic: 评论量
+- generic: 3,217
+- generic: "一线城市0元合集！最适合节假日的地方？ 😡毕竟溢价不高啊！#交换世界计划 #交换100个旅途故事 #真实生活分享计划 #挑战极限预算去旅行 #北上广深"
+- generic: 播放量
+- generic: 173.1w
+- generic: 点赞量
+- generic: 7.3w
+- generic: 评论量
+- generic: 1,138
+- generic: 视频找不到了~
+- generic: 异域风情
+- generic: 个人成长
+- generic: 播放量
+- generic: "-"
+- generic: 点赞量
+- generic: "-"
+- generic: 评论量
+- generic: "-"
+- button "" [disabled]:
+  - generic: 
+- list:
+  - listitem: "1"
+  - listitem: "2"
+  - listitem: "3"
+  - listitem: "4"
+  - listitem: ...
+  - listitem: "8"
+- button "":
+  - generic: 
+
+## 创作能力 · 90天作品筛选
+口径：2026-07-17 至 2026-10-14
+
+- tablist:
+  - tab "达人概览":
+    - generic: 达人概览
+  - tab "商业能力":
+    - generic: 商业能力
+  - tab "创作能力" [selected]:
+    - generic: 创作能力
+  - tab "履约能力":
+    - generic: 履约能力
+  - tab "连接用户":
+    - generic: 连接用户
+- tabpanel "创作能力"
+- heading "最新15个视频表现柱状图" [level=3]
+- group "checkbox-group":
+  - checkbox "排除营销流量"
+  - generic: 排除营销流量
+- group "checkbox-group":
+  - checkbox "全部" [checked]:
+    - checkbox "全部" [checked]
+    - generic: 全部
+  - checkbox "个人视频":
+    - checkbox "个人视频"
+    - generic: 个人视频
+  - checkbox "星图视频":
+    - checkbox "星图视频"
+    - generic: 星图视频
+- generic: 播放量
+- generic: 点赞量
+- generic: 评论量
+- generic: 转发量
+- generic: 结果概览
+- generic: 最新15个视频中最低转发量
+- generic: "1543"
+- generic: 最高转发量
+- generic: 21.8w
+- generic: 转发量均值为
+- generic: 5.8w
+- generic: 个人视频
+- generic: 星图视频
+- paragraph: 均值5.8w
+- heading "全部视频" [level=3]
+- group "checkbox-group":
+  - checkbox "全部" [checked]:
+    - checkbox "全部" [checked]
+    - generic: 全部
+  - checkbox "个人视频":
+    - checkbox "个人视频"
+    - generic: 个人视频
+  - checkbox "星图视频":
+    - checkbox "星图视频"
+    - generic: 星图视频
+- textbox "请输入关键词搜索"
+- textbox
+- textbox "开始日期": 2026-07-17
+- generic: ~
+- textbox "结束日期": 2026-10-14
+- generic: 全部 (33)
+- generic: 穷游旅行 (9)
+- generic: 海外旅行 (6)
+- generic: 国内旅行 (3)
+- generic: 海外城市旅行 (3)
+- generic: 异国旅行 (2)
+- generic: 泰国旅行 (2)
+- generic: 出行准备 (1)
+- generic: 地方美食 (1)
+- generic: 环球旅行 (1)
+- generic: 美食探索 (1)
+- generic: 其他 (18)
+- button "展开":
+  - generic: 展开
+- generic: 视频找不到了~
+- generic: 播放量
+- generic: "-"
+- generic: 点赞量
+- generic: "-"
+- generic: 评论量
+- generic: "-"
+- generic: "瑞士7k拿下😡这次你一定要学会！装到！ #交换100个旅途故事 #长长长假期旅行慢游 #交换世界计划 #挑战极限预算去旅行 #真实生活分享计划"
+- generic: 播放量
+- generic: 372w
+- generic: 点赞量
+- generic: 14.1w
+- generic: 评论量
+- generic: 4,443
+- generic: "听说大家的ip已经遍布全世界了！ 🤣都在哪？快晒一下！#交换100个旅途故事 #长长长假期旅行慢游 #交换世界计划 #国庆给生活放个长假 #全世界都知道中国人放假了"
+- generic: 播放量
+- generic: 473.2w
+- generic: 点赞量
+- generic: 9.5w
+- generic: 评论量
+- generic: 1.4w
+- generic: "3.5k拿下大兴安岭追秋！😡 有的是法子！#旅游出行逛名创#名创优品#名创新5A景区 #交换世界计划"
+- generic: 播放量
+- generic: 777.7w
+- generic: 点赞量
+- generic: 21.7w
+- generic: 评论量
+- generic: 7,778
+- generic: "适合躺平酒店便宜的免签海岛！3k攻略！ 😡普吉岛来啦！收好啦！#交换世界计划 #交换100个旅途故事 #挑战极限预算去旅行 #真实生活分享计划 #普吉岛"
+- generic: 泰国海岛游
+- generic: 泰国旅行
+- generic: 穷游旅行
+- generic: 播放量
+- generic: 547.2w
+- generic: 点赞量
+- generic: 15.8w
+- generic: 评论量
+- generic: 5,365
+- generic: "今年大兴安岭秋景好贵！但老师有的是办法！ 😡3.5k拿下啦！有没有要看攻略的！#跟着课本看秋日风光 #交换世界计划 #交换100个旅途故事 #大兴安岭的秋天 #真实生活分享计划"
+- generic: 播放量
+- generic: 430.6w
+- generic: 点赞量
+- generic: 15.9w
+- generic: 评论量
+- generic: 3,217
+- generic: "一线城市0元合集！最适合节假日的地方？ 😡毕竟溢价不高啊！#交换世界计划 #交换100个旅途故事 #真实生活分享计划 #挑战极限预算去旅行 #北上广深"
+- generic: 播放量
+- generic: 173.2w
+- generic: 点赞量
+- generic: 7.3w
+- generic: 评论量
+- generic: 1,139
+- generic: 视频找不到了~
+- generic: 异域风情
+- generic: 个人成长
+- generic: 播放量
+- generic: "-"
+- generic: 点赞量
+- generic: "-"
+- generic: 评论量
+- generic: "-"
+- button "" [disabled]:
+  - generic: 
+- list:
+  - listitem: "1"
+  - listitem: "2"
+  - listitem: "3"
+  - listitem: "4"
+  - listitem: "5"
+- button "":
+  - generic: 
+
+## 商业能力 · 个人视频传播
+口径：近90天，排除营销流量
+
+- tablist:
+  - tab "达人概览":
+    - generic: 达人概览
+  - tab "商业能力" [selected]:
+    - generic: 商业能力
+  - tab "创作能力":
+    - generic: 创作能力
+  - tab "履约能力":
+    - generic: 履约能力
+  - tab "连接用户":
+    - generic: 连接用户
+- tabpanel "商业能力"
+- heading "传播价值" [level=2]
+- generic: 内容数据
+- group "checkbox-group":
+  - checkbox "排除营销流量" [checked]
+  - generic: 排除营销流量
+- group "checkbox-group":
+  - checkbox "个人视频" [checked]:
+    - checkbox "个人视频" [checked]
+    - generic: 个人视频
+  - checkbox "星图视频":
+    - checkbox "星图视频"
+    - generic: 星图视频
+- textbox
+- generic: 数据范围：
+- generic: 近90天
+- generic: 播放量中位数
+- generic: 344.9w
+- generic: 优于
+- generic: 99.91%
+- generic: 同类型达人
+- generic: 完播率
+- generic: 10.5%
+- generic: 优于
+- generic: 57.11%
+- generic: 同类型达人
+- generic: 互动率
+- generic: 6.3%
+- generic: 优于
+- generic: 76.51%
+- generic: 同类型达人
+- generic: 发布作品
+- generic: "33"
+- generic: 平均时长
+- generic: 210s
+- generic: 平均点赞
+- generic: 13.8w
+- generic: 平均评论
+- generic: 5,039
+- generic: 平均转发
+- generic: 9.3w
+- generic: 性价比/效果预估
+- checkbox "排除营销流量" [checked]
+- generic: 排除营销流量
+- textbox
+- generic: 视频类型：
+- generic: 植入视频
+- generic: 预期CPM
+- generic: "36"
+- generic: 预期CPE
+- generic: "0.8"
+- generic: 预期播放量
+- generic: 258.1w
+- generic: 爆文率
+- generic: 100%
+- generic: 优秀传播视频
+- generic: "3.5k拿下大兴安岭追秋！😡 有的是法子！#旅游出行逛名创#名创优品#名创新5A景区 #交换世界计划"
+- generic: 播放量
+- generic: 777.6w
+- generic: 点赞量
+- generic: 21.7w
+- generic: 评论量
+- generic: 7,777
+- generic: "当年老师是怎么花5000元（不含机票）拿下新西兰的！ 含机票大概1万哦！开课啦！省钱攻略收好！😡😡#旅游攻略 #旅游推荐官 #新西兰 #自驾游 #抖音创作者大会"
+- generic: 播放量
+- generic: 388.2w
+- generic: 点赞量
+- generic: 22.4w
+- generic: 评论量
+- generic: 6,703
+- generic: "挑战1000元去云南！还要去四个地方！ 😡出片记得带上ta哦！#oppofindx9spro #世界和我都清晰"
+- generic: 播放量
+- generic: 456.5w
+- generic: 点赞量
+- generic: 25.8w
+- generic: 评论量
+- generic: 1.1w
+- generic: "预算3k第一次出国？免签！安全！找到啦！韩国济州岛攻略来袭！ 😡天选之地呀！#松下cm31剃须刀 #真实生活分享计划 #交换世界计划 #济州岛 #超会玩派对"
+- generic: 播放量
+- generic: 482.3w
+- generic: 点赞量
+- generic: 24.3w
+- generic: 评论量
+- generic: 1.1w
+- heading "种草价值" [level=2]
+- textbox
+- generic: 数据范围：
+- generic: 近90天
+- generic: 商单视频平均看后搜次数
+- generic: 5,000 - 15,000
+- generic: 优于
+- generic: 90%
+- generic: 同类型达人
+- generic: 商单视频看后搜率
+- generic: 0.1% - 0.25%
+- generic: 优于
+- generic: 75%
+- generic: 同类型达人
+- generic: 商单视频小蓝词点击率
+- generic: 1%
+- generic: 个人视频平均看后搜次数
+- generic: 100 - 1,000
+- generic: 优于
+- generic: 90%
+- generic: 同类型达人
+- generic: 个人视频看后搜率
+- generic: <0.02%
+- generic: 优于
+- generic: 75%
+- generic: 同类型达人
+- generic: 个人视频小蓝词点击率
+- generic: 1%
+- generic: A3增长数
+- generic: ">100,000"
+- generic: 优于
+- generic: 90%
+- generic: 同类型达人
+- generic: 进店成本
+- generic: "-"
+- generic: 优秀种草视频
+- generic: "3.5k拿下大兴安岭追秋！😡 有的是法子！#旅游出行逛名创#名创优品#名创新5A景区 #交换世界计划"
+- generic: 播放量
+- generic: 777.6w
+- generic: 点赞量
+- generic: 21.7w
+- generic: 评论量
+- generic: 7,777
+- generic: "预算3k第一次出国？免签！安全！找到啦！韩国济州岛攻略来袭！ 😡天选之地呀！#松下cm31剃须刀 #真实生活分享计划 #交换世界计划 #济州岛 #超会玩派对"
+- generic: 播放量
+- generic: 482.3w
+- generic: 点赞量
+- generic: 24.3w
+- generic: 评论量
+- generic: 1.1w
+- generic: "挑战1000元去云南！还要去四个地方！ 😡出片记得带上ta哦！#oppofindx9spro #世界和我都清晰"
+- generic: 播放量
+- generic: 456.5w
+- generic: 点赞量
+- generic: 25.8w
+- generic: 评论量
+- generic: 1.1w
+- generic: "澳门0元穷游攻略！？怎么拿下！看好了！ #青年创作者扶持计划 #babycare电动行李箱"
+- generic: 播放量
+- generic: 278.4w
+- generic: 点赞量
+- generic: 11.7w
+- generic: 评论量
+- generic: 6,082
+- heading "转化价值" [level=2]
+- generic: 数据与行业不联动，直播数据最大统计30天
+- group "checkbox-group":
+  - checkbox "星图短视频" [checked]:
+    - checkbox "星图短视频" [checked]
+    - generic: 星图短视频
+  - checkbox "全部带货数据":
+    - checkbox "全部带货数据"
+    - generic: 全部带货数据
+  - checkbox "直播带货数据":
+    - checkbox "直播带货数据"
+    - generic: 直播带货数据
+- textbox
+- generic: 数据范围：
+- generic: 近90天
+- generic: 相关视频数
+- generic: "3"
+- generic: 播放中位数
+- generic: 478.3w
+- generic: 组件点击量
+- generic: 1万-3万
+- generic: 组件点击率
+- generic: 2%-4%
+- generic: CPC
+- generic: 22-24
+- generic: 转化视频
+- group "checkbox-group":
+  - checkbox "相关视频数据" [checked]:
+    - checkbox "相关视频数据" [checked]
+    - generic: 相关视频数据
+  - checkbox "相关商品数据":
+    - checkbox "相关商品数据"
+    - generic: 相关商品数据
+- table:
+  - rowgroup:
+    - row "视频信息 带货商品 播放量 互动率 点赞 评论 转发 组件点击量 组件点击率 营销额 视频GPM":
+      - columnheader "视频信息":
+        - generic: 视频信息
+      - columnheader "带货商品":
+        - generic: 带货商品
+      - columnheader "播放量":
+        - generic: 播放量
+      - columnheader "互动率":
+        - generic: 互动率
+      - columnheader "点赞":
+        - generic: 点赞
+      - columnheader "评论":
+        - generic: 评论
+      - columnheader "转发":
+        - generic: 转发
+      - columnheader "组件点击量":
+        - generic: 组件点击量
+      - columnheader "组件点击率":
+        - generic: 组件点击率
+      - columnheader "营销额":
+        - generic: 营销额
+      - columnheader "视频GPM":
+        - generic: 视频GPM
+- table:
+  - rowgroup:
+    - 'row "3.5k拿下大兴安岭追秋！😡 有的是法子！#旅游出行逛名创#名创优品#名创新5A景区 #交换世界计划 发布时间： 2026-09-30 - 778w 5% 22w 7777 17w 0 0% 0 0"':
+      - 'cell "3.5k拿下大兴安岭追秋！😡 有的是法子！#旅游出行逛名创#名创优品#名创新5A景区 #交换世界计划 发布时间： 2026-09-30"':
+        - generic: "3.5k拿下大兴安岭追秋！😡 有的是法子！#旅游出行逛名创#名创优品#名创新5A景区 #交换世界计划"
+        - generic: 发布时间： 2026-09-30
+      - cell "-":
+        - generic: "-"
+      - cell "778w":
+        - generic: 778w
+      - cell "5%":
+        - generic: 5%
+      - cell "22w":
+        - generic: 22w
+      - cell "7777":
+        - generic: "7777"
+      - cell "17w":
+        - generic: 17w
+      - cell "0":
+        - generic: "0"
+      - cell "0%":
+        - generic: 0%
+      - cell "0":
+        - generic: "0"
+      - cell "0":
+        - generic: "0"
+    - 'row "月薪 3k!只有 500块钱怎么度假? #交换世界计划#心动大牌日#长隆828抄底价囤了再说#来长隆放开玩 发布时间： 2026-08-24 - 255w 4% 6w 3091 5w 1w 2% 0 0"':
+      - 'cell "月薪 3k!只有 500块钱怎么度假? #交换世界计划#心动大牌日#长隆828抄底价囤了再说#来长隆放开玩 发布时间： 2026-08-24"':
+        - generic: "月薪 3k!只有 500块钱怎么度假? #交换世界计划#心动大牌日#长隆828抄底价囤了再说#来长隆放开玩"
+        - generic: 发布时间： 2026-08-24
+      - cell "-":
+        - generic: "-"
+      - cell "255w":
+        - generic: 255w
+      - cell "4%":
+        - generic: 4%
+      - cell "6w":
+        - generic: 6w
+      - cell "3091":
+        - generic: "3091"
+      - cell "5w":
+        - generic: 5w
+      - cell "1w":
+        - generic: 1w
+      - cell "2%":
+        - generic: 2%
+      - cell "0":
+        - generic: "0"
+      - cell "0":
+        - generic: "0"
+    - 'row "预算3k第一次出国？免签！安全！找到啦！韩国济州岛攻略来袭！ 😡天选之地呀！#松下cm31剃须刀 #真实生活分享计划 #交换世界计划 #济州岛 #超会玩派对 发布时间： 2026-08-04 - 482w 9% 24w 1w 17w 0 0% 0 0"':
+      - 'cell "预算3k第一次出国？免签！安全！找到啦！韩国济州岛攻略来袭！ 😡天选之地呀！#松下cm31剃须刀 #真实生活分享计划 #交换世界计划 #济州岛 #超会玩派对 发布时间： 2026-08-04"':
+        - generic: "预算3k第一次出国？免签！安全！找到啦！韩国济州岛攻略来袭！ 😡天选之地呀！#松下cm31剃须刀 #真实生活分享计划 #交换世界计划 #济州岛 #超会玩派对"
+        - generic: 发布时间： 2026-08-04
+      - cell "-":
+        - generic: "-"
+      - cell "482w":
+        - generic: 482w
+      - cell "9%":
+        - generic: 9%
+      - cell "24w":
+        - generic: 24w
+      - cell "1w":
+        - generic: 1w
+      - cell "17w":
+        - generic: 17w
+      - cell "0":
+        - generic: "0"
+      - cell "0%":
+        - generic: 0%
+      - cell "0":
+        - generic: "0"
+      - cell "0":
+        - generic: "0"
+- button "" [disabled]:
+  - generic: 
+- list:
+  - listitem: "1"
+- button "" [disabled]:
+  - generic: 
+- text: 前往
+- spinbutton: "1"
+- text: 页
+- text:  
+
+## 商业能力 · 星图视频传播
+口径：近90天，只看指派，排除营销流量
+
+- tablist:
+  - tab "达人概览":
+    - generic: 达人概览
+  - tab "商业能力" [selected]:
+    - generic: 商业能力
+  - tab "创作能力":
+    - generic: 创作能力
+  - tab "履约能力":
+    - generic: 履约能力
+  - tab "连接用户":
+    - generic: 连接用户
+- tabpanel "商业能力"
+- heading "传播价值" [level=2]
+- generic: 内容数据
+- group "checkbox-group":
+  - checkbox "只看指派" [checked]
+  - generic: 只看指派
+- group "checkbox-group":
+  - checkbox "排除营销流量" [checked]
+  - generic: 排除营销流量
+- group "checkbox-group":
+  - checkbox "个人视频":
+    - checkbox "个人视频"
+    - generic: 个人视频
+  - checkbox "星图视频" [checked]:
+    - checkbox "星图视频" [checked]
+    - generic: 星图视频
+- textbox
+- generic: 数据范围：
+- generic: 近90天
+- generic: 播放量中位数
+- generic: 402w
+- generic: 优于
+- generic: 99.66%
+- generic: 同类型达人
+- generic: 完播率
+- generic: 2%
+- generic: 优于
+- generic: 93.2%
+- generic: 同类型达人
+- generic: 互动率
+- generic: 4.3%
+- generic: 优于
+- generic: 91.39%
+- generic: 同类型达人
+- generic: 发布作品
+- generic: <5
+- generic: 平均时长
+- generic: 364.3s
+- generic: 平均点赞
+- generic: 18.3w
+- generic: 平均评论
+- generic: 7,892
+- generic: 平均转发
+- generic: 18.6w
+- generic: 性价比/效果预估
+- checkbox "排除营销流量" [checked]
+- generic: 排除营销流量
+- textbox
+- generic: 视频类型：
+- generic: 植入视频
+- generic: 预期CPM
+- generic: "36"
+- generic: 预期CPE
+- generic: "0.8"
+- generic: 预期播放量
+- generic: 258.1w
+- generic: 爆文率
+- generic: 100%
+- generic: 优秀传播视频
+- generic: "3.5k拿下大兴安岭追秋！😡 有的是法子！#旅游出行逛名创#名创优品#名创新5A景区 #交换世界计划"
+- generic: 播放量
+- generic: 777.6w
+- generic: 点赞量
+- generic: 21.7w
+- generic: 评论量
+- generic: 7,777
+- generic: "当年老师是怎么花5000元（不含机票）拿下新西兰的！ 含机票大概1万哦！开课啦！省钱攻略收好！😡😡#旅游攻略 #旅游推荐官 #新西兰 #自驾游 #抖音创作者大会"
+- generic: 播放量
+- generic: 388.2w
+- generic: 点赞量
+- generic: 22.4w
+- generic: 评论量
+- generic: 6,703
+- generic: "挑战1000元去云南！还要去四个地方！ 😡出片记得带上ta哦！#oppofindx9spro #世界和我都清晰"
+- generic: 播放量
+- generic: 456.5w
+- generic: 点赞量
+- generic: 25.8w
+- generic: 评论量
+- generic: 1.1w
+- generic: "预算3k第一次出国？免签！安全！找到啦！韩国济州岛攻略来袭！ 😡天选之地呀！#松下cm31剃须刀 #真实生活分享计划 #交换世界计划 #济州岛 #超会玩派对"
+- generic: 播放量
+- generic: 482.3w
+- generic: 点赞量
+- generic: 24.3w
+- generic: 评论量
+- generic: 1.1w
+- heading "种草价值" [level=2]
+- textbox
+- generic: 数据范围：
+- generic: 近90天
+- generic: 商单视频平均看后搜次数
+- generic: 5,000 - 15,000
+- generic: 优于
+- generic: 90%
+- generic: 同类型达人
+- generic: 商单视频看后搜率
+- generic: 0.1% - 0.25%
+- generic: 优于
+- generic: 75%
+- generic: 同类型达人
+- generic: 商单视频小蓝词点击率
+- generic: 1%
+- generic: 个人视频平均看后搜次数
+- generic: 100 - 1,000
+- generic: 优于
+- generic: 90%
+- generic: 同类型达人
+- generic: 个人视频看后搜率
+- generic: <0.02%
+- generic: 优于
+- generic: 75%
+- generic: 同类型达人
+- generic: 个人视频小蓝词点击率
+- generic: 1%
+- generic: A3增长数
+- generic: ">100,000"
+- generic: 优于
+- generic: 90%
+- generic: 同类型达人
+- generic: 进店成本
+- generic: "-"
+- generic: 优秀种草视频
+- generic: "3.5k拿下大兴安岭追秋！😡 有的是法子！#旅游出行逛名创#名创优品#名创新5A景区 #交换世界计划"
+- generic: 播放量
+- generic: 777.6w
+- generic: 点赞量
+- generic: 21.7w
+- generic: 评论量
+- generic: 7,777
+- generic: "预算3k第一次出国？免签！安全！找到啦！韩国济州岛攻略来袭！ 😡天选之地呀！#松下cm31剃须刀 #真实生活分享计划 #交换世界计划 #济州岛 #超会玩派对"
+- generic: 播放量
+- generic: 482.3w
+- generic: 点赞量
+- generic: 24.3w
+- generic: 评论量
+- generic: 1.1w
+- generic: "挑战1000元去云南！还要去四个地方！ 😡出片记得带上ta哦！#oppofindx9spro #世界和我都清晰"
+- generic: 播放量
+- generic: 456.5w
+- generic: 点赞量
+- generic: 25.8w
+- generic: 评论量
+- generic: 1.1w
+- generic: "澳门0元穷游攻略！？怎么拿下！看好了！ #青年创作者扶持计划 #babycare电动行李箱"
+- generic: 播放量
+- generic: 278.4w
+- generic: 点赞量
+- generic: 11.7w
+- generic: 评论量
+- generic: 6,082
+- heading "转化价值" [level=2]
+- generic: 数据与行业不联动，直播数据最大统计30天
+- group "checkbox-group":
+  - checkbox "星图短视频" [checked]:
+    - checkbox "星图短视频" [checked]
+    - generic: 星图短视频
+  - checkbox "全部带货数据":
+    - checkbox "全部带货数据"
+    - generic: 全部带货数据
+  - checkbox "直播带货数据":
+    - checkbox "直播带货数据"
+    - generic: 直播带货数据
+- textbox
+- generic: 数据范围：
+- generic: 近90天
+- generic: 相关视频数
+- generic: "3"
+- generic: 播放中位数
+- generic: 478.3w
+- generic: 组件点击量
+- generic: 1万-3万
+- generic: 组件点击率
+- generic: 2%-4%
+- generic: CPC
+- generic: 22-24
+- generic: 转化视频
+- group "checkbox-group":
+  - checkbox "相关视频数据" [checked]:
+    - checkbox "相关视频数据" [checked]
+    - generic: 相关视频数据
+  - checkbox "相关商品数据":
+    - checkbox "相关商品数据"
+    - generic: 相关商品数据
+- table:
+  - rowgroup:
+    - row "视频信息 带货商品 播放量 互动率 点赞 评论 转发 组件点击量 组件点击率 营销额 视频GPM":
+      - columnheader "视频信息":
+        - generic: 视频信息
+      - columnheader "带货商品":
+        - generic: 带货商品
+      - columnheader "播放量":
+        - generic: 播放量
+      - columnheader "互动率":
+        - generic: 互动率
+      - columnheader "点赞":
+        - generic: 点赞
+      - columnheader "评论":
+        - generic: 评论
+      - columnheader "转发":
+        - generic: 转发
+      - columnheader "组件点击量":
+        - generic: 组件点击量
+      - columnheader "组件点击率":
+        - generic: 组件点击率
+      - columnheader "营销额":
+        - generic: 营销额
+      - columnheader "视频GPM":
+        - generic: 视频GPM
+- table:
+  - rowgroup:
+    - 'row "3.5k拿下大兴安岭追秋！😡 有的是法子！#旅游出行逛名创#名创优品#名创新5A景区 #交换世界计划 发布时间： 2026-09-30 - 778w 5% 22w 7777 17w 0 0% 0 0"':
+      - 'cell "3.5k拿下大兴安岭追秋！😡 有的是法子！#旅游出行逛名创#名创优品#名创新5A景区 #交换世界计划 发布时间： 2026-09-30"':
+        - generic: "3.5k拿下大兴安岭追秋！😡 有的是法子！#旅游出行逛名创#名创优品#名创新5A景区 #交换世界计划"
+        - generic: 发布时间： 2026-09-30
+      - cell "-":
+        - generic: "-"
+      - cell "778w":
+        - generic: 778w
+      - cell "5%":
+        - generic: 5%
+      - cell "22w":
+        - generic: 22w
+      - cell "7777":
+        - generic: "7777"
+      - cell "17w":
+        - generic: 17w
+      - cell "0":
+        - generic: "0"
+      - cell "0%":
+        - generic: 0%
+      - cell "0":
+        - generic: "0"
+      - cell "0":
+        - generic: "0"
+    - 'row "月薪 3k!只有 500块钱怎么度假? #交换世界计划#心动大牌日#长隆828抄底价囤了再说#来长隆放开玩 发布时间： 2026-08-24 - 255w 4% 6w 3091 5w 1w 2% 0 0"':
+      - 'cell "月薪 3k!只有 500块钱怎么度假? #交换世界计划#心动大牌日#长隆828抄底价囤了再说#来长隆放开玩 发布时间： 2026-08-24"':
+        - generic: "月薪 3k!只有 500块钱怎么度假? #交换世界计划#心动大牌日#长隆828抄底价囤了再说#来长隆放开玩"
+        - generic: 发布时间： 2026-08-24
+      - cell "-":
+        - generic: "-"
+      - cell "255w":
+        - generic: 255w
+      - cell "4%":
+        - generic: 4%
+      - cell "6w":
+        - generic: 6w
+      - cell "3091":
+        - generic: "3091"
+      - cell "5w":
+        - generic: 5w
+      - cell "1w":
+        - generic: 1w
+      - cell "2%":
+        - generic: 2%
+      - cell "0":
+        - generic: "0"
+      - cell "0":
+        - generic: "0"
+    - 'row "预算3k第一次出国？免签！安全！找到啦！韩国济州岛攻略来袭！ 😡天选之地呀！#松下cm31剃须刀 #真实生活分享计划 #交换世界计划 #济州岛 #超会玩派对 发布时间： 2026-08-04 - 482w 9% 24w 1w 17w 0 0% 0 0"':
+      - 'cell "预算3k第一次出国？免签！安全！找到啦！韩国济州岛攻略来袭！ 😡天选之地呀！#松下cm31剃须刀 #真实生活分享计划 #交换世界计划 #济州岛 #超会玩派对 发布时间： 2026-08-04"':
+        - generic: "预算3k第一次出国？免签！安全！找到啦！韩国济州岛攻略来袭！ 😡天选之地呀！#松下cm31剃须刀 #真实生活分享计划 #交换世界计划 #济州岛 #超会玩派对"
+        - generic: 发布时间： 2026-08-04
+      - cell "-":
+        - generic: "-"
+      - cell "482w":
+        - generic: 482w
+      - cell "9%":
+        - generic: 9%
+      - cell "24w":
+        - generic: 24w
+      - cell "1w":
+        - generic: 1w
+      - cell "17w":
+        - generic: 17w
+      - cell "0":
+        - generic: "0"
+      - cell "0%":
+        - generic: 0%
+      - cell "0":
+        - generic: "0"
+      - cell "0":
+        - generic: "0"
+- button "" [disabled]:
+  - generic: 
+- list:
+  - listitem: "1"
+- button "" [disabled]:
+  - generic: 
+- text: 前往
+- spinbutton: "1"
+- text: 页
+- text:  
+
+## 连接用户完整栏目 · 1
+口径：平台固定月度及30天环比；无90天选项
+
+- tablist:
+  - tab "达人概览":
+    - generic: 达人概览
+  - tab "商业能力":
+    - generic: 商业能力
+  - tab "创作能力":
+    - generic: 创作能力
+  - tab "履约能力":
+    - generic: 履约能力
+  - tab "连接用户" [selected]:
+    - generic: 连接用户
+- tabpanel "连接用户"
+- heading "连接用户分布" [level=2]
+- textbox
+- generic: 行业：
+- generic: 不限
+- generic: 连接用户数
+- generic: 21,079,931
+- generic: 30天环比 +23%
+- generic: 了解
+- generic: 11,960,024
+- generic: 30天环比 +29.7%
+- generic: 兴趣
+- generic: 4,369,065
+- generic: 30天环比 +3.2%
+- generic: 喜欢
+- generic: 4,750,821
+- generic: 30天环比 +29%
+- generic: 追随
+- generic: "21"
+- generic: 30天环比 -83.7%
+- heading "连接用户趋势" [level=2]
+- heading "连接用户漏斗" [level=2]
+- generic: 洞察“达人”和“已观看视频的去重用户”之间的远近关系
+- button "查看全部":
+  - generic: 查看全部
+- generic: 了解
+- generic: 56.7%
+- generic: 1,196w
+- generic: 兴趣
+- generic: 20.7%
+- generic: 436.9w
+- generic: 喜欢
+- generic: 22.5%
+- generic: 475.1w
+- generic: 追随
+- generic: 0%
+- generic: "21"
+- heading "种草型达人" [level=2]
+- generic: 总结
+- paragraph:
+  - text: 月度连接总用户数
+  - strong: 2,108w，环比 +23%
+- paragraph:
+  - text: 位于行业内
+  - strong: TOP 3%
+- generic: 连接用户类型
+- paragraph:
+  - text: 触达用户
+  - strong: 18-23岁居多，女性居多
+- paragraph:
+  - text: 集中
+  - strong: 分布在一线城市
+
+## 连接用户完整栏目 · 2
+口径：平台固定月度及30天环比；无90天选项
+
+- tablist:
+  - tab "达人概览":
+    - generic: 达人概览
+  - tab "商业能力":
+    - generic: 商业能力
+  - tab "创作能力":
+    - generic: 创作能力
+  - tab "履约能力":
+    - generic: 履约能力
+  - tab "连接用户" [selected]:
+    - generic: 连接用户
+- tabpanel "连接用户"
+- heading "连接用户分布" [level=2]
+- textbox
+- generic: 行业：
+- generic: 不限
+- generic: 连接用户数
+- generic: 21,079,931
+- generic: 30天环比 +23%
+- generic: 了解
+- generic: 11,960,024
+- generic: 30天环比 +29.7%
+- generic: 兴趣
+- generic: 4,369,065
+- generic: 30天环比 +3.2%
+- generic: 喜欢
+- generic: 4,750,821
+- generic: 30天环比 +29%
+- generic: 追随
+- generic: "21"
+- generic: 30天环比 -83.7%
+- heading "连接用户趋势" [level=2]
+- heading "连接用户漏斗" [level=2]
+- generic: 洞察“达人”和“已观看视频的去重用户”之间的远近关系
+- button "查看全部":
+  - generic: 查看全部
+- generic: 了解
+- generic: 56.7%
+- generic: 1,196w
+- generic: 兴趣
+- generic: 20.7%
+- generic: 436.9w
+- generic: 喜欢
+- generic: 22.5%
+- generic: 475.1w
+- generic: 追随
+- generic: 0%
+- generic: "21"
+- heading "种草型达人" [level=2]
+- generic: 总结
+- paragraph:
+  - text: 月度连接总用户数
+  - strong: 2,108w，环比 +23%
+- paragraph:
+  - text: 位于行业内
+  - strong: TOP 3%
+- generic: 连接用户类型
+- paragraph:
+  - text: 触达用户
+  - strong: 18-23岁居多，女性居多
+- paragraph:
+  - text: 集中
+  - strong: 分布在一线城市
+- generic: 连接用户来源
+- text: 流量来源
+- generic: 暂无数据
+- generic: 内容一级标签
+- generic: 暂无数据
+- generic: 内容二级标签
+- generic: 暂无数据
+- generic: 连接用户画像
+- group "checkbox-group":
+  - checkbox "观众画像" [checked]:
+    - checkbox "观众画像" [checked]
+    - generic: 观众画像
+  - checkbox "粉丝画像":
+    - checkbox "粉丝画像"
+    - generic: 粉丝画像
+  - checkbox "铁粉画像":
+    - checkbox "铁粉画像"
+    - generic: 铁粉画像
+- generic: 暂无画像数据
+- generic: 加载中...
+
+## 连接用户完整栏目 · 3
+口径：平台固定月度及30天环比；无90天选项
+
+- tablist:
+  - tab "达人概览":
+    - generic: 达人概览
+  - tab "商业能力":
+    - generic: 商业能力
+  - tab "创作能力":
+    - generic: 创作能力
+  - tab "履约能力":
+    - generic: 履约能力
+  - tab "连接用户" [selected]:
+    - generic: 连接用户
+- tabpanel "连接用户"
+- heading "连接用户分布" [level=2]
+- textbox
+- generic: 行业：
+- generic: 不限
+- generic: 连接用户数
+- generic: 21,079,931
+- generic: 30天环比 +23%
+- generic: 了解
+- generic: 11,960,024
+- generic: 30天环比 +29.7%
+- generic: 兴趣
+- generic: 4,369,065
+- generic: 30天环比 +3.2%
+- generic: 喜欢
+- generic: 4,750,821
+- generic: 30天环比 +29%
+- generic: 追随
+- generic: "21"
+- generic: 30天环比 -83.7%
+- heading "连接用户趋势" [level=2]
+- heading "连接用户漏斗" [level=2]
+- generic: 洞察“达人”和“已观看视频的去重用户”之间的远近关系
+- button "查看全部":
+  - generic: 查看全部
+- generic: 了解
+- generic: 56.7%
+- generic: 1,196w
+- generic: 兴趣
+- generic: 20.7%
+- generic: 436.9w
+- generic: 喜欢
+- generic: 22.5%
+- generic: 475.1w
+- generic: 追随
+- generic: 0%
+- generic: "21"
+- heading "种草型达人" [level=2]
+- generic: 总结
+- paragraph:
+  - text: 月度连接总用户数
+  - strong: 2,108w，环比 +23%
+- paragraph:
+  - text: 位于行业内
+  - strong: TOP 3%
+- generic: 连接用户类型
+- paragraph:
+  - text: 触达用户
+  - strong: 18-23岁居多，女性居多
+- paragraph:
+  - text: 集中
+  - strong: 分布在一线城市
+- generic: 连接用户来源
+- generic: 流量来源
+- generic: 内容一级标签
+- button "星图视频":
+  - generic: 星图视频
+- generic: 内容二级标签
+- button "旅行":
+  - generic: 旅行
+- generic: 连接用户画像
+- group "checkbox-group":
+  - checkbox "观众画像" [checked]:
+    - checkbox "观众画像" [checked]
+    - generic: 观众画像
+  - checkbox "粉丝画像":
+    - checkbox "粉丝画像"
+    - generic: 粉丝画像
+  - checkbox "铁粉画像":
+    - checkbox "铁粉画像"
+    - generic: 铁粉画像
+- paragraph: 性别分布
+- generic: 男性占比
+- generic: 25.4%
+- generic: 女性占比
+- generic: 74.6%
+- paragraph: 年龄分布
+- paragraph: 全国省份分布
+- text: 地域占比 TOP10
+- group "checkbox-group":
+  - checkbox "省份" [checked]:
+    - checkbox "省份" [checked]
+    - generic: 省份
+  - checkbox "城市":
+    - checkbox "城市"
+    - generic: 城市
+- paragraph: 城市等级分布
+- paragraph: 兴趣分布
+- paragraph: 八大人群占比
+- paragraph: 设备分布
+
+## 连接用户 · 粉丝画像
+口径：平台画像固定口径
+
+- tablist:
+  - tab "达人概览":
+    - generic: 达人概览
+  - tab "商业能力":
+    - generic: 商业能力
+  - tab "创作能力":
+    - generic: 创作能力
+  - tab "履约能力":
+    - generic: 履约能力
+  - tab "连接用户" [selected]:
+    - generic: 连接用户
+- tabpanel "连接用户"
+- heading "连接用户分布" [level=2]
+- textbox
+- generic: 行业：
+- generic: 不限
+- generic: 连接用户数
+- generic: 21,079,931
+- generic: 30天环比 +23%
+- generic: 了解
+- generic: 11,960,024
+- generic: 30天环比 +29.7%
+- generic: 兴趣
+- generic: 4,369,065
+- generic: 30天环比 +3.2%
+- generic: 喜欢
+- generic: 4,750,821
+- generic: 30天环比 +29%
+- generic: 追随
+- generic: "21"
+- generic: 30天环比 -83.7%
+- heading "连接用户趋势" [level=2]
+- heading "连接用户漏斗" [level=2]
+- generic: 洞察“达人”和“已观看视频的去重用户”之间的远近关系
+- button "查看全部":
+  - generic: 查看全部
+- generic: 了解
+- generic: 56.7%
+- generic: 1,196w
+- generic: 兴趣
+- generic: 20.7%
+- generic: 436.9w
+- generic: 喜欢
+- generic: 22.5%
+- generic: 475.1w
+- generic: 追随
+- generic: 0%
+- generic: "21"
+- heading "种草型达人" [level=2]
+- generic: 总结
+- paragraph:
+  - text: 月度连接总用户数
+  - strong: 2,108w，环比 +23%
+- paragraph:
+  - text: 位于行业内
+  - strong: TOP 3%
+- generic: 连接用户类型
+- paragraph:
+  - text: 触达用户
+  - strong: 18-23岁居多，女性居多
+- paragraph:
+  - text: 集中
+  - strong: 分布在一线城市
+- generic: 连接用户来源
+- generic: 流量来源
+- generic: 内容一级标签
+- button "星图视频":
+  - generic: 星图视频
+- generic: 内容二级标签
+- button "旅行":
+  - generic: 旅行
+- generic: 连接用户画像
+- group "checkbox-group":
+  - checkbox "观众画像":
+    - checkbox "观众画像"
+    - generic: 观众画像
+  - checkbox "粉丝画像" [checked]:
+    - checkbox "粉丝画像" [checked]
+    - generic: 粉丝画像
+  - checkbox "铁粉画像":
+    - checkbox "铁粉画像"
+    - generic: 铁粉画像
+- paragraph: 性别分布
+- generic: 男性占比
+- generic: 22.8%
+- generic: 女性占比
+- generic: 77.2%
+- paragraph: 年龄分布
+- paragraph: 全国省份分布
+- text: 地域占比 TOP10
+- group "checkbox-group":
+  - checkbox "省份" [checked]:
+    - checkbox "省份" [checked]
+    - generic: 省份
+  - checkbox "城市":
+    - checkbox "城市"
+    - generic: 城市
+- paragraph: 城市等级分布
+- paragraph: 兴趣分布
+- paragraph: 八大人群占比
+- paragraph: 设备分布
+
+## 连接用户 · 铁粉画像 · 1
+口径：平台画像固定口径，省份分布
+
+- tablist:
+  - tab "达人概览":
+    - generic: 达人概览
+  - tab "商业能力":
+    - generic: 商业能力
+  - tab "创作能力":
+    - generic: 创作能力
+  - tab "履约能力":
+    - generic: 履约能力
+  - tab "连接用户" [selected]:
+    - generic: 连接用户
+- tabpanel "连接用户"
+- heading "连接用户分布" [level=2]
+- textbox
+- generic: 行业：
+- generic: 不限
+- generic: 连接用户数
+- generic: 21,079,931
+- generic: 30天环比 +23%
+- generic: 了解
+- generic: 11,960,024
+- generic: 30天环比 +29.7%
+- generic: 兴趣
+- generic: 4,369,065
+- generic: 30天环比 +3.2%
+- generic: 喜欢
+- generic: 4,750,821
+- generic: 30天环比 +29%
+- generic: 追随
+- generic: "21"
+- generic: 30天环比 -83.7%
+- heading "连接用户趋势" [level=2]
+- heading "连接用户漏斗" [level=2]
+- generic: 洞察“达人”和“已观看视频的去重用户”之间的远近关系
+- button "查看全部":
+  - generic: 查看全部
+- generic: 了解
+- generic: 56.7%
+- generic: 1,196w
+- generic: 兴趣
+- generic: 20.7%
+- generic: 436.9w
+- generic: 喜欢
+- generic: 22.5%
+- generic: 475.1w
+- generic: 追随
+- generic: 0%
+- generic: "21"
+- heading "种草型达人" [level=2]
+- generic: 总结
+- paragraph:
+  - text: 月度连接总用户数
+  - strong: 2,108w，环比 +23%
+- paragraph:
+  - text: 位于行业内
+  - strong: TOP 3%
+- generic: 连接用户类型
+- paragraph:
+  - text: 触达用户
+  - strong: 18-23岁居多，女性居多
+- paragraph:
+  - text: 集中
+  - strong: 分布在一线城市
+- generic: 连接用户来源
+- generic: 流量来源
+- generic: 内容一级标签
+- button "星图视频":
+  - generic: 星图视频
+- generic: 内容二级标签
+- button "旅行":
+  - generic: 旅行
+- generic: 连接用户画像
+- group "checkbox-group":
+  - checkbox "观众画像":
+    - checkbox "观众画像"
+    - generic: 观众画像
+  - checkbox "粉丝画像":
+    - checkbox "粉丝画像"
+    - generic: 粉丝画像
+  - checkbox "铁粉画像" [checked]:
+    - checkbox "铁粉画像" [checked]
+    - generic: 铁粉画像
+- paragraph: 年龄分布
+- paragraph: 全国省份分布
+- text: 地域占比 TOP10
+- group "checkbox-group":
+  - checkbox "省份" [checked]:
+    - checkbox "省份" [checked]
+    - generic: 省份
+  - checkbox "城市":
+    - checkbox "城市"
+    - generic: 城市
+- paragraph: 城市等级分布
+- paragraph: 兴趣分布
+- paragraph: 八大人群占比
+- paragraph: 设备分布
+
+## 铁粉 · 城市分布
+口径：平台画像固定口径
+
+- tablist:
+  - tab "达人概览":
+    - generic: 达人概览
+  - tab "商业能力":
+    - generic: 商业能力
+  - tab "创作能力":
+    - generic: 创作能力
+  - tab "履约能力":
+    - generic: 履约能力
+  - tab "连接用户" [selected]:
+    - generic: 连接用户
+- tabpanel "连接用户"
+- heading "连接用户分布" [level=2]
+- textbox
+- generic: 行业：
+- generic: 不限
+- generic: 连接用户数
+- generic: 21,079,931
+- generic: 30天环比 +23%
+- generic: 了解
+- generic: 11,960,024
+- generic: 30天环比 +29.7%
+- generic: 兴趣
+- generic: 4,369,065
+- generic: 30天环比 +3.2%
+- generic: 喜欢
+- generic: 4,750,821
+- generic: 30天环比 +29%
+- generic: 追随
+- generic: "21"
+- generic: 30天环比 -83.7%
+- heading "连接用户趋势" [level=2]
+- heading "连接用户漏斗" [level=2]
+- generic: 洞察“达人”和“已观看视频的去重用户”之间的远近关系
+- button "查看全部":
+  - generic: 查看全部
+- generic: 了解
+- generic: 56.7%
+- generic: 1,196w
+- generic: 兴趣
+- generic: 20.7%
+- generic: 436.9w
+- generic: 喜欢
+- generic: 22.5%
+- generic: 475.1w
+- generic: 追随
+- generic: 0%
+- generic: "21"
+- heading "种草型达人" [level=2]
+- generic: 总结
+- paragraph:
+  - text: 月度连接总用户数
+  - strong: 2,108w，环比 +23%
+- paragraph:
+  - text: 位于行业内
+  - strong: TOP 3%
+- generic: 连接用户类型
+- paragraph:
+  - text: 触达用户
+  - strong: 18-23岁居多，女性居多
+- paragraph:
+  - text: 集中
+  - strong: 分布在一线城市
+- generic: 连接用户来源
+- generic: 流量来源
+- generic: 内容一级标签
+- button "星图视频":
+  - generic: 星图视频
+- generic: 内容二级标签
+- button "旅行":
+  - generic: 旅行
+- generic: 连接用户画像
+- group "checkbox-group":
+  - checkbox "观众画像":
+    - checkbox "观众画像"
+    - generic: 观众画像
+  - checkbox "粉丝画像":
+    - checkbox "粉丝画像"
+    - generic: 粉丝画像
+  - checkbox "铁粉画像" [checked]:
+    - checkbox "铁粉画像" [checked]
+    - generic: 铁粉画像
+- paragraph: 年龄分布
+- paragraph: 全国省份分布
+- text: 地域占比 TOP10
+- group "checkbox-group":
+  - checkbox "省份":
+    - checkbox "省份"
+    - generic: 省份
+  - checkbox "城市" [checked]:
+    - checkbox "城市" [checked]
+    - generic: 城市
+- paragraph: 城市等级分布
+- paragraph: 兴趣分布
+- paragraph: 八大人群占比
+- paragraph: 设备分布
+
+## 连接用户 · 粉丝画像 · 1
+口径：平台画像固定口径，城市分布
+
+- tablist:
+  - tab "达人概览":
+    - generic: 达人概览
+  - tab "商业能力":
+    - generic: 商业能力
+  - tab "创作能力":
+    - generic: 创作能力
+  - tab "履约能力":
+    - generic: 履约能力
+  - tab "连接用户" [selected]:
+    - generic: 连接用户
+- tabpanel "连接用户"
+- heading "连接用户分布" [level=2]
+- textbox
+- generic: 行业：
+- generic: 不限
+- generic: 连接用户数
+- generic: 21,079,931
+- generic: 30天环比 +23%
+- generic: 了解
+- generic: 11,960,024
+- generic: 30天环比 +29.7%
+- generic: 兴趣
+- generic: 4,369,065
+- generic: 30天环比 +3.2%
+- generic: 喜欢
+- generic: 4,750,821
+- generic: 30天环比 +29%
+- generic: 追随
+- generic: "21"
+- generic: 30天环比 -83.7%
+- heading "连接用户趋势" [level=2]
+- heading "连接用户漏斗" [level=2]
+- generic: 洞察“达人”和“已观看视频的去重用户”之间的远近关系
+- button "查看全部":
+  - generic: 查看全部
+- generic: 了解
+- generic: 56.7%
+- generic: 1,196w
+- generic: 兴趣
+- generic: 20.7%
+- generic: 436.9w
+- generic: 喜欢
+- generic: 22.5%
+- generic: 475.1w
+- generic: 追随
+- generic: 0%
+- generic: "21"
+- heading "种草型达人" [level=2]
+- generic: 总结
+- paragraph:
+  - text: 月度连接总用户数
+  - strong: 2,108w，环比 +23%
+- paragraph:
+  - text: 位于行业内
+  - strong: TOP 3%
+- generic: 连接用户类型
+- paragraph:
+  - text: 触达用户
+  - strong: 18-23岁居多，女性居多
+- paragraph:
+  - text: 集中
+  - strong: 分布在一线城市
+- generic: 连接用户来源
+- generic: 流量来源
+- generic: 内容一级标签
+- button "星图视频":
+  - generic: 星图视频
+- generic: 内容二级标签
+- button "旅行":
+  - generic: 旅行
+- generic: 连接用户画像
+- group "checkbox-group":
+  - checkbox "观众画像":
+    - checkbox "观众画像"
+    - generic: 观众画像
+  - checkbox "粉丝画像" [checked]:
+    - checkbox "粉丝画像" [checked]
+    - generic: 粉丝画像
+  - checkbox "铁粉画像":
+    - checkbox "铁粉画像"
+    - generic: 铁粉画像
+- paragraph: 性别分布
+- generic: 男性占比
+- generic: 22.8%
+- generic: 女性占比
+- generic: 77.2%
+- paragraph: 年龄分布
+- paragraph: 全国省份分布
+- text: 地域占比 TOP10
+- group "checkbox-group":
+  - checkbox "省份":
+    - checkbox "省份"
+    - generic: 省份
+  - checkbox "城市" [checked]:
+    - checkbox "城市" [checked]
+    - generic: 城市
+- paragraph: 城市等级分布
+- paragraph: 兴趣分布
+- paragraph: 八大人群占比
+- paragraph: 设备分布
+
+## 观众 · 城市分布
+口径：平台画像固定口径
+
+- tablist:
+  - tab "达人概览":
+    - generic: 达人概览
+  - tab "商业能力":
+    - generic: 商业能力
+  - tab "创作能力":
+    - generic: 创作能力
+  - tab "履约能力":
+    - generic: 履约能力
+  - tab "连接用户" [selected]:
+    - generic: 连接用户
+- tabpanel "连接用户"
+- heading "连接用户分布" [level=2]
+- textbox
+- generic: 行业：
+- generic: 不限
+- generic: 连接用户数
+- generic: 21,079,931
+- generic: 30天环比 +23%
+- generic: 了解
+- generic: 11,960,024
+- generic: 30天环比 +29.7%
+- generic: 兴趣
+- generic: 4,369,065
+- generic: 30天环比 +3.2%
+- generic: 喜欢
+- generic: 4,750,821
+- generic: 30天环比 +29%
+- generic: 追随
+- generic: "21"
+- generic: 30天环比 -83.7%
+- heading "连接用户趋势" [level=2]
+- heading "连接用户漏斗" [level=2]
+- generic: 洞察“达人”和“已观看视频的去重用户”之间的远近关系
+- button "查看全部":
+  - generic: 查看全部
+- generic: 了解
+- generic: 56.7%
+- generic: 1,196w
+- generic: 兴趣
+- generic: 20.7%
+- generic: 436.9w
+- generic: 喜欢
+- generic: 22.5%
+- generic: 475.1w
+- generic: 追随
+- generic: 0%
+- generic: "21"
+- heading "种草型达人" [level=2]
+- generic: 总结
+- paragraph:
+  - text: 月度连接总用户数
+  - strong: 2,108w，环比 +23%
+- paragraph:
+  - text: 位于行业内
+  - strong: TOP 3%
+- generic: 连接用户类型
+- paragraph:
+  - text: 触达用户
+  - strong: 18-23岁居多，女性居多
+- paragraph:
+  - text: 集中
+  - strong: 分布在一线城市
+- generic: 连接用户来源
+- generic: 流量来源
+- generic: 内容一级标签
+- button "星图视频":
+  - generic: 星图视频
+- generic: 内容二级标签
+- button "旅行":
+  - generic: 旅行
+- generic: 连接用户画像
+- group "checkbox-group":
+  - checkbox "观众画像" [checked]:
+    - checkbox "观众画像" [checked]
+    - generic: 观众画像
+  - checkbox "粉丝画像":
+    - checkbox "粉丝画像"
+    - generic: 粉丝画像
+  - checkbox "铁粉画像":
+    - checkbox "铁粉画像"
+    - generic: 铁粉画像
+- paragraph: 性别分布
+- generic: 男性占比
+- generic: 25.4%
+- generic: 女性占比
+- generic: 74.6%
+- paragraph: 年龄分布
+- paragraph: 全国省份分布
+- text: 地域占比 TOP10
+- group "checkbox-group":
+  - checkbox "省份":
+    - checkbox "省份"
+    - generic: 省份
+  - checkbox "城市" [checked]:
+    - checkbox "城市" [checked]
+    - generic: 城市
+- paragraph: 城市等级分布
+- paragraph: 兴趣分布
+- paragraph: 八大人群占比
+- paragraph: 设备分布
+
+## 履约能力与行业图表 · 1
+口径：近90天
+
+- tablist:
+  - tab "达人概览":
+    - generic: 达人概览
+  - tab "商业能力":
+    - generic: 商业能力
+  - tab "创作能力":
+    - generic: 创作能力
+  - tab "履约能力" [selected]:
+    - generic: 履约能力
+  - tab "连接用户":
+    - generic: 连接用户
+- tabpanel "履约能力"
+- heading "履约能力分析" [level=2]
+- textbox
+- generic: 数据范围：
+- generic: 近90天
+- generic: 48h消息回复率
+- heading "14.29" [level=2]
+- generic: "%"
+- generic: 好评率
+- heading "-" [level=2]
+- generic: 信用分
+- heading "70" [level=2]
+- generic: 信用普通
+- generic: 合作行业数
+- heading "3" [level=2]
+- generic: 合作商单数
+- heading "3" [level=2]
+- generic: 进行中任务数
+- heading "0" [level=2]
+- generic: 最大同时进行任务数
+- heading "1" [level=2]
+- generic: 合作行业商单分析
+- generic: 合作行业播放量分析
+
+## 达人概览完整栏目 · 1
+口径：商业与履约近90天；代表作品与月度画像保持平台口径
+
+- tablist:
+  - tab "达人概览" [selected]:
+    - generic: 达人概览
+  - tab "商业能力":
+    - generic: 商业能力
+  - tab "创作能力":
+    - generic: 创作能力
+  - tab "履约能力":
+    - generic: 履约能力
+  - tab "连接用户":
+    - generic: 连接用户
+- tabpanel "达人概览"
+- heading "商业能力" [level=2]
+- generic: 衡量达人过往商单效果
+- textbox
+- generic: 数据范围：
+- generic: 近90天
+- button "查看全部":
+  - generic: 查看全部
+- generic: 达人主页升级后，原星图指数五维图已下线，你可通过查看下方数据评估达人的「传播价值」「种草价值」和「转化价值」。
+- generic: 传播价值
+- generic: 个人视频
+- generic: 星图视频
+- group "checkbox-group":
+  - checkbox "只看指派" [checked]
+  - generic: 只看指派
+- group "checkbox-group":
+  - checkbox "排除营销流量" [checked]
+  - generic: 排除营销流量
+- generic: 播放量中位数
+- generic: 402w
+- generic: 优于
+- generic: 99.66%
+- generic: 同类型达人
+- generic: 预期CPM
+- generic: "36"
+- generic: 完播率
+- generic: 2%
+- generic: 优于
+- generic: 93.2%
+- generic: 同类型达人
+- generic: 互动率
+- generic: 4.3%
+- generic: 优于
+- generic: 91.39%
+- generic: 同类型达人
+- generic: 种草价值
+- generic: 商单视频看后搜率
+- generic: 0.1% - 0.25%
+- generic: 优于
+- generic: 75%
+- generic: 同类型达人
+- generic: 个人视频看后搜率
+- generic: <0.02%
+- generic: 优于
+- generic: 75%
+- generic: 同类型达人
+- generic: A3增长数
+- generic: ">100,000"
+- generic: 优于
+- generic: 90%
+- generic: 同类型达人
+- generic: 进店成本
+- generic: "-"
+- generic: 转化价值
+- generic: 相关视频数
+- generic: "3"
+- generic: 组件点击率
+- generic: 2%-4%
+- generic: CPC
+- generic: 22-24
+- heading "历史合作行业" [level=3]
+- text: 行业占比
+- generic: 3C数码家电(33%)
+- generic: 出行旅游(33%)
+- text: 类目
+- generic: 一级类目
+- generic: 二级类目
+- generic: 一级类目
+- generic: 电器
+- heading "创作能力" [level=2]
+- generic: 包括达人内容类型及内容数据表现
+- textbox "请输入关键词搜索"
+- button "查看全部":
+  - generic: 查看全部
+- generic: 个人爆文
+- generic: "好激动啊！什么时候可以去湾湾旅游😭 #真实生活分享计划 #交换世界计划 #超会玩派对 #我的夏日实况更新中 #创作者扶持计划"
+- generic: 播放量
+- generic: 3,440.1w
+- generic: 点赞量
+- generic: 76.5w
+- generic: 评论量
+- generic: 9,552
+- generic: 商单爆文
+- generic: "3.5k拿下大兴安岭追秋！😡 有的是法子！#旅游出行逛名创#名创优品#名创新5A景区 #交换世界计划"
+- generic: 播放量
+- generic: 777.6w
+- generic: 点赞量
+- generic: 21.7w
+- generic: 评论量
+- generic: 7,776
+- generic: 代表视频
+- generic: "要免签！第一次出国？海岛预算1500拿下！😡 越南🇻🇳富国岛攻略！#超会玩计划 #真实生活分享计划 #富国岛 #青年创作者扶持计划 #交换世界计划"
+- generic: 播放量
+- generic: 1,103.4w
+- generic: 点赞量
+- generic: 48.7w
+- generic: 评论量
+- generic: 1.7w
+- generic: 最新视频
+- generic: "只想免签！去海岛度假！你的工资可以去哪？ 😡收好了！这五个！#交换世界计划 #交换100个旅途故事 #真实生活分享计划 #免签海岛 #挑战极限预算去旅行"
+- generic: 播放量
+- generic: 126.6w
+- generic: 点赞量
+- generic: 3.9w
+- generic: 评论量
+- generic: 1,954
+
+## 达人概览完整栏目 · 3
+口径：商业与履约近90天；代表作品与月度画像保持平台口径
+
+- tablist:
+  - tab "达人概览" [selected]:
+    - generic: 达人概览
+  - tab "商业能力":
+    - generic: 商业能力
+  - tab "创作能力":
+    - generic: 创作能力
+  - tab "履约能力":
+    - generic: 履约能力
+  - tab "连接用户":
+    - generic: 连接用户
+- tabpanel "达人概览"
+- heading "商业能力" [level=2]
+- generic: 衡量达人过往商单效果
+- textbox
+- generic: 数据范围：
+- generic: 近90天
+- button "查看全部":
+  - generic: 查看全部
+- generic: 达人主页升级后，原星图指数五维图已下线，你可通过查看下方数据评估达人的「传播价值」「种草价值」和「转化价值」。
+- generic: 传播价值
+- generic: 个人视频
+- generic: 星图视频
+- group "checkbox-group":
+  - checkbox "只看指派" [checked]
+  - generic: 只看指派
+- group "checkbox-group":
+  - checkbox "排除营销流量" [checked]
+  - generic: 排除营销流量
+- generic: 播放量中位数
+- generic: 402w
+- generic: 优于
+- generic: 99.66%
+- generic: 同类型达人
+- generic: 预期CPM
+- generic: "36"
+- generic: 完播率
+- generic: 2%
+- generic: 优于
+- generic: 93.2%
+- generic: 同类型达人
+- generic: 互动率
+- generic: 4.3%
+- generic: 优于
+- generic: 91.39%
+- generic: 同类型达人
+- generic: 种草价值
+- generic: 商单视频看后搜率
+- generic: 0.1% - 0.25%
+- generic: 优于
+- generic: 75%
+- generic: 同类型达人
+- generic: 个人视频看后搜率
+- generic: <0.02%
+- generic: 优于
+- generic: 75%
+- generic: 同类型达人
+- generic: A3增长数
+- generic: ">100,000"
+- generic: 优于
+- generic: 90%
+- generic: 同类型达人
+- generic: 进店成本
+- generic: "-"
+- generic: 转化价值
+- generic: 相关视频数
+- generic: "3"
+- generic: 组件点击率
+- generic: 2%-4%
+- generic: CPC
+- generic: 22-24
+- heading "历史合作行业" [level=3]
+- text: 行业占比
+- generic: 3C数码家电(33%)
+- generic: 出行旅游(33%)
+- text: 类目
+- generic: 一级类目
+- generic: 二级类目
+- generic: 一级类目
+- generic: 电器
+- heading "创作能力" [level=2]
+- generic: 包括达人内容类型及内容数据表现
+- textbox "请输入关键词搜索"
+- button "查看全部":
+  - generic: 查看全部
+- generic: 个人爆文
+- generic: "好激动啊！什么时候可以去湾湾旅游😭 #真实生活分享计划 #交换世界计划 #超会玩派对 #我的夏日实况更新中 #创作者扶持计划"
+- generic: 播放量
+- generic: 3,440.1w
+- generic: 点赞量
+- generic: 76.5w
+- generic: 评论量
+- generic: 9,552
+- generic: 商单爆文
+- generic: "3.5k拿下大兴安岭追秋！😡 有的是法子！#旅游出行逛名创#名创优品#名创新5A景区 #交换世界计划"
+- generic: 播放量
+- generic: 777.6w
+- generic: 点赞量
+- generic: 21.7w
+- generic: 评论量
+- generic: 7,776
+- generic: 代表视频
+- generic: "要免签！第一次出国？海岛预算1500拿下！😡 越南🇻🇳富国岛攻略！#超会玩计划 #真实生活分享计划 #富国岛 #青年创作者扶持计划 #交换世界计划"
+- generic: 播放量
+- generic: 1,103.4w
+- generic: 点赞量
+- generic: 48.7w
+- generic: 评论量
+- generic: 1.7w
+- generic: 最新视频
+- generic: "只想免签！去海岛度假！你的工资可以去哪？ 😡收好了！这五个！#交换世界计划 #交换100个旅途故事 #真实生活分享计划 #免签海岛 #挑战极限预算去旅行"
+- generic: 播放量
+- generic: 126.6w
+- generic: 点赞量
+- generic: 3.9w
+- generic: 评论量
+- generic: 1,954
+- heading "履约能力" [level=2]
+- generic: 达人过往的履约情况及合作表现
+- textbox
+- generic: 数据范围：
+- generic: 近90天
+- button "查看全部":
+  - generic: 查看全部
+- generic: 48h消息回复率
+- heading "14.29" [level=2]
+- generic: "%"
+- generic: 好评率
+- heading "-" [level=2]
+- generic: 信用分
+- heading "70" [level=2]
+- heading "连接用户漏斗" [level=2]
+- generic: 洞察“达人”和“已观看视频的去重用户”之间的远近关系
+- textbox
+- generic: 行业：
+- generic: 不限
+- button "查看全部":
+  - generic: 查看全部
+- generic: 了解
+- generic: 56.7%
+- generic: 1,196w
+- generic: 兴趣
+- generic: 20.7%
+- generic: 436.9w
+- generic: 喜欢
+- generic: 22.5%
+- generic: 475.1w
+- generic: 追随
+- generic: 0%
+- generic: "21"
+- heading "种草型达人" [level=2]
+- generic: 总结
+- paragraph:
+  - text: 月度连接总用户数
+  - strong: 2,108w，环比 +23%
+- paragraph:
+  - text: 位于行业内
+  - strong: TOP 3%
+- generic: 加载中...
+
+## 达人概览完整栏目 · 4
+口径：商业与履约近90天；代表作品与月度画像保持平台口径
+
+- tablist:
+  - tab "达人概览" [selected]:
+    - generic: 达人概览
+  - tab "商业能力":
+    - generic: 商业能力
+  - tab "创作能力":
+    - generic: 创作能力
+  - tab "履约能力":
+    - generic: 履约能力
+  - tab "连接用户":
+    - generic: 连接用户
+- tabpanel "达人概览"
+- heading "商业能力" [level=2]
+- generic: 衡量达人过往商单效果
+- textbox
+- generic: 数据范围：
+- generic: 近90天
+- button "查看全部":
+  - generic: 查看全部
+- generic: 达人主页升级后，原星图指数五维图已下线，你可通过查看下方数据评估达人的「传播价值」「种草价值」和「转化价值」。
+- generic: 传播价值
+- generic: 个人视频
+- generic: 星图视频
+- group "checkbox-group":
+  - checkbox "只看指派" [checked]
+  - generic: 只看指派
+- group "checkbox-group":
+  - checkbox "排除营销流量" [checked]
+  - generic: 排除营销流量
+- generic: 播放量中位数
+- generic: 402w
+- generic: 优于
+- generic: 99.66%
+- generic: 同类型达人
+- generic: 预期CPM
+- generic: "36"
+- generic: 完播率
+- generic: 2%
+- generic: 优于
+- generic: 93.2%
+- generic: 同类型达人
+- generic: 互动率
+- generic: 4.3%
+- generic: 优于
+- generic: 91.39%
+- generic: 同类型达人
+- generic: 种草价值
+- generic: 商单视频看后搜率
+- generic: 0.1% - 0.25%
+- generic: 优于
+- generic: 75%
+- generic: 同类型达人
+- generic: 个人视频看后搜率
+- generic: <0.02%
+- generic: 优于
+- generic: 75%
+- generic: 同类型达人
+- generic: A3增长数
+- generic: ">100,000"
+- generic: 优于
+- generic: 90%
+- generic: 同类型达人
+- generic: 进店成本
+- generic: "-"
+- generic: 转化价值
+- generic: 相关视频数
+- generic: "3"
+- generic: 组件点击率
+- generic: 2%-4%
+- generic: CPC
+- generic: 22-24
+- heading "历史合作行业" [level=3]
+- text: 行业占比
+- generic: 3C数码家电(33%)
+- generic: 出行旅游(33%)
+- text: 类目
+- generic: 一级类目
+- generic: 二级类目
+- generic: 一级类目
+- generic: 电器
+- heading "创作能力" [level=2]
+- generic: 包括达人内容类型及内容数据表现
+- textbox "请输入关键词搜索"
+- button "查看全部":
+  - generic: 查看全部
+- generic: 个人爆文
+- generic: "好激动啊！什么时候可以去湾湾旅游😭 #真实生活分享计划 #交换世界计划 #超会玩派对 #我的夏日实况更新中 #创作者扶持计划"
+- generic: 播放量
+- generic: 3,440.1w
+- generic: 点赞量
+- generic: 76.5w
+- generic: 评论量
+- generic: 9,552
+- generic: 商单爆文
+- generic: "3.5k拿下大兴安岭追秋！😡 有的是法子！#旅游出行逛名创#名创优品#名创新5A景区 #交换世界计划"
+- generic: 播放量
+- generic: 777.6w
+- generic: 点赞量
+- generic: 21.7w
+- generic: 评论量
+- generic: 7,776
+- generic: 代表视频
+- generic: "要免签！第一次出国？海岛预算1500拿下！😡 越南🇻🇳富国岛攻略！#超会玩计划 #真实生活分享计划 #富国岛 #青年创作者扶持计划 #交换世界计划"
+- generic: 播放量
+- generic: 1,103.4w
+- generic: 点赞量
+- generic: 48.7w
+- generic: 评论量
+- generic: 1.7w
+- generic: 最新视频
+- generic: "只想免签！去海岛度假！你的工资可以去哪？ 😡收好了！这五个！#交换世界计划 #交换100个旅途故事 #真实生活分享计划 #免签海岛 #挑战极限预算去旅行"
+- generic: 播放量
+- generic: 126.6w
+- generic: 点赞量
+- generic: 3.9w
+- generic: 评论量
+- generic: 1,954
+- heading "履约能力" [level=2]
+- generic: 达人过往的履约情况及合作表现
+- textbox
+- generic: 数据范围：
+- generic: 近90天
+- button "查看全部":
+  - generic: 查看全部
+- generic: 48h消息回复率
+- heading "14.29" [level=2]
+- generic: "%"
+- generic: 好评率
+- heading "-" [level=2]
+- generic: 信用分
+- heading "70" [level=2]
+- heading "连接用户漏斗" [level=2]
+- generic: 洞察“达人”和“已观看视频的去重用户”之间的远近关系
+- textbox
+- generic: 行业：
+- generic: 不限
+- button "查看全部":
+  - generic: 查看全部
+- generic: 了解
+- generic: 56.7%
+- generic: 1,196w
+- generic: 兴趣
+- generic: 20.7%
+- generic: 436.9w
+- generic: 喜欢
+- generic: 22.5%
+- generic: 475.1w
+- generic: 追随
+- generic: 0%
+- generic: "21"
+- heading "种草型达人" [level=2]
+- generic: 总结
+- paragraph:
+  - text: 月度连接总用户数
+  - strong: 2,108w，环比 +23%
+- paragraph:
+  - text: 位于行业内
+  - strong: TOP 3%
+- generic: 连接用户类型
+- paragraph:
+  - text: 触达用户
+  - strong: 18-23岁居多，女性居多
+- paragraph:
+  - text: 集中
+  - strong: 分布在一线城市
+
+## 创作栏目与作品列表第1页 · 1
+口径：表现图固定最新15条；作品列表2026-07-17至2026-10-14
+
+- tablist:
+  - tab "达人概览":
+    - generic: 达人概览
+  - tab "商业能力":
+    - generic: 商业能力
+  - tab "创作能力" [selected]:
+    - generic: 创作能力
+  - tab "履约能力":
+    - generic: 履约能力
+  - tab "连接用户":
+    - generic: 连接用户
+- tabpanel "创作能力"
+- heading "最新15个视频表现柱状图" [level=3]
+- group "checkbox-group":
+  - checkbox "排除营销流量"
+  - generic: 排除营销流量
+- group "checkbox-group":
+  - checkbox "全部" [checked]:
+    - checkbox "全部" [checked]
+    - generic: 全部
+  - checkbox "个人视频":
+    - checkbox "个人视频"
+    - generic: 个人视频
+  - checkbox "星图视频":
+    - checkbox "星图视频"
+    - generic: 星图视频
+- generic: 播放量
+- generic: 点赞量
+- generic: 评论量
+- generic: 转发量
+- generic: 结果概览
+- generic: 最新15个视频中最低转发量
+- generic: "1543"
+- generic: 最高转发量
+- generic: 21.8w
+- generic: 转发量均值为
+- generic: 5.8w
+- generic: 个人视频
+- generic: 星图视频
+- paragraph: 均值5.8w
+- heading "全部视频" [level=3]
+- group "checkbox-group":
+  - checkbox "全部" [checked]:
+    - checkbox "全部" [checked]
+    - generic: 全部
+  - checkbox "个人视频":
+    - checkbox "个人视频"
+    - generic: 个人视频
+  - checkbox "星图视频":
+    - checkbox "星图视频"
+    - generic: 星图视频
+- textbox "请输入关键词搜索"
+- textbox
+- textbox "开始日期": 2026-07-17
+- generic: ~
+- textbox "结束日期": 2026-10-14
+- generic: 全部 (33)
+- generic: 穷游旅行 (9)
+- generic: 海外旅行 (6)
+- generic: 国内旅行 (3)
+- generic: 海外城市旅行 (3)
+- generic: 异国旅行 (2)
+- generic: 泰国旅行 (2)
+- generic: 出行准备 (1)
+- generic: 地方美食 (1)
+- generic: 环球旅行 (1)
+- generic: 美食探索 (1)
+- generic: 其他 (18)
+- button "展开":
+  - generic: 展开
+- generic: 视频找不到了~
+- generic: 播放量
+- generic: "-"
+- generic: 点赞量
+- generic: "-"
+- generic: 评论量
+- generic: "-"
+- generic: "瑞士7k拿下😡这次你一定要学会！装到！ #交换100个旅途故事 #长长长假期旅行慢游 #交换世界计划 #挑战极限预算去旅行 #真实生活分享计划"
+- generic: 播放量
+- generic: 372w
+- generic: 点赞量
+- generic: 14.1w
+- generic: 评论量
+- generic: 4,443
+- generic: "听说大家的ip已经遍布全世界了！ 🤣都在哪？快晒一下！#交换100个旅途故事 #长长长假期旅行慢游 #交换世界计划 #国庆给生活放个长假 #全世界都知道中国人放假了"
+- generic: 播放量
+- generic: 473.2w
+- generic: 点赞量
+- generic: 9.5w
+- generic: 评论量
+- generic: 1.4w
+- generic: "3.5k拿下大兴安岭追秋！😡 有的是法子！#旅游出行逛名创#名创优品#名创新5A景区 #交换世界计划"
+- generic: 播放量
+- generic: 777.7w
+- generic: 点赞量
+- generic: 21.7w
+- generic: 评论量
+- generic: 7,778
+- generic: "适合躺平酒店便宜的免签海岛！3k攻略！ 😡普吉岛来啦！收好啦！#交换世界计划 #交换100个旅途故事 #挑战极限预算去旅行 #真实生活分享计划 #普吉岛"
+- generic: 泰国海岛游
+- generic: 泰国旅行
+- generic: 穷游旅行
+- generic: 播放量
+- generic: 547.2w
+- generic: 点赞量
+- generic: 15.8w
+- generic: 评论量
+- generic: 5,365
+- generic: "今年大兴安岭秋景好贵！但老师有的是办法！ 😡3.5k拿下啦！有没有要看攻略的！#跟着课本看秋日风光 #交换世界计划 #交换100个旅途故事 #大兴安岭的秋天 #真实生活分享计划"
+- generic: 播放量
+- generic: 430.6w
+- generic: 点赞量
+- generic: 15.9w
+- generic: 评论量
+- generic: 3,217
+- generic: "一线城市0元合集！最适合节假日的地方？ 😡毕竟溢价不高啊！#交换世界计划 #交换100个旅途故事 #真实生活分享计划 #挑战极限预算去旅行 #北上广深"
+- generic: 播放量
+- generic: 173.2w
+- generic: 点赞量
+- generic: 7.3w
+- generic: 评论量
+- generic: 1,139
+- generic: 视频找不到了~
+- generic: 异域风情
+- generic: 个人成长
+- generic: 播放量
+- generic: "-"
+- generic: 点赞量
+- generic: "-"
+- generic: 评论量
+- generic: "-"
+- button "" [disabled]:
+  - generic: 
+- list:
+  - listitem: "1"
+  - listitem: "2"
+  - listitem: "3"
+  - listitem: "4"
+  - listitem: "5"
+- button "":
+  - generic: 
+- generic: 内容类型分析
+- generic: 旅行
+- generic: 58.3%
+- generic: 随拍
+- generic: 16.7%
+- generic: 生活记录
+- generic: 8.3%
+- generic: 明星
+- generic: 8.3%
+- generic: 剧情
+- generic: 8.3%
+
+## 创作栏目与作品列表第1页 · 5
+口径：表现图固定最新15条；作品列表2026-07-17至2026-10-14
+
+- tablist:
+  - tab "达人概览":
+    - generic: 达人概览
+  - tab "商业能力":
+    - generic: 商业能力
+  - tab "创作能力" [selected]:
+    - generic: 创作能力
+  - tab "履约能力":
+    - generic: 履约能力
+  - tab "连接用户":
+    - generic: 连接用户
+- tabpanel "创作能力"
+- heading "最新15个视频表现柱状图" [level=3]
+- group "checkbox-group":
+  - checkbox "排除营销流量"
+  - generic: 排除营销流量
+- group "checkbox-group":
+  - checkbox "全部" [checked]:
+    - checkbox "全部" [checked]
+    - generic: 全部
+  - checkbox "个人视频":
+    - checkbox "个人视频"
+    - generic: 个人视频
+  - checkbox "星图视频":
+    - checkbox "星图视频"
+    - generic: 星图视频
+- generic: 播放量
+- generic: 点赞量
+- generic: 评论量
+- generic: 转发量
+- generic: 结果概览
+- generic: 最新15个视频中最低转发量
+- generic: "1543"
+- generic: 最高转发量
+- generic: 21.8w
+- generic: 转发量均值为
+- generic: 5.8w
+- generic: 个人视频
+- generic: 星图视频
+- paragraph: 均值5.8w
+- heading "全部视频" [level=3]
+- group "checkbox-group":
+  - checkbox "全部" [checked]:
+    - checkbox "全部" [checked]
+    - generic: 全部
+  - checkbox "个人视频":
+    - checkbox "个人视频"
+    - generic: 个人视频
+  - checkbox "星图视频":
+    - checkbox "星图视频"
+    - generic: 星图视频
+- textbox "请输入关键词搜索"
+- textbox
+- textbox "开始日期": 2026-07-17
+- generic: ~
+- textbox "结束日期": 2026-10-14
+- generic: 全部 (33)
+- generic: 穷游旅行 (9)
+- generic: 海外旅行 (6)
+- generic: 国内旅行 (3)
+- generic: 海外城市旅行 (3)
+- generic: 异国旅行 (2)
+- generic: 泰国旅行 (2)
+- generic: 出行准备 (1)
+- generic: 地方美食 (1)
+- generic: 环球旅行 (1)
+- generic: 美食探索 (1)
+- generic: 其他 (18)
+- button "展开":
+  - generic: 展开
+- generic: 视频找不到了~
+- generic: 播放量
+- generic: "-"
+- generic: 点赞量
+- generic: "-"
+- generic: 评论量
+- generic: "-"
+- generic: "瑞士7k拿下😡这次你一定要学会！装到！ #交换100个旅途故事 #长长长假期旅行慢游 #交换世界计划 #挑战极限预算去旅行 #真实生活分享计划"
+- generic: 播放量
+- generic: 372w
+- generic: 点赞量
+- generic: 14.1w
+- generic: 评论量
+- generic: 4,443
+- generic: "听说大家的ip已经遍布全世界了！ 🤣都在哪？快晒一下！#交换100个旅途故事 #长长长假期旅行慢游 #交换世界计划 #国庆给生活放个长假 #全世界都知道中国人放假了"
+- generic: 播放量
+- generic: 473.2w
+- generic: 点赞量
+- generic: 9.5w
+- generic: 评论量
+- generic: 1.4w
+- generic: "3.5k拿下大兴安岭追秋！😡 有的是法子！#旅游出行逛名创#名创优品#名创新5A景区 #交换世界计划"
+- generic: 播放量
+- generic: 777.7w
+- generic: 点赞量
+- generic: 21.7w
+- generic: 评论量
+- generic: 7,778
+- generic: "适合躺平酒店便宜的免签海岛！3k攻略！ 😡普吉岛来啦！收好啦！#交换世界计划 #交换100个旅途故事 #挑战极限预算去旅行 #真实生活分享计划 #普吉岛"
+- generic: 泰国海岛游
+- generic: 泰国旅行
+- generic: 穷游旅行
+- generic: 播放量
+- generic: 547.2w
+- generic: 点赞量
+- generic: 15.8w
+- generic: 评论量
+- generic: 5,365
+- generic: "今年大兴安岭秋景好贵！但老师有的是办法！ 😡3.5k拿下啦！有没有要看攻略的！#跟着课本看秋日风光 #交换世界计划 #交换100个旅途故事 #大兴安岭的秋天 #真实生活分享计划"
+- generic: 播放量
+- generic: 430.6w
+- generic: 点赞量
+- generic: 15.9w
+- generic: 评论量
+- generic: 3,217
+- generic: "一线城市0元合集！最适合节假日的地方？ 😡毕竟溢价不高啊！#交换世界计划 #交换100个旅途故事 #真实生活分享计划 #挑战极限预算去旅行 #北上广深"
+- generic: 播放量
+- generic: 173.2w
+- generic: 点赞量
+- generic: 7.3w
+- generic: 评论量
+- generic: 1,139
+- generic: 视频找不到了~
+- generic: 异域风情
+- generic: 个人成长
+- generic: 播放量
+- generic: "-"
+- generic: 点赞量
+- generic: "-"
+- generic: 评论量
+- generic: "-"
+- button "" [disabled]:
+  - generic: 
+- list:
+  - listitem: "1"
+  - listitem: "2"
+  - listitem: "3"
+  - listitem: "4"
+  - listitem: "5"
+- button "":
+  - generic: 
+- generic: 内容类型分析
+- generic: 旅行
+- generic: 58.3%
+- generic: 随拍
+- generic: 16.7%
+- generic: 生活记录
+- generic: 8.3%
+- generic: 明星
+- generic: 8.3%
+- generic: 剧情
+- generic: 8.3%
+- generic: 热词分析
+- group "checkbox-group":
+  - checkbox "评论热词" [checked]:
+    - checkbox "评论热词" [checked]
+    - generic: 评论热词
+  - checkbox "内容热词":
+    - checkbox "内容热词"
+    - generic: 内容热词
+- generic: 暂无数据
+- generic: 加载中...
+
+## 创作栏目与作品列表第1页 · 6
+口径：表现图固定最新15条；作品列表2026-07-17至2026-10-14
+
+- tablist:
+  - tab "达人概览":
+    - generic: 达人概览
+  - tab "商业能力":
+    - generic: 商业能力
+  - tab "创作能力" [selected]:
+    - generic: 创作能力
+  - tab "履约能力":
+    - generic: 履约能力
+  - tab "连接用户":
+    - generic: 连接用户
+- tabpanel "创作能力"
+- heading "最新15个视频表现柱状图" [level=3]
+- group "checkbox-group":
+  - checkbox "排除营销流量"
+  - generic: 排除营销流量
+- group "checkbox-group":
+  - checkbox "全部" [checked]:
+    - checkbox "全部" [checked]
+    - generic: 全部
+  - checkbox "个人视频":
+    - checkbox "个人视频"
+    - generic: 个人视频
+  - checkbox "星图视频":
+    - checkbox "星图视频"
+    - generic: 星图视频
+- generic: 播放量
+- generic: 点赞量
+- generic: 评论量
+- generic: 转发量
+- generic: 结果概览
+- generic: 最新15个视频中最低转发量
+- generic: "1543"
+- generic: 最高转发量
+- generic: 21.8w
+- generic: 转发量均值为
+- generic: 5.8w
+- generic: 个人视频
+- generic: 星图视频
+- paragraph: 均值5.8w
+- heading "全部视频" [level=3]
+- group "checkbox-group":
+  - checkbox "全部" [checked]:
+    - checkbox "全部" [checked]
+    - generic: 全部
+  - checkbox "个人视频":
+    - checkbox "个人视频"
+    - generic: 个人视频
+  - checkbox "星图视频":
+    - checkbox "星图视频"
+    - generic: 星图视频
+- textbox "请输入关键词搜索"
+- textbox
+- textbox "开始日期": 2026-07-17
+- generic: ~
+- textbox "结束日期": 2026-10-14
+- generic: 全部 (33)
+- generic: 穷游旅行 (9)
+- generic: 海外旅行 (6)
+- generic: 国内旅行 (3)
+- generic: 海外城市旅行 (3)
+- generic: 异国旅行 (2)
+- generic: 泰国旅行 (2)
+- generic: 出行准备 (1)
+- generic: 地方美食 (1)
+- generic: 环球旅行 (1)
+- generic: 美食探索 (1)
+- generic: 其他 (18)
+- button "展开":
+  - generic: 展开
+- generic: 视频找不到了~
+- generic: 播放量
+- generic: "-"
+- generic: 点赞量
+- generic: "-"
+- generic: 评论量
+- generic: "-"
+- generic: "瑞士7k拿下😡这次你一定要学会！装到！ #交换100个旅途故事 #长长长假期旅行慢游 #交换世界计划 #挑战极限预算去旅行 #真实生活分享计划"
+- generic: 播放量
+- generic: 372w
+- generic: 点赞量
+- generic: 14.1w
+- generic: 评论量
+- generic: 4,443
+- generic: "听说大家的ip已经遍布全世界了！ 🤣都在哪？快晒一下！#交换100个旅途故事 #长长长假期旅行慢游 #交换世界计划 #国庆给生活放个长假 #全世界都知道中国人放假了"
+- generic: 播放量
+- generic: 473.2w
+- generic: 点赞量
+- generic: 9.5w
+- generic: 评论量
+- generic: 1.4w
+- generic: "3.5k拿下大兴安岭追秋！😡 有的是法子！#旅游出行逛名创#名创优品#名创新5A景区 #交换世界计划"
+- generic: 播放量
+- generic: 777.7w
+- generic: 点赞量
+- generic: 21.7w
+- generic: 评论量
+- generic: 7,778
+- generic: "适合躺平酒店便宜的免签海岛！3k攻略！ 😡普吉岛来啦！收好啦！#交换世界计划 #交换100个旅途故事 #挑战极限预算去旅行 #真实生活分享计划 #普吉岛"
+- generic: 泰国海岛游
+- generic: 泰国旅行
+- generic: 穷游旅行
+- generic: 播放量
+- generic: 547.2w
+- generic: 点赞量
+- generic: 15.8w
+- generic: 评论量
+- generic: 5,365
+- generic: "今年大兴安岭秋景好贵！但老师有的是办法！ 😡3.5k拿下啦！有没有要看攻略的！#跟着课本看秋日风光 #交换世界计划 #交换100个旅途故事 #大兴安岭的秋天 #真实生活分享计划"
+- generic: 播放量
+- generic: 430.6w
+- generic: 点赞量
+- generic: 15.9w
+- generic: 评论量
+- generic: 3,217
+- generic: "一线城市0元合集！最适合节假日的地方？ 😡毕竟溢价不高啊！#交换世界计划 #交换100个旅途故事 #真实生活分享计划 #挑战极限预算去旅行 #北上广深"
+- generic: 播放量
+- generic: 173.2w
+- generic: 点赞量
+- generic: 7.3w
+- generic: 评论量
+- generic: 1,139
+- generic: 视频找不到了~
+- generic: 异域风情
+- generic: 个人成长
+- generic: 播放量
+- generic: "-"
+- generic: 点赞量
+- generic: "-"
+- generic: 评论量
+- generic: "-"
+- button "" [disabled]:
+  - generic: 
+- list:
+  - listitem: "1"
+  - listitem: "2"
+  - listitem: "3"
+  - listitem: "4"
+  - listitem: "5"
+- button "":
+  - generic: 
+- generic: 内容类型分析
+- generic: 旅行
+- generic: 58.3%
+- generic: 随拍
+- generic: 16.7%
+- generic: 生活记录
+- generic: 8.3%
+- generic: 明星
+- generic: 8.3%
+- generic: 剧情
+- generic: 8.3%
+- generic: 热词分析
+- group "checkbox-group":
+  - checkbox "评论热词" [checked]:
+    - checkbox "评论热词" [checked]
+    - generic: 评论热词
+  - checkbox "内容热词":
+    - checkbox "内容热词"
+    - generic: 内容热词
+- generic: 短剧展示
+- group "checkbox-group":
+  - checkbox "已上线短剧" [checked]:
+    - checkbox "已上线短剧" [checked]
+    - generic: 已上线短剧
+  - checkbox "招商中短剧":
+    - checkbox "招商中短剧"
+    - generic: 招商中短剧
+- table:
+  - rowgroup:
+    - row "短剧信息 发布时间 播放量 追看率 点赞量 评论量 分享量":
+      - columnheader "短剧信息":
+        - generic: 短剧信息
+      - columnheader "发布时间":
+        - generic: 发布时间
+      - columnheader "播放量":
+        - generic: 播放量
+      - columnheader "追看率":
+        - generic: 追看率
+      - columnheader "点赞量":
+        - generic: 点赞量
+      - columnheader "评论量":
+        - generic: 评论量
+      - columnheader "分享量":
+        - generic: 分享量
+      - columnheader
+- table:
+  - rowgroup
+- generic: 暂无内容
+- table:
+  - rowgroup:
+    - row "操作":
+      - columnheader
+      - columnheader
+      - columnheader
+      - columnheader
+      - columnheader
+      - columnheader
+      - columnheader
+      - columnheader "操作":
+        - generic: 操作
+- table:
+  - rowgroup
+- generic: 加载中...
+
+## 创作栏目与作品列表第1页 · 7
+口径：表现图固定最新15条；作品列表2026-07-17至2026-10-14
+
+- tablist:
+  - tab "达人概览":
+    - generic: 达人概览
+  - tab "商业能力":
+    - generic: 商业能力
+  - tab "创作能力" [selected]:
+    - generic: 创作能力
+  - tab "履约能力":
+    - generic: 履约能力
+  - tab "连接用户":
+    - generic: 连接用户
+- tabpanel "创作能力"
+- heading "最新15个视频表现柱状图" [level=3]
+- group "checkbox-group":
+  - checkbox "排除营销流量"
+  - generic: 排除营销流量
+- group "checkbox-group":
+  - checkbox "全部" [checked]:
+    - checkbox "全部" [checked]
+    - generic: 全部
+  - checkbox "个人视频":
+    - checkbox "个人视频"
+    - generic: 个人视频
+  - checkbox "星图视频":
+    - checkbox "星图视频"
+    - generic: 星图视频
+- generic: 播放量
+- generic: 点赞量
+- generic: 评论量
+- generic: 转发量
+- generic: 结果概览
+- generic: 最新15个视频中最低转发量
+- generic: "1543"
+- generic: 最高转发量
+- generic: 21.8w
+- generic: 转发量均值为
+- generic: 5.8w
+- generic: 个人视频
+- generic: 星图视频
+- paragraph: 均值5.8w
+- heading "全部视频" [level=3]
+- group "checkbox-group":
+  - checkbox "全部" [checked]:
+    - checkbox "全部" [checked]
+    - generic: 全部
+  - checkbox "个人视频":
+    - checkbox "个人视频"
+    - generic: 个人视频
+  - checkbox "星图视频":
+    - checkbox "星图视频"
+    - generic: 星图视频
+- textbox "请输入关键词搜索"
+- textbox
+- textbox "开始日期": 2026-07-17
+- generic: ~
+- textbox "结束日期": 2026-10-14
+- generic: 全部 (33)
+- generic: 穷游旅行 (9)
+- generic: 海外旅行 (6)
+- generic: 国内旅行 (3)
+- generic: 海外城市旅行 (3)
+- generic: 异国旅行 (2)
+- generic: 泰国旅行 (2)
+- generic: 出行准备 (1)
+- generic: 地方美食 (1)
+- generic: 环球旅行 (1)
+- generic: 美食探索 (1)
+- generic: 其他 (18)
+- button "展开":
+  - generic: 展开
+- generic: 视频找不到了~
+- generic: 播放量
+- generic: "-"
+- generic: 点赞量
+- generic: "-"
+- generic: 评论量
+- generic: "-"
+- generic: "瑞士7k拿下😡这次你一定要学会！装到！ #交换100个旅途故事 #长长长假期旅行慢游 #交换世界计划 #挑战极限预算去旅行 #真实生活分享计划"
+- generic: 播放量
+- generic: 372w
+- generic: 点赞量
+- generic: 14.1w
+- generic: 评论量
+- generic: 4,443
+- generic: "听说大家的ip已经遍布全世界了！ 🤣都在哪？快晒一下！#交换100个旅途故事 #长长长假期旅行慢游 #交换世界计划 #国庆给生活放个长假 #全世界都知道中国人放假了"
+- generic: 播放量
+- generic: 473.2w
+- generic: 点赞量
+- generic: 9.5w
+- generic: 评论量
+- generic: 1.4w
+- generic: "3.5k拿下大兴安岭追秋！😡 有的是法子！#旅游出行逛名创#名创优品#名创新5A景区 #交换世界计划"
+- generic: 播放量
+- generic: 777.7w
+- generic: 点赞量
+- generic: 21.7w
+- generic: 评论量
+- generic: 7,778
+- generic: "适合躺平酒店便宜的免签海岛！3k攻略！ 😡普吉岛来啦！收好啦！#交换世界计划 #交换100个旅途故事 #挑战极限预算去旅行 #真实生活分享计划 #普吉岛"
+- generic: 泰国海岛游
+- generic: 泰国旅行
+- generic: 穷游旅行
+- generic: 播放量
+- generic: 547.2w
+- generic: 点赞量
+- generic: 15.8w
+- generic: 评论量
+- generic: 5,365
+- generic: "今年大兴安岭秋景好贵！但老师有的是办法！ 😡3.5k拿下啦！有没有要看攻略的！#跟着课本看秋日风光 #交换世界计划 #交换100个旅途故事 #大兴安岭的秋天 #真实生活分享计划"
+- generic: 播放量
+- generic: 430.6w
+- generic: 点赞量
+- generic: 15.9w
+- generic: 评论量
+- generic: 3,217
+- generic: "一线城市0元合集！最适合节假日的地方？ 😡毕竟溢价不高啊！#交换世界计划 #交换100个旅途故事 #真实生活分享计划 #挑战极限预算去旅行 #北上广深"
+- generic: 播放量
+- generic: 173.2w
+- generic: 点赞量
+- generic: 7.3w
+- generic: 评论量
+- generic: 1,139
+- generic: 视频找不到了~
+- generic: 异域风情
+- generic: 个人成长
+- generic: 播放量
+- generic: "-"
+- generic: 点赞量
+- generic: "-"
+- generic: 评论量
+- generic: "-"
+- button "" [disabled]:
+  - generic: 
+- list:
+  - listitem: "1"
+  - listitem: "2"
+  - listitem: "3"
+  - listitem: "4"
+  - listitem: "5"
+- button "":
+  - generic: 
+- generic: 内容类型分析
+- generic: 旅行
+- generic: 58.3%
+- generic: 随拍
+- generic: 16.7%
+- generic: 生活记录
+- generic: 8.3%
+- generic: 明星
+- generic: 8.3%
+- generic: 剧情
+- generic: 8.3%
+- generic: 热词分析
+- group "checkbox-group":
+  - checkbox "评论热词" [checked]:
+    - checkbox "评论热词" [checked]
+    - generic: 评论热词
+  - checkbox "内容热词":
+    - checkbox "内容热词"
+    - generic: 内容热词
+- generic: 短剧展示
+- group "checkbox-group":
+  - checkbox "已上线短剧" [checked]:
+    - checkbox "已上线短剧" [checked]
+    - generic: 已上线短剧
+  - checkbox "招商中短剧":
+    - checkbox "招商中短剧"
+    - generic: 招商中短剧
+- table:
+  - rowgroup:
+    - row "短剧信息 发布时间 播放量 追看率 点赞量 评论量 分享量":
+      - columnheader "短剧信息":
+        - generic: 短剧信息
+      - columnheader "发布时间":
+        - generic: 发布时间
+      - columnheader "播放量":
+        - generic: 播放量
+      - columnheader "追看率":
+        - generic: 追看率
+      - columnheader "点赞量":
+        - generic: 点赞量
+      - columnheader "评论量":
+        - generic: 评论量
+      - columnheader "分享量":
+        - generic: 分享量
+      - columnheader
+- table:
+  - rowgroup:
+    - 'row "亚洲🌏穷游攻略 剧集数: 10集 2026-03-02 4,345.3w 9% 205.6w 9.4w 134.2w"':
+      - 'cell "亚洲🌏穷游攻略 剧集数: 10集"':
+        - generic: 亚洲🌏穷游攻略
+        - generic: "剧集数: 10集"
+      - cell "2026-03-02":
+        - generic: 2026-03-02
+      - cell "4,345.3w":
+        - generic: 4,345.3w
+      - cell "9%":
+        - generic: 9%
+      - cell "205.6w":
+        - generic: 205.6w
+      - cell "9.4w":
+        - generic: 9.4w
+      - cell "134.2w":
+        - generic: 134.2w
+      - cell
+    - 'row "欧洲🌏穷游合集 剧集数: 12集 2026-03-02 3,744.3w 10.4% 189.3w 7.7w 90.7w"':
+      - 'cell "欧洲🌏穷游合集 剧集数: 12集"':
+        - generic: 欧洲🌏穷游合集
+        - generic: "剧集数: 12集"
+      - cell "2026-03-02":
+        - generic: 2026-03-02
+      - cell "3,744.3w":
+        - generic: 3,744.3w
+      - cell "10.4%":
+        - generic: 10.4%
+      - cell "189.3w":
+        - generic: 189.3w
+      - cell "7.7w":
+        - generic: 7.7w
+      - cell "90.7w":
+        - generic: 90.7w
+      - cell
+    - 'row "国内🇨🇳穷游攻略合集 剧集数: 11集 2026-03-02 2,375.9w 16.5% 99.8w 5.5w 57.1w"':
+      - 'cell "国内🇨🇳穷游攻略合集 剧集数: 11集"':
+        - generic: 国内🇨🇳穷游攻略合集
+        - generic: "剧集数: 11集"
+      - cell "2026-03-02":
+        - generic: 2026-03-02
+      - cell "2,375.9w":
+        - generic: 2,375.9w
+      - cell "16.5%":
+        - generic: 16.5%
+      - cell "99.8w":
+        - generic: 99.8w
+      - cell "5.5w":
+        - generic: 5.5w
+      - cell "57.1w":
+        - generic: 57.1w
+      - cell
+    - 'row "大洋洲🇦🇺合集推荐！ 剧集数: 5集 2026-03-02 1,128.9w 6.5% 53.1w 2w 27.6w"':
+      - 'cell "大洋洲🇦🇺合集推荐！ 剧集数: 5集"':
+        - generic: 大洋洲🇦🇺合集推荐！
+        - generic: "剧集数: 5集"
+      - cell "2026-03-02":
+        - generic: 2026-03-02
+      - cell "1,128.9w":
+        - generic: 1,128.9w
+      - cell "6.5%":
+        - generic: 6.5%
+      - cell "53.1w":
+        - generic: 53.1w
+      - cell "2w":
+        - generic: 2w
+      - cell "27.6w":
+        - generic: 27.6w
+      - cell
+    - 'row "干货系列！怎么买机票！订酒店！ 剧集数: 6集 2026-03-02 855.5w 9.2% 45.1w 1.4w 15w"':
+      - 'cell "干货系列！怎么买机票！订酒店！ 剧集数: 6集"':
+        - generic: 干货系列！怎么买机票！订酒店！
+        - generic: "剧集数: 6集"
+      - cell "2026-03-02":
+        - generic: 2026-03-02
+      - cell "855.5w":
+        - generic: 855.5w
+      - cell "9.2%":
+        - generic: 9.2%
+      - cell "45.1w":
+        - generic: 45.1w
+      - cell "1.4w":
+        - generic: 1.4w
+      - cell "15w":
+        - generic: 15w
+      - cell
+    - 'row "美洲🌏穷游合集 剧集数: 4集 2026-03-02 727.1w 6.3% 44w 1.1w 12.2w"':
+      - 'cell "美洲🌏穷游合集 剧集数: 4集"':
+        - generic: 美洲🌏穷游合集
+        - generic: "剧集数: 4集"
+      - cell "2026-03-02":
+        - generic: 2026-03-02
+      - cell "727.1w":
+        - generic: 727.1w
+      - cell "6.3%":
+        - generic: 6.3%
+      - cell "44w":
+        - generic: 44w
+      - cell "1.1w":
+        - generic: 1.1w
+      - cell "12.2w":
+        - generic: 12.2w
+      - cell
+- table:
+  - rowgroup:
+    - row "操作":
+      - columnheader
+      - columnheader
+      - columnheader
+      - columnheader
+      - columnheader
+      - columnheader
+      - columnheader
+      - columnheader "操作":
+        - generic: 操作
+- table:
+  - rowgroup:
+    - row "详情":
+      - cell
+      - cell
+      - cell
+      - cell
+      - cell
+      - cell
+      - cell
+      - cell "详情":
+        - button "详情"
+    - row "详情":
+      - cell
+      - cell
+      - cell
+      - cell
+      - cell
+      - cell
+      - cell
+      - cell "详情":
+        - button "详情"
+    - row "详情":
+      - cell
+      - cell
+      - cell
+      - cell
+      - cell
+      - cell
+      - cell
+      - cell "详情":
+        - button "详情"
+    - row "详情":
+      - cell
+      - cell
+      - cell
+      - cell
+      - cell
+      - cell
+      - cell
+      - cell "详情":
+        - button "详情"
+    - row "详情":
+      - cell
+      - cell
+      - cell
+      - cell
+      - cell
+      - cell
+      - cell
+      - cell "详情":
+        - button "详情"
+    - row "详情":
+      - cell
+      - cell
+      - cell
+      - cell
+      - cell
+      - cell
+      - cell
+      - cell "详情":
+        - button "详情"
+- generic: 加载中...
+- generic: 定制短剧题材分析和关键词
+- generic: 其他
+- generic: 100%
+- generic: 暂无数据
+
+## 创作栏目与作品列表第1页 · 8
+口径：表现图固定最新15条；作品列表2026-07-17至2026-10-14
+
+- tablist:
+  - tab "达人概览":
+    - generic: 达人概览
+  - tab "商业能力":
+    - generic: 商业能力
+  - tab "创作能力" [selected]:
+    - generic: 创作能力
+  - tab "履约能力":
+    - generic: 履约能力
+  - tab "连接用户":
+    - generic: 连接用户
+- tabpanel "创作能力"
+- heading "最新15个视频表现柱状图" [level=3]
+- group "checkbox-group":
+  - checkbox "排除营销流量"
+  - generic: 排除营销流量
+- group "checkbox-group":
+  - checkbox "全部" [checked]:
+    - checkbox "全部" [checked]
+    - generic: 全部
+  - checkbox "个人视频":
+    - checkbox "个人视频"
+    - generic: 个人视频
+  - checkbox "星图视频":
+    - checkbox "星图视频"
+    - generic: 星图视频
+- generic: 播放量
+- generic: 点赞量
+- generic: 评论量
+- generic: 转发量
+- generic: 结果概览
+- generic: 最新15个视频中最低转发量
+- generic: "1543"
+- generic: 最高转发量
+- generic: 21.8w
+- generic: 转发量均值为
+- generic: 5.8w
+- generic: 个人视频
+- generic: 星图视频
+- paragraph: 均值5.8w
+- heading "全部视频" [level=3]
+- group "checkbox-group":
+  - checkbox "全部" [checked]:
+    - checkbox "全部" [checked]
+    - generic: 全部
+  - checkbox "个人视频":
+    - checkbox "个人视频"
+    - generic: 个人视频
+  - checkbox "星图视频":
+    - checkbox "星图视频"
+    - generic: 星图视频
+- textbox "请输入关键词搜索"
+- textbox
+- textbox "开始日期": 2026-07-17
+- generic: ~
+- textbox "结束日期": 2026-10-14
+- generic: 全部 (33)
+- generic: 穷游旅行 (9)
+- generic: 海外旅行 (6)
+- generic: 国内旅行 (3)
+- generic: 海外城市旅行 (3)
+- generic: 异国旅行 (2)
+- generic: 泰国旅行 (2)
+- generic: 出行准备 (1)
+- generic: 地方美食 (1)
+- generic: 环球旅行 (1)
+- generic: 美食探索 (1)
+- generic: 其他 (18)
+- button "展开":
+  - generic: 展开
+- generic: 视频找不到了~
+- generic: 播放量
+- generic: "-"
+- generic: 点赞量
+- generic: "-"
+- generic: 评论量
+- generic: "-"
+- generic: "瑞士7k拿下😡这次你一定要学会！装到！ #交换100个旅途故事 #长长长假期旅行慢游 #交换世界计划 #挑战极限预算去旅行 #真实生活分享计划"
+- generic: 播放量
+- generic: 372w
+- generic: 点赞量
+- generic: 14.1w
+- generic: 评论量
+- generic: 4,443
+- generic: "听说大家的ip已经遍布全世界了！ 🤣都在哪？快晒一下！#交换100个旅途故事 #长长长假期旅行慢游 #交换世界计划 #国庆给生活放个长假 #全世界都知道中国人放假了"
+- generic: 播放量
+- generic: 473.2w
+- generic: 点赞量
+- generic: 9.5w
+- generic: 评论量
+- generic: 1.4w
+- generic: "3.5k拿下大兴安岭追秋！😡 有的是法子！#旅游出行逛名创#名创优品#名创新5A景区 #交换世界计划"
+- generic: 播放量
+- generic: 777.7w
+- generic: 点赞量
+- generic: 21.7w
+- generic: 评论量
+- generic: 7,778
+- generic: "适合躺平酒店便宜的免签海岛！3k攻略！ 😡普吉岛来啦！收好啦！#交换世界计划 #交换100个旅途故事 #挑战极限预算去旅行 #真实生活分享计划 #普吉岛"
+- generic: 泰国海岛游
+- generic: 泰国旅行
+- generic: 穷游旅行
+- generic: 播放量
+- generic: 547.2w
+- generic: 点赞量
+- generic: 15.8w
+- generic: 评论量
+- generic: 5,365
+- generic: "今年大兴安岭秋景好贵！但老师有的是办法！ 😡3.5k拿下啦！有没有要看攻略的！#跟着课本看秋日风光 #交换世界计划 #交换100个旅途故事 #大兴安岭的秋天 #真实生活分享计划"
+- generic: 播放量
+- generic: 430.6w
+- generic: 点赞量
+- generic: 15.9w
+- generic: 评论量
+- generic: 3,217
+- generic: "一线城市0元合集！最适合节假日的地方？ 😡毕竟溢价不高啊！#交换世界计划 #交换100个旅途故事 #真实生活分享计划 #挑战极限预算去旅行 #北上广深"
+- generic: 播放量
+- generic: 173.2w
+- generic: 点赞量
+- generic: 7.3w
+- generic: 评论量
+- generic: 1,139
+- generic: 视频找不到了~
+- generic: 异域风情
+- generic: 个人成长
+- generic: 播放量
+- generic: "-"
+- generic: 点赞量
+- generic: "-"
+- generic: 评论量
+- generic: "-"
+- button "" [disabled]:
+  - generic: 
+- list:
+  - listitem: "1"
+  - listitem: "2"
+  - listitem: "3"
+  - listitem: "4"
+  - listitem: "5"
+- button "":
+  - generic: 
+- generic: 内容类型分析
+- generic: 旅行
+- generic: 58.3%
+- generic: 随拍
+- generic: 16.7%
+- generic: 生活记录
+- generic: 8.3%
+- generic: 明星
+- generic: 8.3%
+- generic: 剧情
+- generic: 8.3%
+- generic: 热词分析
+- group "checkbox-group":
+  - checkbox "评论热词" [checked]:
+    - checkbox "评论热词" [checked]
+    - generic: 评论热词
+  - checkbox "内容热词":
+    - checkbox "内容热词"
+    - generic: 内容热词
+- generic: 短剧展示
+- group "checkbox-group":
+  - checkbox "已上线短剧" [checked]:
+    - checkbox "已上线短剧" [checked]
+    - generic: 已上线短剧
+  - checkbox "招商中短剧":
+    - checkbox "招商中短剧"
+    - generic: 招商中短剧
+- table:
+  - rowgroup:
+    - row "短剧信息 发布时间 播放量 追看率 点赞量 评论量 分享量":
+      - columnheader "短剧信息":
+        - generic: 短剧信息
+      - columnheader "发布时间":
+        - generic: 发布时间
+      - columnheader "播放量":
+        - generic: 播放量
+      - columnheader "追看率":
+        - generic: 追看率
+      - columnheader "点赞量":
+        - generic: 点赞量
+      - columnheader "评论量":
+        - generic: 评论量
+      - columnheader "分享量":
+        - generic: 分享量
+      - columnheader
+- table:
+  - rowgroup:
+    - 'row "亚洲🌏穷游攻略 剧集数: 10集 2026-03-02 4,345.3w 9% 205.6w 9.4w 134.2w"':
+      - 'cell "亚洲🌏穷游攻略 剧集数: 10集"':
+        - generic: 亚洲🌏穷游攻略
+        - generic: "剧集数: 10集"
+      - cell "2026-03-02":
+        - generic: 2026-03-02
+      - cell "4,345.3w":
+        - generic: 4,345.3w
+      - cell "9%":
+        - generic: 9%
+      - cell "205.6w":
+        - generic: 205.6w
+      - cell "9.4w":
+        - generic: 9.4w
+      - cell "134.2w":
+        - generic: 134.2w
+      - cell
+    - 'row "欧洲🌏穷游合集 剧集数: 12集 2026-03-02 3,744.3w 10.4% 189.3w 7.7w 90.7w"':
+      - 'cell "欧洲🌏穷游合集 剧集数: 12集"':
+        - generic: 欧洲🌏穷游合集
+        - generic: "剧集数: 12集"
+      - cell "2026-03-02":
+        - generic: 2026-03-02
+      - cell "3,744.3w":
+        - generic: 3,744.3w
+      - cell "10.4%":
+        - generic: 10.4%
+      - cell "189.3w":
+        - generic: 189.3w
+      - cell "7.7w":
+        - generic: 7.7w
+      - cell "90.7w":
+        - generic: 90.7w
+      - cell
+    - 'row "国内🇨🇳穷游攻略合集 剧集数: 11集 2026-03-02 2,375.9w 16.5% 99.8w 5.5w 57.1w"':
+      - 'cell "国内🇨🇳穷游攻略合集 剧集数: 11集"':
+        - generic: 国内🇨🇳穷游攻略合集
+        - generic: "剧集数: 11集"
+      - cell "2026-03-02":
+        - generic: 2026-03-02
+      - cell "2,375.9w":
+        - generic: 2,375.9w
+      - cell "16.5%":
+        - generic: 16.5%
+      - cell "99.8w":
+        - generic: 99.8w
+      - cell "5.5w":
+        - generic: 5.5w
+      - cell "57.1w":
+        - generic: 57.1w
+      - cell
+    - 'row "大洋洲🇦🇺合集推荐！ 剧集数: 5集 2026-03-02 1,128.9w 6.5% 53.1w 2w 27.6w"':
+      - 'cell "大洋洲🇦🇺合集推荐！ 剧集数: 5集"':
+        - generic: 大洋洲🇦🇺合集推荐！
+        - generic: "剧集数: 5集"
+      - cell "2026-03-02":
+        - generic: 2026-03-02
+      - cell "1,128.9w":
+        - generic: 1,128.9w
+      - cell "6.5%":
+        - generic: 6.5%
+      - cell "53.1w":
+        - generic: 53.1w
+      - cell "2w":
+        - generic: 2w
+      - cell "27.6w":
+        - generic: 27.6w
+      - cell
+    - 'row "干货系列！怎么买机票！订酒店！ 剧集数: 6集 2026-03-02 855.5w 9.2% 45.1w 1.4w 15w"':
+      - 'cell "干货系列！怎么买机票！订酒店！ 剧集数: 6集"':
+        - generic: 干货系列！怎么买机票！订酒店！
+        - generic: "剧集数: 6集"
+      - cell "2026-03-02":
+        - generic: 2026-03-02
+      - cell "855.5w":
+        - generic: 855.5w
+      - cell "9.2%":
+        - generic: 9.2%
+      - cell "45.1w":
+        - generic: 45.1w
+      - cell "1.4w":
+        - generic: 1.4w
+      - cell "15w":
+        - generic: 15w
+      - cell
+    - 'row "美洲🌏穷游合集 剧集数: 4集 2026-03-02 727.1w 6.3% 44w 1.1w 12.2w"':
+      - 'cell "美洲🌏穷游合集 剧集数: 4集"':
+        - generic: 美洲🌏穷游合集
+        - generic: "剧集数: 4集"
+      - cell "2026-03-02":
+        - generic: 2026-03-02
+      - cell "727.1w":
+        - generic: 727.1w
+      - cell "6.3%":
+        - generic: 6.3%
+      - cell "44w":
+        - generic: 44w
+      - cell "1.1w":
+        - generic: 1.1w
+      - cell "12.2w":
+        - generic: 12.2w
+      - cell
+- table:
+  - rowgroup:
+    - row "操作":
+      - columnheader
+      - columnheader
+      - columnheader
+      - columnheader
+      - columnheader
+      - columnheader
+      - columnheader
+      - columnheader "操作":
+        - generic: 操作
+- table:
+  - rowgroup:
+    - row "详情":
+      - cell
+      - cell
+      - cell
+      - cell
+      - cell
+      - cell
+      - cell
+      - cell "详情":
+        - button "详情"
+    - row "详情":
+      - cell
+      - cell
+      - cell
+      - cell
+      - cell
+      - cell
+      - cell
+      - cell "详情":
+        - button "详情"
+    - row "详情":
+      - cell
+      - cell
+      - cell
+      - cell
+      - cell
+      - cell
+      - cell
+      - cell "详情":
+        - button "详情"
+    - row "详情":
+      - cell
+      - cell
+      - cell
+      - cell
+      - cell
+      - cell
+      - cell
+      - cell "详情":
+        - button "详情"
+    - row "详情":
+      - cell
+      - cell
+      - cell
+      - cell
+      - cell
+      - cell
+      - cell
+      - cell "详情":
+        - button "详情"
+    - row "详情":
+      - cell
+      - cell
+      - cell
+      - cell
+      - cell
+      - cell
+      - cell
+      - cell "详情":
+        - button "详情"
+- generic: 定制短剧题材分析和关键词
+- generic: 其他
+- generic: 100%
+- generic: 暂无数据
+
+## 近90天作品列表 · 第2页 · 1
+口径：2026-07-17 至 2026-10-14；页面原始卡片
+
+- tablist:
+  - tab "达人概览":
+    - generic: 达人概览
+  - tab "商业能力":
+    - generic: 商业能力
+  - tab "创作能力" [selected]:
+    - generic: 创作能力
+  - tab "履约能力":
+    - generic: 履约能力
+  - tab "连接用户":
+    - generic: 连接用户
+- tabpanel "创作能力"
+- heading "最新15个视频表现柱状图" [level=3]
+- group "checkbox-group":
+  - checkbox "排除营销流量"
+  - generic: 排除营销流量
+- group "checkbox-group":
+  - checkbox "全部" [checked]:
+    - checkbox "全部" [checked]
+    - generic: 全部
+  - checkbox "个人视频":
+    - checkbox "个人视频"
+    - generic: 个人视频
+  - checkbox "星图视频":
+    - checkbox "星图视频"
+    - generic: 星图视频
+- generic: 播放量
+- generic: 点赞量
+- generic: 评论量
+- generic: 转发量
+- generic: 结果概览
+- generic: 最新15个视频中最低转发量
+- generic: "1543"
+- generic: 最高转发量
+- generic: 21.8w
+- generic: 转发量均值为
+- generic: 5.8w
+- generic: 个人视频
+- generic: 星图视频
+- paragraph: 均值5.8w
+- heading "全部视频" [level=3]
+- group "checkbox-group":
+  - checkbox "全部" [checked]:
+    - checkbox "全部" [checked]
+    - generic: 全部
+  - checkbox "个人视频":
+    - checkbox "个人视频"
+    - generic: 个人视频
+  - checkbox "星图视频":
+    - checkbox "星图视频"
+    - generic: 星图视频
+- textbox "请输入关键词搜索"
+- textbox
+- textbox "开始日期": 2026-07-17
+- generic: ~
+- textbox "结束日期": 2026-10-14
+- generic: 全部 (33)
+- generic: 穷游旅行 (9)
+- generic: 海外旅行 (6)
+- generic: 国内旅行 (3)
+- generic: 海外城市旅行 (3)
+- generic: 异国旅行 (2)
+- generic: 泰国旅行 (2)
+- generic: 出行准备 (1)
+- generic: 地方美食 (1)
+- generic: 环球旅行 (1)
+- generic: 美食探索 (1)
+- generic: 其他 (18)
+- button "展开":
+  - generic: 展开
+- generic: "视频里有多少你的关注！第一年来抖音大会！ 🥳好开心啊！偶遇超级多朋友！ 而且还走了红毯😭前几年都在屏幕前 看着好多喜欢的博主来参加！ 今年终于邀请我了！感恩！ #抖音创作者大会 #创作日记 #交换世界计划 #真实生活分享计划 #交换100个旅途故事"
+- generic: 播放量
+- generic: 206.5w
+- generic: 点赞量
+- generic: 5.2w
+- generic: 评论量
+- generic: "849"
+- generic: "没人和我说来北京！可以偶遇那么多明星啊 #环球影城五周年 #北京环球五周年共庆盛典 #真实生活分享计划 #交换世界计划 #超会玩派对"
+- generic: 播放量
+- generic: 156.5w
+- generic: 点赞量
+- generic: 5.4w
+- generic: 评论量
+- generic: "855"
+- generic: "月薪5k？第一次出国？想去发达国家？ 😡比韩国首尔便宜的釜山！3000元攻略收好啦！#交换世界计划 #超会玩派对 #挑战极限预算去旅行 #交换100个旅途故事 #真实生活分享计划"
+- generic: 海外旅行
+- generic: 穷游旅行
+- generic: 播放量
+- generic: 784w
+- generic: 点赞量
+- generic: 26.5w
+- generic: 评论量
+- generic: 9,670
+- generic: 每攒1000元去遍一个省!这次是山东! 太美啦!#交换世界计划#超会玩派对#清照泉城明水古城#大美山东#真实生活分享计划
+- generic: 国内旅行
+- generic: 穷游旅行
+- generic: 城市旅行
+- generic: 播放量
+- generic: 302w
+- generic: 点赞量
+- generic: 8.5w
+- generic: 评论量
+- generic: 8,046
+- generic: "当你的好朋友准备开体育馆演唱会？ 😡必须支持！老乡帮老乡！勇敢的走花路！晓棠！😭@姚晓棠 @姚晓棠（棒棒棠版） #姚晓棠 #演唱会 #真实生活分享计划 #交换世界计划 #交换100个旅途故事"
+- generic: 播放量
+- generic: 128.7w
+- generic: 点赞量
+- generic: 2.9w
+- generic: 评论量
+- generic: "384"
+- generic: "意大利小众1万攻略！必须给我学起来！ 😡这个节假日的票圈！我必须拿下！#交换世界计划 #超会玩派对 #真实生活分享计划 #挑战极限预算去旅行 #交换100个旅途故事"
+- generic: 海外城市旅行
+- generic: 节假日旅行
+- generic: 国庆旅行
+- generic: 播放量
+- generic: 269.6w
+- generic: 点赞量
+- generic: 8.1w
+- generic: 评论量
+- generic: 3,665
+- generic: "花少2最大的问题，其实是行程…别穷游了下次🤣 #真实生活分享计划 #花少2 #吃瓜 #交换世界计划 #超会玩派对"
+- generic: 播放量
+- generic: 535.3w
+- generic: 点赞量
+- generic: 20.6w
+- generic: 评论量
+- generic: 6,542
+- generic: "不敢去上海旅游怎么办？太自卑了？😭 500元攻略给我收好了😡！#交换世界计划 #超会玩派对 #交换100个旅途故事 #真实生活分享计划 #挑战最硬核的出行方式"
+- generic: 出行准备
+- generic: 消费体验
+- generic: 美食探索
+- generic: 播放量
+- generic: 370.7w
+- generic: 点赞量
+- generic: 13w
+- generic: 评论量
+- generic: 5,527
+- button "":
+  - generic: 
+- list:
+  - listitem: "1"
+  - listitem: "2"
+  - listitem: "3"
+  - listitem: "4"
+  - listitem: "5"
+- button "":
+  - generic: 
+- generic: 内容类型分析
+- generic: 旅行
+- generic: 58.3%
+- generic: 随拍
+- generic: 16.7%
+- generic: 生活记录
+- generic: 8.3%
+- generic: 明星
+- generic: 8.3%
+- generic: 剧情
+- generic: 8.3%
+- generic: 热词分析
+- group "checkbox-group":
+  - checkbox "评论热词" [checked]:
+    - checkbox "评论热词" [checked]
+    - generic: 评论热词
+  - checkbox "内容热词":
+    - checkbox "内容热词"
+    - generic: 内容热词
+- generic: 短剧展示
+- group "checkbox-group":
+  - checkbox "已上线短剧" [checked]:
+    - checkbox "已上线短剧" [checked]
+    - generic: 已上线短剧
+  - checkbox "招商中短剧":
+    - checkbox "招商中短剧"
+    - generic: 招商中短剧
+- table:
+  - rowgroup:
+    - row "短剧信息 发布时间 播放量 追看率 点赞量 评论量 分享量":
+      - columnheader "短剧信息":
+        - generic: 短剧信息
+      - columnheader "发布时间":
+        - generic: 发布时间
+      - columnheader "播放量":
+        - generic: 播放量
+      - columnheader "追看率":
+        - generic: 追看率
+      - columnheader "点赞量":
+        - generic: 点赞量
+      - columnheader "评论量":
+        - generic: 评论量
+      - columnheader "分享量":
+        - generic: 分享量
+      - columnheader
+- table:
+  - rowgroup:
+    - 'row "亚洲🌏穷游攻略 剧集数: 10集 2026-03-02 4,345.3w 9% 205.6w 9.4w 134.2w"':
+      - 'cell "亚洲🌏穷游攻略 剧集数: 10集"':
+        - generic: 亚洲🌏穷游攻略
+        - generic: "剧集数: 10集"
+      - cell "2026-03-02":
+        - generic: 2026-03-02
+      - cell "4,345.3w":
+        - generic: 4,345.3w
+      - cell "9%":
+        - generic: 9%
+      - cell "205.6w":
+        - generic: 205.6w
+      - cell "9.4w":
+        - generic: 9.4w
+      - cell "134.2w":
+        - generic: 134.2w
+      - cell
+    - 'row "欧洲🌏穷游合集 剧集数: 12集 2026-03-02 3,744.3w 10.4% 189.3w 7.7w 90.7w"':
+      - 'cell "欧洲🌏穷游合集 剧集数: 12集"':
+        - generic: 欧洲🌏穷游合集
+        - generic: "剧集数: 12集"
+      - cell "2026-03-02":
+        - generic: 2026-03-02
+      - cell "3,744.3w":
+        - generic: 3,744.3w
+      - cell "10.4%":
+        - generic: 10.4%
+      - cell "189.3w":
+        - generic: 189.3w
+      - cell "7.7w":
+        - generic: 7.7w
+      - cell "90.7w":
+        - generic: 90.7w
+      - cell
+    - 'row "国内🇨🇳穷游攻略合集 剧集数: 11集 2026-03-02 2,375.9w 16.5% 99.8w 5.5w 57.1w"':
+      - 'cell "国内🇨🇳穷游攻略合集 剧集数: 11集"':
+        - generic: 国内🇨🇳穷游攻略合集
+        - generic: "剧集数: 11集"
+      - cell "2026-03-02":
+        - generic: 2026-03-02
+      - cell "2,375.9w":
+        - generic: 2,375.9w
+      - cell "16.5%":
+        - generic: 16.5%
+      - cell "99.8w":
+        - generic: 99.8w
+      - cell "5.5w":
+        - generic: 5.5w
+      - cell "57.1w":
+        - generic: 57.1w
+      - cell
+    - 'row "大洋洲🇦🇺合集推荐！ 剧集数: 5集 2026-03-02 1,128.9w 6.5% 53.1w 2w 27.6w"':
+      - 'cell "大洋洲🇦🇺合集推荐！ 剧集数: 5集"':
+        - generic: 大洋洲🇦🇺合集推荐！
+        - generic: "剧集数: 5集"
+      - cell "2026-03-02":
+        - generic: 2026-03-02
+      - cell "1,128.9w":
+        - generic: 1,128.9w
+      - cell "6.5%":
+        - generic: 6.5%
+      - cell "53.1w":
+        - generic: 53.1w
+      - cell "2w":
+        - generic: 2w
+      - cell "27.6w":
+        - generic: 27.6w
+      - cell
+    - 'row "干货系列！怎么买机票！订酒店！ 剧集数: 6集 2026-03-02 855.5w 9.2% 45.1w 1.4w 15w"':
+      - 'cell "干货系列！怎么买机票！订酒店！ 剧集数: 6集"':
+        - generic: 干货系列！怎么买机票！订酒店！
+        - generic: "剧集数: 6集"
+      - cell "2026-03-02":
+        - generic: 2026-03-02
+      - cell "855.5w":
+        - generic: 855.5w
+      - cell "9.2%":
+        - generic: 9.2%
+      - cell "45.1w":
+        - generic: 45.1w
+      - cell "1.4w":
+        - generic: 1.4w
+      - cell "15w":
+        - generic: 15w
+      - cell
+    - 'row "美洲🌏穷游合集 剧集数: 4集 2026-03-02 727.1w 6.3% 44w 1.1w 12.2w"':
+      - 'cell "美洲🌏穷游合集 剧集数: 4集"':
+        - generic: 美洲🌏穷游合集
+        - generic: "剧集数: 4集"
+      - cell "2026-03-02":
+        - generic: 2026-03-02
+      - cell "727.1w":
+        - generic: 727.1w
+      - cell "6.3%":
+        - generic: 6.3%
+      - cell "44w":
+        - generic: 44w
+      - cell "1.1w":
+        - generic: 1.1w
+      - cell "12.2w":
+        - generic: 12.2w
+      - cell
+- table:
+  - rowgroup:
+    - row "操作":
+      - columnheader
+      - columnheader
+      - columnheader
+      - columnheader
+      - columnheader
+      - columnheader
+      - columnheader
+      - columnheader "操作":
+        - generic: 操作
+- table:
+  - rowgroup:
+    - row "详情":
+      - cell
+      - cell
+      - cell
+      - cell
+      - cell
+      - cell
+      - cell
+      - cell "详情":
+        - button "详情"
+    - row "详情":
+      - cell
+      - cell
+      - cell
+      - cell
+      - cell
+      - cell
+      - cell
+      - cell "详情":
+        - button "详情"
+    - row "详情":
+      - cell
+      - cell
+      - cell
+      - cell
+      - cell
+      - cell
+      - cell
+      - cell "详情":
+        - button "详情"
+    - row "详情":
+      - cell
+      - cell
+      - cell
+      - cell
+      - cell
+      - cell
+      - cell
+      - cell "详情":
+        - button "详情"
+    - row "详情":
+      - cell
+      - cell
+      - cell
+      - cell
+      - cell
+      - cell
+      - cell
+      - cell "详情":
+        - button "详情"
+    - row "详情":
+      - cell
+      - cell
+      - cell
+      - cell
+      - cell
+      - cell
+      - cell
+      - cell "详情":
+        - button "详情"
+- generic: 定制短剧题材分析和关键词
+- generic: 其他
+- generic: 100%
+- generic: 暂无数据
+
+## 近90天作品列表 · 第3页 · 1
+口径：2026-07-17 至 2026-10-14；页面原始卡片
+
+- tablist:
+  - tab "达人概览":
+    - generic: 达人概览
+  - tab "商业能力":
+    - generic: 商业能力
+  - tab "创作能力" [selected]:
+    - generic: 创作能力
+  - tab "履约能力":
+    - generic: 履约能力
+  - tab "连接用户":
+    - generic: 连接用户
+- tabpanel "创作能力"
+- heading "最新15个视频表现柱状图" [level=3]
+- group "checkbox-group":
+  - checkbox "排除营销流量"
+  - generic: 排除营销流量
+- group "checkbox-group":
+  - checkbox "全部" [checked]:
+    - checkbox "全部" [checked]
+    - generic: 全部
+  - checkbox "个人视频":
+    - checkbox "个人视频"
+    - generic: 个人视频
+  - checkbox "星图视频":
+    - checkbox "星图视频"
+    - generic: 星图视频
+- generic: 播放量
+- generic: 点赞量
+- generic: 评论量
+- generic: 转发量
+- generic: 结果概览
+- generic: 最新15个视频中最低转发量
+- generic: "1543"
+- generic: 最高转发量
+- generic: 21.8w
+- generic: 转发量均值为
+- generic: 5.8w
+- generic: 个人视频
+- generic: 星图视频
+- paragraph: 均值5.8w
+- heading "全部视频" [level=3]
+- group "checkbox-group":
+  - checkbox "全部" [checked]:
+    - checkbox "全部" [checked]
+    - generic: 全部
+  - checkbox "个人视频":
+    - checkbox "个人视频"
+    - generic: 个人视频
+  - checkbox "星图视频":
+    - checkbox "星图视频"
+    - generic: 星图视频
+- textbox "请输入关键词搜索"
+- textbox
+- textbox "开始日期": 2026-07-17
+- generic: ~
+- textbox "结束日期": 2026-10-14
+- generic: 全部 (33)
+- generic: 穷游旅行 (9)
+- generic: 海外旅行 (6)
+- generic: 国内旅行 (3)
+- generic: 海外城市旅行 (3)
+- generic: 异国旅行 (2)
+- generic: 泰国旅行 (2)
+- generic: 出行准备 (1)
+- generic: 地方美食 (1)
+- generic: 环球旅行 (1)
+- generic: 美食探索 (1)
+- generic: 其他 (18)
+- button "展开":
+  - generic: 展开
+- generic: "当你和一个超级j人去旅游belike….. @唤俊 你更想做哪种？🤣#真实生活分享计划 #交换世界计划 #超会玩派对 #j人和p人的区别 #和朋友旅游"
+- generic: 有趣剧情创作
+- generic: 友情故事
+- generic: 播放量
+- generic: 142.4w
+- generic: 点赞量
+- generic: 3.5w
+- generic: 评论量
+- generic: "520"
+- generic: "3k预算出国！免签地！清迈！到底好不好玩！ 😡攻略收好啦！从夯到拉测评！#交换世界计划 #超会玩派对 #真实生活分享计划 #清迈 #挑战极限预算去旅行"
+- generic: 泰国旅行
+- generic: 海外旅行
+- generic: 海外城市旅行
+- generic: 播放量
+- generic: 167w
+- generic: 点赞量
+- generic: 4.8w
+- generic: 评论量
+- generic: 2,547
+- generic: "月薪 3k!只有 500块钱怎么度假? #交换世界计划#心动大牌日#长隆828抄底价囤了再说#来长隆放开玩"
+- generic: 广州旅行
+- generic: 穷游旅行
+- generic: 动物园区推荐
+- generic: 播放量
+- generic: 255.4w
+- generic: 点赞量
+- generic: 6.3w
+- generic: 评论量
+- generic: 3,091
+- generic: "所有人！给我严肃的！接！起！来！ #接 #交换世界计划 #超会玩派对 #真实生活分享计划 #旅游转场"
+- generic: 异国旅行
+- generic: 海外旅行
+- generic: 环球旅行
+- generic: 播放量
+- generic: 395.2w
+- generic: 点赞量
+- generic: 17.7w
+- generic: 评论量
+- generic: 2,466
+- generic: "申根国物价大排名！你的月薪可以去哪？😡所有要装的人都听好了这次！#交换世界计划 #真实生活分享计划 #超会玩派对 #欧洲旅游 #用慢充旅行治愈自己"
+- generic: 播放量
+- generic: 231.3w
+- generic: 点赞量
+- generic: 12.5w
+- generic: 评论量
+- generic: 3,034
+- generic: "所有人！属于我们省钱怪的导航来啦！！ 😡 everybody！我们let’s go!#真实生活分享计划 #导航 #交换世界计划 #搞笑 #抖音精选"
+- generic: 播放量
+- generic: 83.1w
+- generic: 点赞量
+- generic: 2.2w
+- generic: 评论量
+- generic: "539"
+- generic: "月薪3k不想旅游！有没有只为了吃！去的城市！ 😡汕头！给我冲！#交换世界计划 #真实生活分享计划 #超会玩计划 #潮汕美食 #毕业旅行第一站"
+- generic: 美食探店
+- generic: 地方美食
+- generic: 火锅
+- generic: 播放量
+- generic: 1,043w
+- generic: 点赞量
+- generic: 36.3w
+- generic: 评论量
+- generic: 1.9w
+- generic: "所有人！给我记住这个1500去北欧三国的技巧！ 😡太装了宝子！#交换世界计划 #北欧旅行 #超会玩派对 #真实生活分享计划 #我的暑期限定solotrip"
+- generic: 海外旅行
+- generic: 海外城市旅行
+- generic: 穷游旅行
+- generic: 播放量
+- generic: 132.4w
+- generic: 点赞量
+- generic: 5.3w
+- generic: 评论量
+- generic: 1,250
+- button "":
+  - generic: 
+- list:
+  - listitem: "1"
+  - listitem: "2"
+  - listitem: "3"
+  - listitem: "4"
+  - listitem: "5"
+- button "":
+  - generic: 
+- generic: 内容类型分析
+- generic: 旅行
+- generic: 58.3%
+- generic: 随拍
+- generic: 16.7%
+- generic: 生活记录
+- generic: 8.3%
+- generic: 明星
+- generic: 8.3%
+- generic: 剧情
+- generic: 8.3%
+- generic: 热词分析
+- group "checkbox-group":
+  - checkbox "评论热词" [checked]:
+    - checkbox "评论热词" [checked]
+    - generic: 评论热词
+  - checkbox "内容热词":
+    - checkbox "内容热词"
+    - generic: 内容热词
+- generic: 短剧展示
+- group "checkbox-group":
+  - checkbox "已上线短剧" [checked]:
+    - checkbox "已上线短剧" [checked]
+    - generic: 已上线短剧
+  - checkbox "招商中短剧":
+    - checkbox "招商中短剧"
+    - generic: 招商中短剧
+- table:
+  - rowgroup:
+    - row "短剧信息 发布时间 播放量 追看率 点赞量 评论量 分享量":
+      - columnheader "短剧信息":
+        - generic: 短剧信息
+      - columnheader "发布时间":
+        - generic: 发布时间
+      - columnheader "播放量":
+        - generic: 播放量
+      - columnheader "追看率":
+        - generic: 追看率
+      - columnheader "点赞量":
+        - generic: 点赞量
+      - columnheader "评论量":
+        - generic: 评论量
+      - columnheader "分享量":
+        - generic: 分享量
+      - columnheader
+- table:
+  - rowgroup:
+    - 'row "亚洲🌏穷游攻略 剧集数: 10集 2026-03-02 4,345.3w 9% 205.6w 9.4w 134.2w"':
+      - 'cell "亚洲🌏穷游攻略 剧集数: 10集"':
+        - generic: 亚洲🌏穷游攻略
+        - generic: "剧集数: 10集"
+      - cell "2026-03-02":
+        - generic: 2026-03-02
+      - cell "4,345.3w":
+        - generic: 4,345.3w
+      - cell "9%":
+        - generic: 9%
+      - cell "205.6w":
+        - generic: 205.6w
+      - cell "9.4w":
+        - generic: 9.4w
+      - cell "134.2w":
+        - generic: 134.2w
+      - cell
+    - 'row "欧洲🌏穷游合集 剧集数: 12集 2026-03-02 3,744.3w 10.4% 189.3w 7.7w 90.7w"':
+      - 'cell "欧洲🌏穷游合集 剧集数: 12集"':
+        - generic: 欧洲🌏穷游合集
+        - generic: "剧集数: 12集"
+      - cell "2026-03-02":
+        - generic: 2026-03-02
+      - cell "3,744.3w":
+        - generic: 3,744.3w
+      - cell "10.4%":
+        - generic: 10.4%
+      - cell "189.3w":
+        - generic: 189.3w
+      - cell "7.7w":
+        - generic: 7.7w
+      - cell "90.7w":
+        - generic: 90.7w
+      - cell
+    - 'row "国内🇨🇳穷游攻略合集 剧集数: 11集 2026-03-02 2,375.9w 16.5% 99.8w 5.5w 57.1w"':
+      - 'cell "国内🇨🇳穷游攻略合集 剧集数: 11集"':
+        - generic: 国内🇨🇳穷游攻略合集
+        - generic: "剧集数: 11集"
+      - cell "2026-03-02":
+        - generic: 2026-03-02
+      - cell "2,375.9w":
+        - generic: 2,375.9w
+      - cell "16.5%":
+        - generic: 16.5%
+      - cell "99.8w":
+        - generic: 99.8w
+      - cell "5.5w":
+        - generic: 5.5w
+      - cell "57.1w":
+        - generic: 57.1w
+      - cell
+    - 'row "大洋洲🇦🇺合集推荐！ 剧集数: 5集 2026-03-02 1,128.9w 6.5% 53.1w 2w 27.6w"':
+      - 'cell "大洋洲🇦🇺合集推荐！ 剧集数: 5集"':
+        - generic: 大洋洲🇦🇺合集推荐！
+        - generic: "剧集数: 5集"
+      - cell "2026-03-02":
+        - generic: 2026-03-02
+      - cell "1,128.9w":
+        - generic: 1,128.9w
+      - cell "6.5%":
+        - generic: 6.5%
+      - cell "53.1w":
+        - generic: 53.1w
+      - cell "2w":
+        - generic: 2w
+      - cell "27.6w":
+        - generic: 27.6w
+      - cell
+    - 'row "干货系列！怎么买机票！订酒店！ 剧集数: 6集 2026-03-02 855.5w 9.2% 45.1w 1.4w 15w"':
+      - 'cell "干货系列！怎么买机票！订酒店！ 剧集数: 6集"':
+        - generic: 干货系列！怎么买机票！订酒店！
+        - generic: "剧集数: 6集"
+      - cell "2026-03-02":
+        - generic: 2026-03-02
+      - cell "855.5w":
+        - generic: 855.5w
+      - cell "9.2%":
+        - generic: 9.2%
+      - cell "45.1w":
+        - generic: 45.1w
+      - cell "1.4w":
+        - generic: 1.4w
+      - cell "15w":
+        - generic: 15w
+      - cell
+    - 'row "美洲🌏穷游合集 剧集数: 4集 2026-03-02 727.1w 6.3% 44w 1.1w 12.2w"':
+      - 'cell "美洲🌏穷游合集 剧集数: 4集"':
+        - generic: 美洲🌏穷游合集
+        - generic: "剧集数: 4集"
+      - cell "2026-03-02":
+        - generic: 2026-03-02
+      - cell "727.1w":
+        - generic: 727.1w
+      - cell "6.3%":
+        - generic: 6.3%
+      - cell "44w":
+        - generic: 44w
+      - cell "1.1w":
+        - generic: 1.1w
+      - cell "12.2w":
+        - generic: 12.2w
+      - cell
+- table:
+  - rowgroup:
+    - row "操作":
+      - columnheader
+      - columnheader
+      - columnheader
+      - columnheader
+      - columnheader
+      - columnheader
+      - columnheader
+      - columnheader "操作":
+        - generic: 操作
+- table:
+  - rowgroup:
+    - row "详情":
+      - cell
+      - cell
+      - cell
+      - cell
+      - cell
+      - cell
+      - cell
+      - cell "详情":
+        - button "详情"
+    - row "详情":
+      - cell
+      - cell
+      - cell
+      - cell
+      - cell
+      - cell
+      - cell
+      - cell "详情":
+        - button "详情"
+    - row "详情":
+      - cell
+      - cell
+      - cell
+      - cell
+      - cell
+      - cell
+      - cell
+      - cell "详情":
+        - button "详情"
+    - row "详情":
+      - cell
+      - cell
+      - cell
+      - cell
+      - cell
+      - cell
+      - cell
+      - cell "详情":
+        - button "详情"
+    - row "详情":
+      - cell
+      - cell
+      - cell
+      - cell
+      - cell
+      - cell
+      - cell
+      - cell "详情":
+        - button "详情"
+    - row "详情":
+      - cell
+      - cell
+      - cell
+      - cell
+      - cell
+      - cell
+      - cell
+      - cell "详情":
+        - button "详情"
+- generic: 定制短剧题材分析和关键词
+- generic: 其他
+- generic: 100%
+- generic: 暂无数据
+
+## 近90天作品列表 · 第4页 · 1
+口径：2026-07-17 至 2026-10-14；页面原始卡片
+
+- tablist:
+  - tab "达人概览":
+    - generic: 达人概览
+  - tab "商业能力":
+    - generic: 商业能力
+  - tab "创作能力" [selected]:
+    - generic: 创作能力
+  - tab "履约能力":
+    - generic: 履约能力
+  - tab "连接用户":
+    - generic: 连接用户
+- tabpanel "创作能力"
+- heading "最新15个视频表现柱状图" [level=3]
+- group "checkbox-group":
+  - checkbox "排除营销流量"
+  - generic: 排除营销流量
+- group "checkbox-group":
+  - checkbox "全部" [checked]:
+    - checkbox "全部" [checked]
+    - generic: 全部
+  - checkbox "个人视频":
+    - checkbox "个人视频"
+    - generic: 个人视频
+  - checkbox "星图视频":
+    - checkbox "星图视频"
+    - generic: 星图视频
+- generic: 播放量
+- generic: 点赞量
+- generic: 评论量
+- generic: 转发量
+- generic: 结果概览
+- generic: 最新15个视频中最低转发量
+- generic: "1543"
+- generic: 最高转发量
+- generic: 21.8w
+- generic: 转发量均值为
+- generic: 5.8w
+- generic: 个人视频
+- generic: 星图视频
+- paragraph: 均值5.8w
+- heading "全部视频" [level=3]
+- group "checkbox-group":
+  - checkbox "全部" [checked]:
+    - checkbox "全部" [checked]
+    - generic: 全部
+  - checkbox "个人视频":
+    - checkbox "个人视频"
+    - generic: 个人视频
+  - checkbox "星图视频":
+    - checkbox "星图视频"
+    - generic: 星图视频
+- textbox "请输入关键词搜索"
+- textbox
+- textbox "开始日期": 2026-07-17
+- generic: ~
+- textbox "结束日期": 2026-10-14
+- generic: 全部 (33)
+- generic: 穷游旅行 (9)
+- generic: 海外旅行 (6)
+- generic: 国内旅行 (3)
+- generic: 海外城市旅行 (3)
+- generic: 异国旅行 (2)
+- generic: 泰国旅行 (2)
+- generic: 出行准备 (1)
+- generic: 地方美食 (1)
+- generic: 环球旅行 (1)
+- generic: 美食探索 (1)
+- generic: 其他 (18)
+- button "展开":
+  - generic: 展开
+- generic: "预算3k第一次出国？免签！安全！找到啦！韩国济州岛攻略来袭！ 😡天选之地呀！#松下cm31剃须刀 #真实生活分享计划 #交换世界计划 #济州岛 #超会玩派对"
+- generic: 播放量
+- generic: 482.3w
+- generic: 点赞量
+- generic: 24.3w
+- generic: 评论量
+- generic: 1.1w
+- generic: "没有钱暑假还要去旅游的看过来！三大避暑城市省钱推荐！ 😡丽江！大同！西宁！你要火了！#我的暑期限定solotrip #过暑假 #开启地球夏日online #这夏夯爆了 #交换世界计划"
+- generic: 穷游旅行
+- generic: 国内旅行
+- generic: 城市旅行攻略
+- generic: 播放量
+- generic: 324.1w
+- generic: 点赞量
+- generic: 9.9w
+- generic: 评论量
+- generic: 3,902
+- generic: "物价低！不用办签证！说走就走的地方！ 😡埃及8k一周三城富游走起！沙漠🏜️海洋🌊金字塔！#FBTI #抖音美食老吃家 #满级吃商通关赛#交换世界计划 #真实生活分享计划"
+- generic: 海外旅行
+- generic: 穷游旅行
+- generic: 旅行特色体验
+- generic: 播放量
+- generic: 562.4w
+- generic: 点赞量
+- generic: 21w
+- generic: 评论量
+- generic: 8,429
+- generic: "谢谢这个时代！让我可以被看见！ 抖音200万！全网500万😭我做梦都不敢想！ 不管多少声音！我一定会坚持发穷游的！ 哪怕你做不到我的预算！但我想发出来！ 你看到学到一点！你就可以省一点的钱！ 我想告诉所有人！那些遥不可及的远方！ 只要努力！只要做好准备！就可以到达！ #真实生活分享计划#交换世界计划 #超会玩派对 #抖音精选 #励志正能量"
+- generic: 国内旅行
+- generic: 播放量
+- generic: 576.4w
+- generic: 点赞量
+- generic: 23.1w
+- generic: 评论量
+- generic: 2,435
+- generic: "别拍了！先省钱呀宝子！西藏怎么穷游看好了！ 😡预算有限！人生无限！#交换世界计划 #真实生活分享计划 #超会玩派对 #西藏旅游 #抖音精选"
+- generic: 西藏旅游
+- generic: 穷游旅行
+- generic: 播放量
+- generic: 356.2w
+- generic: 点赞量
+- generic: 17.6w
+- generic: 评论量
+- generic: 4,467
+- generic: "“这世界大的让你很难不旅游” 十年！50个国家！走的每一步都算数！ #沙漠是自由的我也是 #真实生活分享计划 #交换世界计划 #超会玩派对 #最难忘的瞬间"
+- generic: 播放量
+- generic: 367.8w
+- generic: 点赞量
+- generic: 20.9w
+- generic: 评论量
+- generic: 1,997
+- generic: "所有人听好了！瑞士太贵？😡给我去隔壁物价一半的奥地利！ 🇦🇹一周8k穷游攻略给我冲！#真实生活分享计划#交换世界计划 #超会玩派对 #抖音精选 #奥地利旅游攻略"
+- generic: 穷游旅行
+- generic: 海外旅行
+- generic: 异国旅行
+- generic: 播放量
+- generic: 662.7w
+- generic: 点赞量
+- generic: 22.6w
+- generic: 评论量
+- generic: 5,320
+- generic: "天呐！居然在老硬盘里面发现8年前！在台湾读书的环岛照片😭 #真实生活分享计划 #交换世界计划 #超会玩派对 #老照片 #抖音精选"
+- generic: 播放量
+- generic: 242.9w
+- generic: 点赞量
+- generic: 11.9w
+- generic: 评论量
+- generic: 1,671
+- button "":
+  - generic: 
+- list:
+  - listitem: "1"
+  - listitem: "2"
+  - listitem: "3"
+  - listitem: "4"
+  - listitem: "5"
+- button "":
+  - generic: 
+- generic: 内容类型分析
+- generic: 旅行
+- generic: 58.3%
+- generic: 随拍
+- generic: 16.7%
+- generic: 生活记录
+- generic: 8.3%
+- generic: 明星
+- generic: 8.3%
+- generic: 剧情
+- generic: 8.3%
+- generic: 热词分析
+- group "checkbox-group":
+  - checkbox "评论热词" [checked]:
+    - checkbox "评论热词" [checked]
+    - generic: 评论热词
+  - checkbox "内容热词":
+    - checkbox "内容热词"
+    - generic: 内容热词
+- generic: 短剧展示
+- group "checkbox-group":
+  - checkbox "已上线短剧" [checked]:
+    - checkbox "已上线短剧" [checked]
+    - generic: 已上线短剧
+  - checkbox "招商中短剧":
+    - checkbox "招商中短剧"
+    - generic: 招商中短剧
+- table:
+  - rowgroup:
+    - row "短剧信息 发布时间 播放量 追看率 点赞量 评论量 分享量":
+      - columnheader "短剧信息":
+        - generic: 短剧信息
+      - columnheader "发布时间":
+        - generic: 发布时间
+      - columnheader "播放量":
+        - generic: 播放量
+      - columnheader "追看率":
+        - generic: 追看率
+      - columnheader "点赞量":
+        - generic: 点赞量
+      - columnheader "评论量":
+        - generic: 评论量
+      - columnheader "分享量":
+        - generic: 分享量
+      - columnheader
+- table:
+  - rowgroup:
+    - 'row "亚洲🌏穷游攻略 剧集数: 10集 2026-03-02 4,345.3w 9% 205.6w 9.4w 134.2w"':
+      - 'cell "亚洲🌏穷游攻略 剧集数: 10集"':
+        - generic: 亚洲🌏穷游攻略
+        - generic: "剧集数: 10集"
+      - cell "2026-03-02":
+        - generic: 2026-03-02
+      - cell "4,345.3w":
+        - generic: 4,345.3w
+      - cell "9%":
+        - generic: 9%
+      - cell "205.6w":
+        - generic: 205.6w
+      - cell "9.4w":
+        - generic: 9.4w
+      - cell "134.2w":
+        - generic: 134.2w
+      - cell
+    - 'row "欧洲🌏穷游合集 剧集数: 12集 2026-03-02 3,744.3w 10.4% 189.3w 7.7w 90.7w"':
+      - 'cell "欧洲🌏穷游合集 剧集数: 12集"':
+        - generic: 欧洲🌏穷游合集
+        - generic: "剧集数: 12集"
+      - cell "2026-03-02":
+        - generic: 2026-03-02
+      - cell "3,744.3w":
+        - generic: 3,744.3w
+      - cell "10.4%":
+        - generic: 10.4%
+      - cell "189.3w":
+        - generic: 189.3w
+      - cell "7.7w":
+        - generic: 7.7w
+      - cell "90.7w":
+        - generic: 90.7w
+      - cell
+    - 'row "国内🇨🇳穷游攻略合集 剧集数: 11集 2026-03-02 2,375.9w 16.5% 99.8w 5.5w 57.1w"':
+      - 'cell "国内🇨🇳穷游攻略合集 剧集数: 11集"':
+        - generic: 国内🇨🇳穷游攻略合集
+        - generic: "剧集数: 11集"
+      - cell "2026-03-02":
+        - generic: 2026-03-02
+      - cell "2,375.9w":
+        - generic: 2,375.9w
+      - cell "16.5%":
+        - generic: 16.5%
+      - cell "99.8w":
+        - generic: 99.8w
+      - cell "5.5w":
+        - generic: 5.5w
+      - cell "57.1w":
+        - generic: 57.1w
+      - cell
+    - 'row "大洋洲🇦🇺合集推荐！ 剧集数: 5集 2026-03-02 1,128.9w 6.5% 53.1w 2w 27.6w"':
+      - 'cell "大洋洲🇦🇺合集推荐！ 剧集数: 5集"':
+        - generic: 大洋洲🇦🇺合集推荐！
+        - generic: "剧集数: 5集"
+      - cell "2026-03-02":
+        - generic: 2026-03-02
+      - cell "1,128.9w":
+        - generic: 1,128.9w
+      - cell "6.5%":
+        - generic: 6.5%
+      - cell "53.1w":
+        - generic: 53.1w
+      - cell "2w":
+        - generic: 2w
+      - cell "27.6w":
+        - generic: 27.6w
+      - cell
+    - 'row "干货系列！怎么买机票！订酒店！ 剧集数: 6集 2026-03-02 855.5w 9.2% 45.1w 1.4w 15w"':
+      - 'cell "干货系列！怎么买机票！订酒店！ 剧集数: 6集"':
+        - generic: 干货系列！怎么买机票！订酒店！
+        - generic: "剧集数: 6集"
+      - cell "2026-03-02":
+        - generic: 2026-03-02
+      - cell "855.5w":
+        - generic: 855.5w
+      - cell "9.2%":
+        - generic: 9.2%
+      - cell "45.1w":
+        - generic: 45.1w
+      - cell "1.4w":
+        - generic: 1.4w
+      - cell "15w":
+        - generic: 15w
+      - cell
+    - 'row "美洲🌏穷游合集 剧集数: 4集 2026-03-02 727.1w 6.3% 44w 1.1w 12.2w"':
+      - 'cell "美洲🌏穷游合集 剧集数: 4集"':
+        - generic: 美洲🌏穷游合集
+        - generic: "剧集数: 4集"
+      - cell "2026-03-02":
+        - generic: 2026-03-02
+      - cell "727.1w":
+        - generic: 727.1w
+      - cell "6.3%":
+        - generic: 6.3%
+      - cell "44w":
+        - generic: 44w
+      - cell "1.1w":
+        - generic: 1.1w
+      - cell "12.2w":
+        - generic: 12.2w
+      - cell
+- table:
+  - rowgroup:
+    - row "操作":
+      - columnheader
+      - columnheader
+      - columnheader
+      - columnheader
+      - columnheader
+      - columnheader
+      - columnheader
+      - columnheader "操作":
+        - generic: 操作
+- table:
+  - rowgroup:
+    - row "详情":
+      - cell
+      - cell
+      - cell
+      - cell
+      - cell
+      - cell
+      - cell
+      - cell "详情":
+        - button "详情"
+    - row "详情":
+      - cell
+      - cell
+      - cell
+      - cell
+      - cell
+      - cell
+      - cell
+      - cell "详情":
+        - button "详情"
+    - row "详情":
+      - cell
+      - cell
+      - cell
+      - cell
+      - cell
+      - cell
+      - cell
+      - cell "详情":
+        - button "详情"
+    - row "详情":
+      - cell
+      - cell
+      - cell
+      - cell
+      - cell
+      - cell
+      - cell
+      - cell "详情":
+        - button "详情"
+    - row "详情":
+      - cell
+      - cell
+      - cell
+      - cell
+      - cell
+      - cell
+      - cell
+      - cell "详情":
+        - button "详情"
+    - row "详情":
+      - cell
+      - cell
+      - cell
+      - cell
+      - cell
+      - cell
+      - cell
+      - cell "详情":
+        - button "详情"
+- generic: 定制短剧题材分析和关键词
+- generic: 其他
+- generic: 100%
+- generic: 暂无数据
+
+## 近90天作品列表 · 第5页 · 1
+口径：2026-07-17 至 2026-10-14；页面原始卡片
+
+- tablist:
+  - tab "达人概览":
+    - generic: 达人概览
+  - tab "商业能力":
+    - generic: 商业能力
+  - tab "创作能力" [selected]:
+    - generic: 创作能力
+  - tab "履约能力":
+    - generic: 履约能力
+  - tab "连接用户":
+    - generic: 连接用户
+- tabpanel "创作能力"
+- heading "最新15个视频表现柱状图" [level=3]
+- group "checkbox-group":
+  - checkbox "排除营销流量"
+  - generic: 排除营销流量
+- group "checkbox-group":
+  - checkbox "全部" [checked]:
+    - checkbox "全部" [checked]
+    - generic: 全部
+  - checkbox "个人视频":
+    - checkbox "个人视频"
+    - generic: 个人视频
+  - checkbox "星图视频":
+    - checkbox "星图视频"
+    - generic: 星图视频
+- generic: 播放量
+- generic: 点赞量
+- generic: 评论量
+- generic: 转发量
+- generic: 结果概览
+- generic: 最新15个视频中最低转发量
+- generic: "1543"
+- generic: 最高转发量
+- generic: 21.8w
+- generic: 转发量均值为
+- generic: 5.8w
+- generic: 个人视频
+- generic: 星图视频
+- paragraph: 均值5.8w
+- generic: "适合躺平酒店便宜的免签海岛！3k攻略！ 😡普吉岛来啦！收好啦！#交换世界计划 #交换100个旅途故事 #挑战极限预算去旅行 #真实生活分享计划 #普吉岛"
+- generic: 转发量 11.3w
+- generic: 2026-09-27 16:30
+- heading "全部视频" [level=3]
+- group "checkbox-group":
+  - checkbox "全部" [checked]:
+    - checkbox "全部" [checked]
+    - generic: 全部
+  - checkbox "个人视频":
+    - checkbox "个人视频"
+    - generic: 个人视频
+  - checkbox "星图视频":
+    - checkbox "星图视频"
+    - generic: 星图视频
+- textbox "请输入关键词搜索"
+- textbox
+- textbox "开始日期": 2026-07-17
+- generic: ~
+- textbox "结束日期": 2026-10-14
+- generic: 全部 (33)
+- generic: 穷游旅行 (9)
+- generic: 海外旅行 (6)
+- generic: 国内旅行 (3)
+- generic: 海外城市旅行 (3)
+- generic: 异国旅行 (2)
+- generic: 泰国旅行 (2)
+- generic: 出行准备 (1)
+- generic: 地方美食 (1)
+- generic: 环球旅行 (1)
+- generic: 美食探索 (1)
+- generic: 其他 (18)
+- button "展开":
+  - generic: 展开
+- generic: "第一次出国！要签证好出！安全发达国家的！都去韩国🇰🇷！ 😡三地攻略！全盘点！#真实生活分享计划 #交换世界计划 #超会玩派对 #韩国旅游 #抖音精选"
+- generic: 播放量
+- generic: 789.3w
+- generic: 点赞量
+- generic: 38.7w
+- generic: 评论量
+- generic: 1.3w
+- button "":
+  - generic: 
+- list:
+  - listitem: "1"
+  - listitem: "2"
+  - listitem: "3"
+  - listitem: "4"
+  - listitem: "5"
+- button "" [disabled]:
+  - generic: 
+- generic: 内容类型分析
+- generic: 旅行
+- generic: 58.3%
+- generic: 随拍
+- generic: 16.7%
+- generic: 生活记录
+- generic: 8.3%
+- generic: 明星
+- generic: 8.3%
+- generic: 剧情
+- generic: 8.3%
+- generic: 热词分析
+- group "checkbox-group":
+  - checkbox "评论热词" [checked]:
+    - checkbox "评论热词" [checked]
+    - generic: 评论热词
+  - checkbox "内容热词":
+    - checkbox "内容热词"
+    - generic: 内容热词
+- generic: 短剧展示
+- group "checkbox-group":
+  - checkbox "已上线短剧" [checked]:
+    - checkbox "已上线短剧" [checked]
+    - generic: 已上线短剧
+  - checkbox "招商中短剧":
+    - checkbox "招商中短剧"
+    - generic: 招商中短剧
+- table:
+  - rowgroup:
+    - row "短剧信息 发布时间 播放量 追看率 点赞量 评论量 分享量":
+      - columnheader "短剧信息":
+        - generic: 短剧信息
+      - columnheader "发布时间":
+        - generic: 发布时间
+      - columnheader "播放量":
+        - generic: 播放量
+      - columnheader "追看率":
+        - generic: 追看率
+      - columnheader "点赞量":
+        - generic: 点赞量
+      - columnheader "评论量":
+        - generic: 评论量
+      - columnheader "分享量":
+        - generic: 分享量
+      - columnheader
+- table:
+  - rowgroup:
+    - 'row "亚洲🌏穷游攻略 剧集数: 10集 2026-03-02 4,345.3w 9% 205.6w 9.4w 134.2w"':
+      - 'cell "亚洲🌏穷游攻略 剧集数: 10集"':
+        - generic: 亚洲🌏穷游攻略
+        - generic: "剧集数: 10集"
+      - cell "2026-03-02":
+        - generic: 2026-03-02
+      - cell "4,345.3w":
+        - generic: 4,345.3w
+      - cell "9%":
+        - generic: 9%
+      - cell "205.6w":
+        - generic: 205.6w
+      - cell "9.4w":
+        - generic: 9.4w
+      - cell "134.2w":
+        - generic: 134.2w
+      - cell
+    - 'row "欧洲🌏穷游合集 剧集数: 12集 2026-03-02 3,744.3w 10.4% 189.3w 7.7w 90.7w"':
+      - 'cell "欧洲🌏穷游合集 剧集数: 12集"':
+        - generic: 欧洲🌏穷游合集
+        - generic: "剧集数: 12集"
+      - cell "2026-03-02":
+        - generic: 2026-03-02
+      - cell "3,744.3w":
+        - generic: 3,744.3w
+      - cell "10.4%":
+        - generic: 10.4%
+      - cell "189.3w":
+        - generic: 189.3w
+      - cell "7.7w":
+        - generic: 7.7w
+      - cell "90.7w":
+        - generic: 90.7w
+      - cell
+    - 'row "国内🇨🇳穷游攻略合集 剧集数: 11集 2026-03-02 2,375.9w 16.5% 99.8w 5.5w 57.1w"':
+      - 'cell "国内🇨🇳穷游攻略合集 剧集数: 11集"':
+        - generic: 国内🇨🇳穷游攻略合集
+        - generic: "剧集数: 11集"
+      - cell "2026-03-02":
+        - generic: 2026-03-02
+      - cell "2,375.9w":
+        - generic: 2,375.9w
+      - cell "16.5%":
+        - generic: 16.5%
+      - cell "99.8w":
+        - generic: 99.8w
+      - cell "5.5w":
+        - generic: 5.5w
+      - cell "57.1w":
+        - generic: 57.1w
+      - cell
+    - 'row "大洋洲🇦🇺合集推荐！ 剧集数: 5集 2026-03-02 1,128.9w 6.5% 53.1w 2w 27.6w"':
+      - 'cell "大洋洲🇦🇺合集推荐！ 剧集数: 5集"':
+        - generic: 大洋洲🇦🇺合集推荐！
+        - generic: "剧集数: 5集"
+      - cell "2026-03-02":
+        - generic: 2026-03-02
+      - cell "1,128.9w":
+        - generic: 1,128.9w
+      - cell "6.5%":
+        - generic: 6.5%
+      - cell "53.1w":
+        - generic: 53.1w
+      - cell "2w":
+        - generic: 2w
+      - cell "27.6w":
+        - generic: 27.6w
+      - cell
+    - 'row "干货系列！怎么买机票！订酒店！ 剧集数: 6集 2026-03-02 855.5w 9.2% 45.1w 1.4w 15w"':
+      - 'cell "干货系列！怎么买机票！订酒店！ 剧集数: 6集"':
+        - generic: 干货系列！怎么买机票！订酒店！
+        - generic: "剧集数: 6集"
+      - cell "2026-03-02":
+        - generic: 2026-03-02
+      - cell "855.5w":
+        - generic: 855.5w
+      - cell "9.2%":
+        - generic: 9.2%
+      - cell "45.1w":
+        - generic: 45.1w
+      - cell "1.4w":
+        - generic: 1.4w
+      - cell "15w":
+        - generic: 15w
+      - cell
+    - 'row "美洲🌏穷游合集 剧集数: 4集 2026-03-02 727.1w 6.3% 44w 1.1w 12.2w"':
+      - 'cell "美洲🌏穷游合集 剧集数: 4集"':
+        - generic: 美洲🌏穷游合集
+        - generic: "剧集数: 4集"
+      - cell "2026-03-02":
+        - generic: 2026-03-02
+      - cell "727.1w":
+        - generic: 727.1w
+      - cell "6.3%":
+        - generic: 6.3%
+      - cell "44w":
+        - generic: 44w
+      - cell "1.1w":
+        - generic: 1.1w
+      - cell "12.2w":
+        - generic: 12.2w
+      - cell
+- table:
+  - rowgroup:
+    - row "操作":
+      - columnheader
+      - columnheader
+      - columnheader
+      - columnheader
+      - columnheader
+      - columnheader
+      - columnheader
+      - columnheader "操作":
+        - generic: 操作
+- table:
+  - rowgroup:
+    - row "详情":
+      - cell
+      - cell
+      - cell
+      - cell
+      - cell
+      - cell
+      - cell
+      - cell "详情":
+        - button "详情"
+    - row "详情":
+      - cell
+      - cell
+      - cell
+      - cell
+      - cell
+      - cell
+      - cell
+      - cell "详情":
+        - button "详情"
+    - row "详情":
+      - cell
+      - cell
+      - cell
+      - cell
+      - cell
+      - cell
+      - cell
+      - cell "详情":
+        - button "详情"
+    - row "详情":
+      - cell
+      - cell
+      - cell
+      - cell
+      - cell
+      - cell
+      - cell
+      - cell "详情":
+        - button "详情"
+    - row "详情":
+      - cell
+      - cell
+      - cell
+      - cell
+      - cell
+      - cell
+      - cell
+      - cell "详情":
+        - button "详情"
+    - row "详情":
+      - cell
+      - cell
+      - cell
+      - cell
+      - cell
+      - cell
+      - cell
+      - cell "详情":
+        - button "详情"
+- generic: 定制短剧题材分析和关键词
+- generic: 其他
+- generic: 100%
+- generic: 暂无数据
+
+## 近90天作品列表 · 第5页 · 2
+口径：2026-07-17 至 2026-10-14；页面原始卡片
+
+- tablist:
+  - tab "达人概览":
+    - generic: 达人概览
+  - tab "商业能力":
+    - generic: 商业能力
+  - tab "创作能力" [selected]:
+    - generic: 创作能力
+  - tab "履约能力":
+    - generic: 履约能力
+  - tab "连接用户":
+    - generic: 连接用户
+- tabpanel "创作能力"
+- heading "最新15个视频表现柱状图" [level=3]
+- group "checkbox-group":
+  - checkbox "排除营销流量"
+  - generic: 排除营销流量
+- group "checkbox-group":
+  - checkbox "全部" [checked]:
+    - checkbox "全部" [checked]
+    - generic: 全部
+  - checkbox "个人视频":
+    - checkbox "个人视频"
+    - generic: 个人视频
+  - checkbox "星图视频":
+    - checkbox "星图视频"
+    - generic: 星图视频
+- generic: 播放量
+- generic: 点赞量
+- generic: 评论量
+- generic: 转发量
+- generic: 结果概览
+- generic: 最新15个视频中最低转发量
+- generic: "1543"
+- generic: 最高转发量
+- generic: 21.8w
+- generic: 转发量均值为
+- generic: 5.8w
+- generic: 个人视频
+- generic: 星图视频
+- paragraph: 均值5.8w
+- heading "全部视频" [level=3]
+- group "checkbox-group":
+  - checkbox "全部" [checked]:
+    - checkbox "全部" [checked]
+    - generic: 全部
+  - checkbox "个人视频":
+    - checkbox "个人视频"
+    - generic: 个人视频
+  - checkbox "星图视频":
+    - checkbox "星图视频"
+    - generic: 星图视频
+- textbox "请输入关键词搜索"
+- textbox
+- textbox "开始日期": 2026-07-17
+- generic: ~
+- textbox "结束日期": 2026-10-14
+- generic: 全部 (33)
+- generic: 穷游旅行 (9)
+- generic: 海外旅行 (6)
+- generic: 国内旅行 (3)
+- generic: 海外城市旅行 (3)
+- generic: 异国旅行 (2)
+- generic: 泰国旅行 (2)
+- generic: 出行准备 (1)
+- generic: 地方美食 (1)
+- generic: 环球旅行 (1)
+- generic: 美食探索 (1)
+- generic: 其他 (18)
+- button "展开":
+  - generic: 展开
+- generic: "第一次出国！要签证好出！安全发达国家的！都去韩国🇰🇷！ 😡三地攻略！全盘点！#真实生活分享计划 #交换世界计划 #超会玩派对 #韩国旅游 #抖音精选"
+- generic: 播放量
+- generic: 789.3w
+- generic: 点赞量
+- generic: 38.7w
+- generic: 评论量
+- generic: 1.3w
+- button "":
+  - generic: 
+- list:
+  - listitem: "1"
+  - listitem: "2"
+  - listitem: "3"
+  - listitem: "4"
+  - listitem: "5"
+- button "" [disabled]:
+  - generic: 
+- generic: 内容类型分析
+- generic: 旅行
+- generic: 58.3%
+- generic: 随拍
+- generic: 16.7%
+- generic: 生活记录
+- generic: 8.3%
+- generic: 明星
+- generic: 8.3%
+- generic: 剧情
+- generic: 8.3%
+- generic: 热词分析
+- group "checkbox-group":
+  - checkbox "评论热词" [checked]:
+    - checkbox "评论热词" [checked]
+    - generic: 评论热词
+  - checkbox "内容热词":
+    - checkbox "内容热词"
+    - generic: 内容热词
+- generic: 短剧展示
+- group "checkbox-group":
+  - checkbox "已上线短剧" [checked]:
+    - checkbox "已上线短剧" [checked]
+    - generic: 已上线短剧
+  - checkbox "招商中短剧":
+    - checkbox "招商中短剧"
+    - generic: 招商中短剧
+- table:
+  - rowgroup:
+    - row "短剧信息 发布时间 播放量 追看率 点赞量 评论量 分享量":
+      - columnheader "短剧信息":
+        - generic: 短剧信息
+      - columnheader "发布时间":
+        - generic: 发布时间
+      - columnheader "播放量":
+        - generic: 播放量
+      - columnheader "追看率":
+        - generic: 追看率
+      - columnheader "点赞量":
+        - generic: 点赞量
+      - columnheader "评论量":
+        - generic: 评论量
+      - columnheader "分享量":
+        - generic: 分享量
+      - columnheader
+- table:
+  - rowgroup:
+    - 'row "亚洲🌏穷游攻略 剧集数: 10集 2026-03-02 4,345.3w 9% 205.6w 9.4w 134.2w"':
+      - 'cell "亚洲🌏穷游攻略 剧集数: 10集"':
+        - generic: 亚洲🌏穷游攻略
+        - generic: "剧集数: 10集"
+      - cell "2026-03-02":
+        - generic: 2026-03-02
+      - cell "4,345.3w":
+        - generic: 4,345.3w
+      - cell "9%":
+        - generic: 9%
+      - cell "205.6w":
+        - generic: 205.6w
+      - cell "9.4w":
+        - generic: 9.4w
+      - cell "134.2w":
+        - generic: 134.2w
+      - cell
+    - 'row "欧洲🌏穷游合集 剧集数: 12集 2026-03-02 3,744.3w 10.4% 189.3w 7.7w 90.7w"':
+      - 'cell "欧洲🌏穷游合集 剧集数: 12集"':
+        - generic: 欧洲🌏穷游合集
+        - generic: "剧集数: 12集"
+      - cell "2026-03-02":
+        - generic: 2026-03-02
+      - cell "3,744.3w":
+        - generic: 3,744.3w
+      - cell "10.4%":
+        - generic: 10.4%
+      - cell "189.3w":
+        - generic: 189.3w
+      - cell "7.7w":
+        - generic: 7.7w
+      - cell "90.7w":
+        - generic: 90.7w
+      - cell
+    - 'row "国内🇨🇳穷游攻略合集 剧集数: 11集 2026-03-02 2,375.9w 16.5% 99.8w 5.5w 57.1w"':
+      - 'cell "国内🇨🇳穷游攻略合集 剧集数: 11集"':
+        - generic: 国内🇨🇳穷游攻略合集
+        - generic: "剧集数: 11集"
+      - cell "2026-03-02":
+        - generic: 2026-03-02
+      - cell "2,375.9w":
+        - generic: 2,375.9w
+      - cell "16.5%":
+        - generic: 16.5%
+      - cell "99.8w":
+        - generic: 99.8w
+      - cell "5.5w":
+        - generic: 5.5w
+      - cell "57.1w":
+        - generic: 57.1w
+      - cell
+    - 'row "大洋洲🇦🇺合集推荐！ 剧集数: 5集 2026-03-02 1,128.9w 6.5% 53.1w 2w 27.6w"':
+      - 'cell "大洋洲🇦🇺合集推荐！ 剧集数: 5集"':
+        - generic: 大洋洲🇦🇺合集推荐！
+        - generic: "剧集数: 5集"
+      - cell "2026-03-02":
+        - generic: 2026-03-02
+      - cell "1,128.9w":
+        - generic: 1,128.9w
+      - cell "6.5%":
+        - generic: 6.5%
+      - cell "53.1w":
+        - generic: 53.1w
+      - cell "2w":
+        - generic: 2w
+      - cell "27.6w":
+        - generic: 27.6w
+      - cell
+    - 'row "干货系列！怎么买机票！订酒店！ 剧集数: 6集 2026-03-02 855.5w 9.2% 45.1w 1.4w 15w"':
+      - 'cell "干货系列！怎么买机票！订酒店！ 剧集数: 6集"':
+        - generic: 干货系列！怎么买机票！订酒店！
+        - generic: "剧集数: 6集"
+      - cell "2026-03-02":
+        - generic: 2026-03-02
+      - cell "855.5w":
+        - generic: 855.5w
+      - cell "9.2%":
+        - generic: 9.2%
+      - cell "45.1w":
+        - generic: 45.1w
+      - cell "1.4w":
+        - generic: 1.4w
+      - cell "15w":
+        - generic: 15w
+      - cell
+    - 'row "美洲🌏穷游合集 剧集数: 4集 2026-03-02 727.1w 6.3% 44w 1.1w 12.2w"':
+      - 'cell "美洲🌏穷游合集 剧集数: 4集"':
+        - generic: 美洲🌏穷游合集
+        - generic: "剧集数: 4集"
+      - cell "2026-03-02":
+        - generic: 2026-03-02
+      - cell "727.1w":
+        - generic: 727.1w
+      - cell "6.3%":
+        - generic: 6.3%
+      - cell "44w":
+        - generic: 44w
+      - cell "1.1w":
+        - generic: 1.1w
+      - cell "12.2w":
+        - generic: 12.2w
+      - cell
+- table:
+  - rowgroup:
+    - row "操作":
+      - columnheader
+      - columnheader
+      - columnheader
+      - columnheader
+      - columnheader
+      - columnheader
+      - columnheader
+      - columnheader "操作":
+        - generic: 操作
+- table:
+  - rowgroup:
+    - row "详情":
+      - cell
+      - cell
+      - cell
+      - cell
+      - cell
+      - cell
+      - cell
+      - cell "详情":
+        - button "详情"
+    - row "详情":
+      - cell
+      - cell
+      - cell
+      - cell
+      - cell
+      - cell
+      - cell
+      - cell "详情":
+        - button "详情"
+    - row "详情":
+      - cell
+      - cell
+      - cell
+      - cell
+      - cell
+      - cell
+      - cell
+      - cell "详情":
+        - button "详情"
+    - row "详情":
+      - cell
+      - cell
+      - cell
+      - cell
+      - cell
+      - cell
+      - cell
+      - cell "详情":
+        - button "详情"
+    - row "详情":
+      - cell
+      - cell
+      - cell
+      - cell
+      - cell
+      - cell
+      - cell
+      - cell "详情":
+        - button "详情"
+    - row "详情":
+      - cell
+      - cell
+      - cell
+      - cell
+      - cell
+      - cell
+      - cell
+      - cell "详情":
+        - button "详情"
+- generic: 定制短剧题材分析和关键词
+- generic: 其他
+- generic: 100%
+- generic: 暂无数据
+
+## 商业能力 · 商品明细 · 1
+口径：近90天，星图短视频商品明细
+
+- tablist:
+  - tab "达人概览":
+    - generic: 达人概览
+  - tab "商业能力" [selected]:
+    - generic: 商业能力
+  - tab "创作能力":
+    - generic: 创作能力
+  - tab "履约能力":
+    - generic: 履约能力
+  - tab "连接用户":
+    - generic: 连接用户
+- tabpanel "商业能力"
+- heading "传播价值" [level=2]
+- generic: 内容数据
+- group "checkbox-group":
+  - checkbox "只看指派" [checked]
+  - generic: 只看指派
+- group "checkbox-group":
+  - checkbox "排除营销流量" [checked]
+  - generic: 排除营销流量
+- group "checkbox-group":
+  - checkbox "个人视频":
+    - checkbox "个人视频"
+    - generic: 个人视频
+  - checkbox "星图视频" [checked]:
+    - checkbox "星图视频" [checked]
+    - generic: 星图视频
+- textbox
+- generic: 数据范围：
+- generic: 近90天
+- generic: 播放量中位数
+- generic: 402w
+- generic: 优于
+- generic: 99.66%
+- generic: 同类型达人
+- generic: 完播率
+- generic: 2%
+- generic: 优于
+- generic: 93.2%
+- generic: 同类型达人
+- generic: 互动率
+- generic: 4.3%
+- generic: 优于
+- generic: 91.39%
+- generic: 同类型达人
+- generic: 发布作品
+- generic: <5
+- generic: 平均时长
+- generic: 364.3s
+- generic: 平均点赞
+- generic: 18.3w
+- generic: 平均评论
+- generic: 7,892
+- generic: 平均转发
+- generic: 18.6w
+- generic: 性价比/效果预估
+- checkbox "排除营销流量" [checked]
+- generic: 排除营销流量
+- textbox
+- generic: 视频类型：
+- generic: 植入视频
+- generic: 预期CPM
+- generic: "36"
+- generic: 预期CPE
+- generic: "0.8"
+- generic: 预期播放量
+- generic: 258.1w
+- generic: 爆文率
+- generic: 100%
+- generic: 优秀传播视频
+- generic: "3.5k拿下大兴安岭追秋！😡 有的是法子！#旅游出行逛名创#名创优品#名创新5A景区 #交换世界计划"
+- generic: 播放量
+- generic: 777.6w
+- generic: 点赞量
+- generic: 21.7w
+- generic: 评论量
+- generic: 7,777
+- generic: "当年老师是怎么花5000元（不含机票）拿下新西兰的！ 含机票大概1万哦！开课啦！省钱攻略收好！😡😡#旅游攻略 #旅游推荐官 #新西兰 #自驾游 #抖音创作者大会"
+- generic: 播放量
+- generic: 388.2w
+- generic: 点赞量
+- generic: 22.4w
+- generic: 评论量
+- generic: 6,703
+- generic: "挑战1000元去云南！还要去四个地方！ 😡出片记得带上ta哦！#oppofindx9spro #世界和我都清晰"
+- generic: 播放量
+- generic: 456.5w
+- generic: 点赞量
+- generic: 25.8w
+- generic: 评论量
+- generic: 1.1w
+- generic: "预算3k第一次出国？免签！安全！找到啦！韩国济州岛攻略来袭！ 😡天选之地呀！#松下cm31剃须刀 #真实生活分享计划 #交换世界计划 #济州岛 #超会玩派对"
+- generic: 播放量
+- generic: 482.3w
+- generic: 点赞量
+- generic: 24.3w
+- generic: 评论量
+- generic: 1.1w
+- heading "种草价值" [level=2]
+- textbox
+- generic: 数据范围：
+- generic: 近90天
+- generic: 商单视频平均看后搜次数
+- generic: 5,000 - 15,000
+- generic: 优于
+- generic: 90%
+- generic: 同类型达人
+- generic: 商单视频看后搜率
+- generic: 0.1% - 0.25%
+- generic: 优于
+- generic: 75%
+- generic: 同类型达人
+- generic: 商单视频小蓝词点击率
+- generic: 1%
+- generic: 个人视频平均看后搜次数
+- generic: 100 - 1,000
+- generic: 优于
+- generic: 90%
+- generic: 同类型达人
+- generic: 个人视频看后搜率
+- generic: <0.02%
+- generic: 优于
+- generic: 75%
+- generic: 同类型达人
+- generic: 个人视频小蓝词点击率
+- generic: 1%
+- generic: A3增长数
+- generic: ">100,000"
+- generic: 优于
+- generic: 90%
+- generic: 同类型达人
+- generic: 进店成本
+- generic: "-"
+- generic: 优秀种草视频
+- generic: "3.5k拿下大兴安岭追秋！😡 有的是法子！#旅游出行逛名创#名创优品#名创新5A景区 #交换世界计划"
+- generic: 播放量
+- generic: 777.6w
+- generic: 点赞量
+- generic: 21.7w
+- generic: 评论量
+- generic: 7,777
+- generic: "预算3k第一次出国？免签！安全！找到啦！韩国济州岛攻略来袭！ 😡天选之地呀！#松下cm31剃须刀 #真实生活分享计划 #交换世界计划 #济州岛 #超会玩派对"
+- generic: 播放量
+- generic: 482.3w
+- generic: 点赞量
+- generic: 24.3w
+- generic: 评论量
+- generic: 1.1w
+- generic: "挑战1000元去云南！还要去四个地方！ 😡出片记得带上ta哦！#oppofindx9spro #世界和我都清晰"
+- generic: 播放量
+- generic: 456.5w
+- generic: 点赞量
+- generic: 25.8w
+- generic: 评论量
+- generic: 1.1w
+- generic: "澳门0元穷游攻略！？怎么拿下！看好了！ #青年创作者扶持计划 #babycare电动行李箱"
+- generic: 播放量
+- generic: 278.4w
+- generic: 点赞量
+- generic: 11.7w
+- generic: 评论量
+- generic: 6,082
+- heading "转化价值" [level=2]
+- generic: 数据与行业不联动，直播数据最大统计30天
+- group "checkbox-group":
+  - checkbox "星图短视频" [checked]:
+    - checkbox "星图短视频" [checked]
+    - generic: 星图短视频
+  - checkbox "全部带货数据":
+    - checkbox "全部带货数据"
+    - generic: 全部带货数据
+  - checkbox "直播带货数据":
+    - checkbox "直播带货数据"
+    - generic: 直播带货数据
+- textbox
+- generic: 数据范围：
+- generic: 近90天
+- generic: 相关视频数
+- generic: "3"
+- generic: 播放中位数
+- generic: 479.2w
+- generic: 组件点击量
+- generic: 1万-3万
+- generic: 组件点击率
+- generic: 2%-4%
+- generic: CPC
+- generic: 22-24
+- generic: 转化视频
+- group "checkbox-group":
+  - checkbox "相关视频数据":
+    - checkbox "相关视频数据"
+    - generic: 相关视频数据
+  - checkbox "相关商品数据" [checked]:
+    - checkbox "相关商品数据" [checked]
+    - generic: 相关商品数据
+- text:  
+- table:
+  - rowgroup:
+    - row "商品信息 商品类目 价格(¥) 关联视频数 销售额区间(¥)":
+      - columnheader "商品信息":
+        - generic: 商品信息
+      - columnheader "商品类目":
+        - generic: 商品类目
+      - columnheader "价格(¥)":
+        - generic: 价格(¥)
+      - columnheader "关联视频数":
+        - generic: 关联视频数
+      - columnheader "销售额区间(¥)":
+        - generic: 销售额区间(¥)
+- table:
+  - rowgroup
+- generic: 暂无数据
+- button "" [disabled]:
+  - generic: 
+- list:
+  - listitem: "1"
+- button "" [disabled]:
+  - generic: 
+- generic: 共 0 条
+
+## 全部带货数据 · 1
+口径：平台仅提供近7/30天，此处近30天，不计入90天对比
+
+- tablist:
+  - tab "达人概览":
+    - generic: 达人概览
+  - tab "商业能力" [selected]:
+    - generic: 商业能力
+  - tab "创作能力":
+    - generic: 创作能力
+  - tab "履约能力":
+    - generic: 履约能力
+  - tab "连接用户":
+    - generic: 连接用户
+- tabpanel "商业能力"
+- heading "传播价值" [level=2]
+- generic: 内容数据
+- group "checkbox-group":
+  - checkbox "只看指派" [checked]
+  - generic: 只看指派
+- group "checkbox-group":
+  - checkbox "排除营销流量" [checked]
+  - generic: 排除营销流量
+- group "checkbox-group":
+  - checkbox "个人视频":
+    - checkbox "个人视频"
+    - generic: 个人视频
+  - checkbox "星图视频" [checked]:
+    - checkbox "星图视频" [checked]
+    - generic: 星图视频
+- textbox
+- generic: 数据范围：
+- generic: 近90天
+- generic: 播放量中位数
+- generic: 402w
+- generic: 优于
+- generic: 99.66%
+- generic: 同类型达人
+- generic: 完播率
+- generic: 2%
+- generic: 优于
+- generic: 93.2%
+- generic: 同类型达人
+- generic: 互动率
+- generic: 4.3%
+- generic: 优于
+- generic: 91.39%
+- generic: 同类型达人
+- generic: 发布作品
+- generic: <5
+- generic: 平均时长
+- generic: 364.3s
+- generic: 平均点赞
+- generic: 18.3w
+- generic: 平均评论
+- generic: 7,892
+- generic: 平均转发
+- generic: 18.6w
+- generic: 性价比/效果预估
+- checkbox "排除营销流量" [checked]
+- generic: 排除营销流量
+- textbox
+- generic: 视频类型：
+- generic: 植入视频
+- generic: 预期CPM
+- generic: "36"
+- generic: 预期CPE
+- generic: "0.8"
+- generic: 预期播放量
+- generic: 258.1w
+- generic: 爆文率
+- generic: 100%
+- generic: 优秀传播视频
+- generic: "3.5k拿下大兴安岭追秋！😡 有的是法子！#旅游出行逛名创#名创优品#名创新5A景区 #交换世界计划"
+- generic: 播放量
+- generic: 777.6w
+- generic: 点赞量
+- generic: 21.7w
+- generic: 评论量
+- generic: 7,777
+- generic: "当年老师是怎么花5000元（不含机票）拿下新西兰的！ 含机票大概1万哦！开课啦！省钱攻略收好！😡😡#旅游攻略 #旅游推荐官 #新西兰 #自驾游 #抖音创作者大会"
+- generic: 播放量
+- generic: 388.2w
+- generic: 点赞量
+- generic: 22.4w
+- generic: 评论量
+- generic: 6,703
+- generic: "挑战1000元去云南！还要去四个地方！ 😡出片记得带上ta哦！#oppofindx9spro #世界和我都清晰"
+- generic: 播放量
+- generic: 456.5w
+- generic: 点赞量
+- generic: 25.8w
+- generic: 评论量
+- generic: 1.1w
+- generic: "预算3k第一次出国？免签！安全！找到啦！韩国济州岛攻略来袭！ 😡天选之地呀！#松下cm31剃须刀 #真实生活分享计划 #交换世界计划 #济州岛 #超会玩派对"
+- generic: 播放量
+- generic: 482.3w
+- generic: 点赞量
+- generic: 24.3w
+- generic: 评论量
+- generic: 1.1w
+- heading "种草价值" [level=2]
+- textbox
+- generic: 数据范围：
+- generic: 近90天
+- generic: 商单视频平均看后搜次数
+- generic: 5,000 - 15,000
+- generic: 优于
+- generic: 90%
+- generic: 同类型达人
+- generic: 商单视频看后搜率
+- generic: 0.1% - 0.25%
+- generic: 优于
+- generic: 75%
+- generic: 同类型达人
+- generic: 商单视频小蓝词点击率
+- generic: 1%
+- generic: 个人视频平均看后搜次数
+- generic: 100 - 1,000
+- generic: 优于
+- generic: 90%
+- generic: 同类型达人
+- generic: 个人视频看后搜率
+- generic: <0.02%
+- generic: 优于
+- generic: 75%
+- generic: 同类型达人
+- generic: 个人视频小蓝词点击率
+- generic: 1%
+- generic: A3增长数
+- generic: ">100,000"
+- generic: 优于
+- generic: 90%
+- generic: 同类型达人
+- generic: 进店成本
+- generic: "-"
+- generic: 优秀种草视频
+- generic: "3.5k拿下大兴安岭追秋！😡 有的是法子！#旅游出行逛名创#名创优品#名创新5A景区 #交换世界计划"
+- generic: 播放量
+- generic: 777.6w
+- generic: 点赞量
+- generic: 21.7w
+- generic: 评论量
+- generic: 7,777
+- generic: "预算3k第一次出国？免签！安全！找到啦！韩国济州岛攻略来袭！ 😡天选之地呀！#松下cm31剃须刀 #真实生活分享计划 #交换世界计划 #济州岛 #超会玩派对"
+- generic: 播放量
+- generic: 482.3w
+- generic: 点赞量
+- generic: 24.3w
+- generic: 评论量
+- generic: 1.1w
+- generic: "挑战1000元去云南！还要去四个地方！ 😡出片记得带上ta哦！#oppofindx9spro #世界和我都清晰"
+- generic: 播放量
+- generic: 456.5w
+- generic: 点赞量
+- generic: 25.8w
+- generic: 评论量
+- generic: 1.1w
+- generic: "澳门0元穷游攻略！？怎么拿下！看好了！ #青年创作者扶持计划 #babycare电动行李箱"
+- generic: 播放量
+- generic: 278.4w
+- generic: 点赞量
+- generic: 11.7w
+- generic: 评论量
+- generic: 6,082
+- heading "转化价值" [level=2]
+- generic: 数据与行业不联动，直播数据最大统计30天
+- group "checkbox-group":
+  - checkbox "星图短视频":
+    - checkbox "星图短视频"
+    - generic: 星图短视频
+  - checkbox "全部带货数据" [checked]:
+    - checkbox "全部带货数据" [checked]
+    - generic: 全部带货数据
+  - checkbox "直播带货数据":
+    - checkbox "直播带货数据"
+    - generic: 直播带货数据
+- textbox
+- generic: 数据范围：
+- generic: 近30天
+- generic: 成交GMV
+- generic: 1000以下
+- generic: 成交订单数
+- generic: 20以下
+- generic: 成交客单价
+- generic: 10-50
+- generic: 达人带货等级
+- generic: L1
+- generic: 带货榜单
+- group "checkbox-group":
+  - checkbox "成交top10" [checked]:
+    - checkbox "成交top10" [checked]
+    - generic: 成交top10
+  - checkbox "新客爱买top10":
+    - checkbox "新客爱买top10"
+    - generic: 新客爱买top10
+  - checkbox "好评top10":
+    - checkbox "好评top10"
+    - generic: 好评top10
+- table:
+  - rowgroup:
+    - row "排名 商品信息 成交额(元) 成交用户数":
+      - columnheader "排名":
+        - generic: 排名
+      - columnheader "商品信息":
+        - generic: 商品信息
+      - columnheader "成交额(元)":
+        - generic: 成交额(元)
+      - columnheader "成交用户数":
+        - generic: 成交用户数
+- table:
+  - rowgroup:
+    - row "【3C认证可上飞机】图拉斯双线充电宝迷你2026款45W超级快充苹果18 ID：3761525904866672697 1000以下 20以下":
+      - cell
+      - cell "【3C认证可上飞机】图拉斯双线充电宝迷你2026款45W超级快充苹果18 ID：3761525904866672697":
+        - generic: 【3C认证可上飞机】图拉斯双线充电宝迷你2026款45W超级快充苹果18
+        - generic: ID：3761525904866672697
+      - cell "1000以下":
+        - generic: 1000以下
+      - cell "20以下":
+        - generic: 20以下
+    - row "MARK FAIRWHALE/马克华菲行李箱新款轴承轮桃皮绒内衬行李箱 ID：3797209568942096593 1000以下 20以下":
+      - cell
+      - cell "MARK FAIRWHALE/马克华菲行李箱新款轴承轮桃皮绒内衬行李箱 ID：3797209568942096593":
+        - generic: MARK FAIRWHALE/马克华菲行李箱新款轴承轮桃皮绒内衬行李箱
+        - generic: ID：3797209568942096593
+      - cell "1000以下":
+        - generic: 1000以下
+      - cell "20以下":
+        - generic: 20以下
+    - row "【宿舍可用】美的电煮锅家用多功能一体迷你锅小电锅1-2人专用火锅 ID：3717416644390289893 1000以下 20以下":
+      - cell
+      - cell "【宿舍可用】美的电煮锅家用多功能一体迷你锅小电锅1-2人专用火锅 ID：3717416644390289893":
+        - generic: 【宿舍可用】美的电煮锅家用多功能一体迷你锅小电锅1-2人专用火锅
+        - generic: ID：3717416644390289893
+      - cell "1000以下":
+        - generic: 1000以下
+      - cell "20以下":
+        - generic: 20以下
+    - row "4 秋冬一次性袜子男女同款四季免洗日抛加厚毛巾底中筒男士透气短袜 ID：3769907415458382319 1000以下 20以下":
+      - cell "4":
+        - generic: "4"
+      - cell "秋冬一次性袜子男女同款四季免洗日抛加厚毛巾底中筒男士透气短袜 ID：3769907415458382319":
+        - generic: 秋冬一次性袜子男女同款四季免洗日抛加厚毛巾底中筒男士透气短袜
+        - generic: ID：3769907415458382319
+      - cell "1000以下":
+        - generic: 1000以下
+      - cell "20以下":
+        - generic: 20以下
+    - row "5 名创优品三丽鸥家族印花便携充气u型枕旅行飞机枕护颈枕旅行靠垫 ID：3832807572193280495 1000以下 20以下":
+      - cell "5":
+        - generic: "5"
+      - cell "名创优品三丽鸥家族印花便携充气u型枕旅行飞机枕护颈枕旅行靠垫 ID：3832807572193280495":
+        - generic: 名创优品三丽鸥家族印花便携充气u型枕旅行飞机枕护颈枕旅行靠垫
+        - generic: ID：3832807572193280495
+      - cell "1000以下":
+        - generic: 1000以下
+      - cell "20以下":
+        - generic: 20以下
+    - row "6 洗漱包男士防水双层高档化妆包时尚旅行出差干湿分离洗漱收纳包 ID：3670305513125577076 1000以下 20以下":
+      - cell "6":
+        - generic: "6"
+      - cell "洗漱包男士防水双层高档化妆包时尚旅行出差干湿分离洗漱收纳包 ID：3670305513125577076":
+        - generic: 洗漱包男士防水双层高档化妆包时尚旅行出差干湿分离洗漱收纳包
+        - generic: ID：3670305513125577076
+      - cell "1000以下":
+        - generic: 1000以下
+      - cell "20以下":
+        - generic: 20以下
+    - row "7 名创优品三丽鸥家族印花便携充气u型枕旅行飞机枕护颈枕旅行便携 ID：3779884132730011886 1000以下 20以下":
+      - cell "7":
+        - generic: "7"
+      - cell "名创优品三丽鸥家族印花便携充气u型枕旅行飞机枕护颈枕旅行便携 ID：3779884132730011886":
+        - generic: 名创优品三丽鸥家族印花便携充气u型枕旅行飞机枕护颈枕旅行便携
+        - generic: ID：3779884132730011886
+      - cell "1000以下":
+        - generic: 1000以下
+      - cell "20以下":
+        - generic: 20以下
+    - row "8 挪客速干毛巾吸水浴巾吸湿透气游泳专用旅行沙滩巾健身房户外运动 ID：3741144485380358512 1000以下 20以下":
+      - cell "8":
+        - generic: "8"
+      - cell "挪客速干毛巾吸水浴巾吸湿透气游泳专用旅行沙滩巾健身房户外运动 ID：3741144485380358512":
+        - generic: 挪客速干毛巾吸水浴巾吸湿透气游泳专用旅行沙滩巾健身房户外运动
+        - generic: ID：3741144485380358512
+      - cell "1000以下":
+        - generic: 1000以下
+      - cell "20以下":
+        - generic: 20以下
+    - row "9 反光镜旅行拍照货车小圆镜凸面随身手持拍照小镜子圆形旅游凸面镜 ID：3787424961497530608 1000以下 20以下":
+      - cell "9":
+        - generic: "9"
+      - cell "反光镜旅行拍照货车小圆镜凸面随身手持拍照小镜子圆形旅游凸面镜 ID：3787424961497530608":
+        - generic: 反光镜旅行拍照货车小圆镜凸面随身手持拍照小镜子圆形旅游凸面镜
+        - generic: ID：3787424961497530608
+      - cell "1000以下":
+        - generic: 1000以下
+      - cell "20以下":
+        - generic: 20以下
+    - row "10 一次性马桶垫卫生间便携式旅游出差专用防水加厚通用独立包装小巧 ID：3675651338659823946 1000以下 20以下":
+      - cell "10":
+        - generic: "10"
+      - cell "一次性马桶垫卫生间便携式旅游出差专用防水加厚通用独立包装小巧 ID：3675651338659823946":
+        - generic: 一次性马桶垫卫生间便携式旅游出差专用防水加厚通用独立包装小巧
+        - generic: ID：3675651338659823946
+      - cell "1000以下":
+        - generic: 1000以下
+      - cell "20以下":
+        - generic: 20以下
+
+## 直播带货数据 · 1
+口径：平台最多近30天，不计入90天对比
+
+- tablist:
+  - tab "达人概览":
+    - generic: 达人概览
+  - tab "商业能力" [selected]:
+    - generic: 商业能力
+  - tab "创作能力":
+    - generic: 创作能力
+  - tab "履约能力":
+    - generic: 履约能力
+  - tab "连接用户":
+    - generic: 连接用户
+- tabpanel "商业能力"
+- heading "传播价值" [level=2]
+- generic: 内容数据
+- group "checkbox-group":
+  - checkbox "只看指派" [checked]
+  - generic: 只看指派
+- group "checkbox-group":
+  - checkbox "排除营销流量" [checked]
+  - generic: 排除营销流量
+- group "checkbox-group":
+  - checkbox "个人视频":
+    - checkbox "个人视频"
+    - generic: 个人视频
+  - checkbox "星图视频" [checked]:
+    - checkbox "星图视频" [checked]
+    - generic: 星图视频
+- textbox
+- generic: 数据范围：
+- generic: 近90天
+- generic: 播放量中位数
+- generic: 402w
+- generic: 优于
+- generic: 99.66%
+- generic: 同类型达人
+- generic: 完播率
+- generic: 2%
+- generic: 优于
+- generic: 93.2%
+- generic: 同类型达人
+- generic: 互动率
+- generic: 4.3%
+- generic: 优于
+- generic: 91.39%
+- generic: 同类型达人
+- generic: 发布作品
+- generic: <5
+- generic: 平均时长
+- generic: 364.3s
+- generic: 平均点赞
+- generic: 18.3w
+- generic: 平均评论
+- generic: 7,892
+- generic: 平均转发
+- generic: 18.6w
+- generic: 性价比/效果预估
+- checkbox "排除营销流量" [checked]
+- generic: 排除营销流量
+- textbox
+- generic: 视频类型：
+- generic: 植入视频
+- generic: 预期CPM
+- generic: "36"
+- generic: 预期CPE
+- generic: "0.8"
+- generic: 预期播放量
+- generic: 258.1w
+- generic: 爆文率
+- generic: 100%
+- generic: 优秀传播视频
+- generic: "3.5k拿下大兴安岭追秋！😡 有的是法子！#旅游出行逛名创#名创优品#名创新5A景区 #交换世界计划"
+- generic: 播放量
+- generic: 777.6w
+- generic: 点赞量
+- generic: 21.7w
+- generic: 评论量
+- generic: 7,777
+- generic: "当年老师是怎么花5000元（不含机票）拿下新西兰的！ 含机票大概1万哦！开课啦！省钱攻略收好！😡😡#旅游攻略 #旅游推荐官 #新西兰 #自驾游 #抖音创作者大会"
+- generic: 播放量
+- generic: 388.2w
+- generic: 点赞量
+- generic: 22.4w
+- generic: 评论量
+- generic: 6,703
+- generic: "挑战1000元去云南！还要去四个地方！ 😡出片记得带上ta哦！#oppofindx9spro #世界和我都清晰"
+- generic: 播放量
+- generic: 456.5w
+- generic: 点赞量
+- generic: 25.8w
+- generic: 评论量
+- generic: 1.1w
+- generic: "预算3k第一次出国？免签！安全！找到啦！韩国济州岛攻略来袭！ 😡天选之地呀！#松下cm31剃须刀 #真实生活分享计划 #交换世界计划 #济州岛 #超会玩派对"
+- generic: 播放量
+- generic: 482.3w
+- generic: 点赞量
+- generic: 24.3w
+- generic: 评论量
+- generic: 1.1w
+- heading "种草价值" [level=2]
+- textbox
+- generic: 数据范围：
+- generic: 近90天
+- generic: 商单视频平均看后搜次数
+- generic: 5,000 - 15,000
+- generic: 优于
+- generic: 90%
+- generic: 同类型达人
+- generic: 商单视频看后搜率
+- generic: 0.1% - 0.25%
+- generic: 优于
+- generic: 75%
+- generic: 同类型达人
+- generic: 商单视频小蓝词点击率
+- generic: 1%
+- generic: 个人视频平均看后搜次数
+- generic: 100 - 1,000
+- generic: 优于
+- generic: 90%
+- generic: 同类型达人
+- generic: 个人视频看后搜率
+- generic: <0.02%
+- generic: 优于
+- generic: 75%
+- generic: 同类型达人
+- generic: 个人视频小蓝词点击率
+- generic: 1%
+- generic: A3增长数
+- generic: ">100,000"
+- generic: 优于
+- generic: 90%
+- generic: 同类型达人
+- generic: 进店成本
+- generic: "-"
+- generic: 优秀种草视频
+- generic: "3.5k拿下大兴安岭追秋！😡 有的是法子！#旅游出行逛名创#名创优品#名创新5A景区 #交换世界计划"
+- generic: 播放量
+- generic: 777.6w
+- generic: 点赞量
+- generic: 21.7w
+- generic: 评论量
+- generic: 7,777
+- generic: "预算3k第一次出国？免签！安全！找到啦！韩国济州岛攻略来袭！ 😡天选之地呀！#松下cm31剃须刀 #真实生活分享计划 #交换世界计划 #济州岛 #超会玩派对"
+- generic: 播放量
+- generic: 482.3w
+- generic: 点赞量
+- generic: 24.3w
+- generic: 评论量
+- generic: 1.1w
+- generic: "挑战1000元去云南！还要去四个地方！ 😡出片记得带上ta哦！#oppofindx9spro #世界和我都清晰"
+- generic: 播放量
+- generic: 456.5w
+- generic: 点赞量
+- generic: 25.8w
+- generic: 评论量
+- generic: 1.1w
+- generic: "澳门0元穷游攻略！？怎么拿下！看好了！ #青年创作者扶持计划 #babycare电动行李箱"
+- generic: 播放量
+- generic: 278.4w
+- generic: 点赞量
+- generic: 11.7w
+- generic: 评论量
+- generic: 6,082
+- heading "转化价值" [level=2]
+- generic: 数据与行业不联动，直播数据最大统计30天
+- group "checkbox-group":
+  - checkbox "星图短视频":
+    - checkbox "星图短视频"
+    - generic: 星图短视频
+  - checkbox "全部带货数据":
+    - checkbox "全部带货数据"
+    - generic: 全部带货数据
+  - checkbox "直播带货数据" [checked]:
+    - checkbox "直播带货数据" [checked]
+    - generic: 直播带货数据
+- textbox
+- generic: 数据范围：
+- generic: 近30天
+- generic: 直播场次
+- generic: "0"
+- generic: 直播天数
+- generic: "0"
+- generic: 直播间曝光次数
+- generic: "0"
+- generic: 直播间观看人数
+- generic: "0"
+- generic: 直播间观众平均看播次数
+- generic: "0"
+- generic: 单小时直播间曝光次数
+- generic: "0"
+- generic: GPM
+- generic: "0"

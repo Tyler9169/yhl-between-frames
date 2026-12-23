@@ -1,0 +1,43 @@
+/* A neutral reading surface for long-form records. */
+@font-face{font-family:SignatureMark;src:url(assets/fonts/anton-regular.ttf)}
+@media(min-width:801px){
+ html:root{--hub-accent:#191a1b;--hub-ink:#171819;--hub-paper:#f6f4ee;--hub-muted:#635e55;--hub-soft:#e7e5df;--study-paper:#f6f4ee;--study-surface:#fff;--study-ink:#20201e;--study-muted:#62615b;--study-line:#d8d6d0;--study-orange:#c34721}
+ body:is([data-layout=data],[data-layout=study]){--paper:#f6f4ee;--ink:#20211f;--muted:#62615b;--line:#d8d6d0;--accent:#b74017;--orange:#b74017;--bg:#f6f4ee;--surface:#fff}
+ body[data-layout=data] header>a:first-child,body .hub-brand,body .hub-footer>a:first-child,body .study-brand strong,body .top .brand strong,body .case-brand{font:italic 28px/1.2 SignatureMark,sans-serif;letter-spacing:-.04em;text-decoration:none}
+ body[data-layout=data] header{align-items:center;padding-block:19px}
+ body[data-layout=data] main{padding-top:3vw}
+ body[data-layout=data] h1{font-weight:500;letter-spacing:-.05em}
+ body[data-layout=data] :is(td,th){font-size:14px;line-height:1.6;vertical-align:top}
+ body[data-layout=data] .metrics{align-items:start}
+ body[data-layout=study] .study-topbar{min-height:74px;gap:2vw}
+ body[data-layout=study] .study-site-header{background:#f6f4eefa}
+ body[data-layout=study] .study-tabs{gap:1.7vw}
+ body[data-layout=study] .study-tabs a{font-size:clamp(14px,1.15vw,19px)}
+ body[data-layout=study] :is(h1,h2,h3),body[data-layout=hub] :is(h1,h2,h3){text-wrap:balance;letter-spacing:-.035em}
+ body[data-layout=study] :is(table,.metric){font-variant-numeric:tabular-nums}
+ body[data-layout=study] .xt-table-wrap{overflow-x:auto}
+ body[data-layout=hub] .hub-header{background:#191a1b;color:white}
+ body[data-layout=hub] .hub-brand span{font:14px system-ui}
+ body[data-layout=hub] .archive-intro{background:#191a1b;color:#faf8f2}
+ body[data-layout=hub] .preview-frame{background:#191a1b;max-height:31svh}
+ body[data-layout=hub] .preview-frame img{object-fit:contain;object-position:left center}
+ body[data-layout=hub] .study-heading{line-height:1.25}
+ body[data-layout=bench] .site-header{background:var(--paper)}
+ body[data-layout=bench] .hero-top h1{font-size:clamp(48px,5vw,102px);letter-spacing:-.04em;font-weight:500}
+ body[data-layout=bench] .hero-top h1 span{color:var(--ink)}
+ body[data-layout=bench] .hero-top p,body[data-layout=bench] .tool-description>p{font-size:clamp(17px,1.25vw,22px)}
+ body[data-layout=bench] :is(.project-stage,.tool-visual){border-radius:0;background:#ecebe7;color:#20201e}
+ body[data-layout=bench] .tool-description h2{font-size:3.4vw;letter-spacing:-.035em}
+ body[data-layout=bench] .case-end{background:linear-gradient(90deg,#07090acc,transparent),url(assets/travel-03.webp) center 44%/cover;color:white}
+ body[data-layout=app] aside{overflow-y:auto;background:#161719;color:#ecebe7}
+ body[data-layout=app] aside .brand,body[data-layout=app] aside>label,body[data-layout=app] .aside-bottom{color:#f5f3ec}
+ body[data-layout=app] aside :is(button,select){color:#292a2c}
+ body[data-layout=app] aside nav button{color:#eee}
+ body[data-layout=app] aside nav button:is(.active,:hover,:focus-visible){background:#f7f6f0;color:#172431}
+ body[data-layout=app] aside nav button span{color:inherit;opacity:.78}
+ body[data-layout=app] .aside-bottom button{color:#eee}
+ body[data-layout=app] .aside-bottom button:hover{color:black}
+ body[data-layout=app] .project-actions{gap:5px;flex-wrap:wrap;margin-bottom:18px}
+ body[data-layout=app] :is(h1,h2,h3){letter-spacing:-.03em;text-wrap:balance}
+ body[data-layout=app] header{align-items:center}
+}

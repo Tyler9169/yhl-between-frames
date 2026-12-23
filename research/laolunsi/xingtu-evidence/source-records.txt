@@ -1,0 +1,3622 @@
+劳伦斯 · 星图可见页面记录
+采集日期：2026-10-14
+
+## 创作能力 · 播放量
+口径：平台固定：最新15条，全部视频，未排除营销流量
+
+- tablist:
+  - tab "达人概览":
+    - generic: 达人概览
+  - tab "商业能力":
+    - generic: 商业能力
+  - tab "创作能力" [selected]:
+    - generic: 创作能力
+  - tab "履约能力":
+    - generic: 履约能力
+  - tab "连接用户":
+    - generic: 连接用户
+- tabpanel "创作能力"
+- heading "最新15个视频表现柱状图" [level=3]
+- group "checkbox-group":
+  - checkbox "排除营销流量"
+  - generic: 排除营销流量
+- group "checkbox-group":
+  - checkbox "全部" [checked]:
+    - checkbox "全部" [checked]
+    - generic: 全部
+  - checkbox "个人视频":
+    - checkbox "个人视频"
+    - generic: 个人视频
+  - checkbox "星图视频":
+    - checkbox "星图视频"
+    - generic: 星图视频
+- generic: 播放量
+- generic: 点赞量
+- generic: 评论量
+- generic: 转发量
+- generic: 结果概览
+- generic: 最新15个视频中最低播放量
+- generic: 19w
+- generic: 最高播放量
+- generic: 452.3w
+- generic: 播放量均值为
+- generic: 137.9w
+- generic: 个人视频
+- generic: 星图视频
+- paragraph: 均值137.9w
+- heading "全部视频" [level=3]
+- group "checkbox-group":
+  - checkbox "全部" [checked]:
+    - checkbox "全部" [checked]
+    - generic: 全部
+  - checkbox "个人视频":
+    - checkbox "个人视频"
+    - generic: 个人视频
+  - checkbox "星图视频":
+    - checkbox "星图视频"
+    - generic: 星图视频
+- textbox "请输入关键词搜索"
+- textbox
+- textbox "开始日期"
+- generic: ~
+- textbox "结束日期"
+- generic: 全部 (19)
+- generic: 男生发型 (7)
+- generic: 男性妆容 (2)
+- generic: 高颅顶造型 (2)
+- generic: 创意发型 (1)
+- generic: 复古穿搭 (1)
+- generic: 情侣美妆 (1)
+- generic: 护发技巧 (1)
+- generic: 日常穿搭 (1)
+- generic: 高颅顶发型 (1)
+- generic: 其他 (10)
+- button "展开":
+  - generic: 展开
+- generic: "男生所有变帅方法从夯到拉？ #男生变帅成本有多低 #变帅技巧 #焚决 #从夯到拉 @DOU+小助手"
+- generic: 男生发型
+- generic: 高颅顶造型
+- generic: 男性妆容
+- generic: 播放量
+- generic: 78.1w
+- generic: 点赞量
+- generic: 4.5w
+- generic: 评论量
+- generic: "541"
+- generic: "你怎么不早说阿！ #理发前vs理发后 #男生发型 #超简单 #男生变帅成本有多低 #海洋至尊双态发泥喷雾"
+- generic: 男生发型
+- generic: 高颅顶发型
+- generic: 播放量
+- generic: 357.3w
+- generic: 点赞量
+- generic: 2w
+- generic: 评论量
+- generic: "472"
+- generic: "看完这期，你就知道什么发型适合自己了 #发型 #脸型 #帅哥 #男生变帅成本有多低 @DOU+小助手"
+- generic: 男生发型
+- generic: 播放量
+- generic: 34.7w
+- generic: 点赞量
+- generic: 2w
+- generic: 评论量
+- generic: "766"
+- generic: "何事落到这收场 #crush #油腻 #帅哥 #去油 #海洋至尊三棱镜洗面奶 @DOU+小助手"
+- generic: 播放量
+- generic: 173.1w
+- generic: 点赞量
+- generic: 1.4w
+- generic: 评论量
+- generic: "184"
+- generic: "当你找到建模的优点后，会有一个质的飞跃 #建模 #变帅干货 #审美积累 #男生变帅成本有多低 @DOU+小助手"
+- generic: 男生发型
+- generic: 护发技巧
+- generic: 播放量
+- generic: 48.6w
+- generic: 点赞量
+- generic: 2.2w
+- generic: 评论量
+- generic: 9,966
+- generic: "什么发型最夯阿 #从夯到拉 #男生发型 #锐评 @DOU+小助手"
+- generic: 男生发型
+- generic: 播放量
+- generic: 329.7w
+- generic: 点赞量
+- generic: 9.8w
+- generic: 评论量
+- generic: 6,083
+- generic: "只有意志坚定的人才能到达彼岸 #穿搭邪修 #男生穿搭 #审美积累 #衣品 @DOU+小助手"
+- generic: 日常穿搭
+- generic: 复古穿搭
+- generic: 播放量
+- generic: 78.8w
+- generic: 点赞量
+- generic: 5.6w
+- generic: 评论量
+- generic: "519"
+- generic: "10个变帅邪修，轻松摆脱路人感 #男生变帅成本有多低 #变帅干货 #审美 @DOU+小助手"
+- generic: 男生发型
+- generic: 播放量
+- generic: 58.5w
+- generic: 点赞量
+- generic: 4w
+- generic: 评论量
+- generic: "403"
+- button "" [disabled]:
+  - generic: 
+- list:
+  - listitem: "1"
+  - listitem: "2"
+  - listitem: "3"
+- button "":
+  - generic: 
+
+## 创作能力 · 点赞量
+口径：平台固定：最新15条，全部视频，未排除营销流量
+
+- tablist:
+  - tab "达人概览":
+    - generic: 达人概览
+  - tab "商业能力":
+    - generic: 商业能力
+  - tab "创作能力" [selected]:
+    - generic: 创作能力
+  - tab "履约能力":
+    - generic: 履约能力
+  - tab "连接用户":
+    - generic: 连接用户
+- tabpanel "创作能力"
+- heading "最新15个视频表现柱状图" [level=3]
+- group "checkbox-group":
+  - checkbox "排除营销流量"
+  - generic: 排除营销流量
+- group "checkbox-group":
+  - checkbox "全部" [checked]:
+    - checkbox "全部" [checked]
+    - generic: 全部
+  - checkbox "个人视频":
+    - checkbox "个人视频"
+    - generic: 个人视频
+  - checkbox "星图视频":
+    - checkbox "星图视频"
+    - generic: 星图视频
+- generic: 播放量
+- generic: 点赞量
+- generic: 评论量
+- generic: 转发量
+- generic: 结果概览
+- generic: 最新15个视频中最低点赞量
+- generic: 1.2w
+- generic: 最高点赞量
+- generic: 9.8w
+- generic: 点赞量均值为
+- generic: 3w
+- generic: 个人视频
+- generic: 星图视频
+- paragraph: 均值3w
+- heading "全部视频" [level=3]
+- group "checkbox-group":
+  - checkbox "全部" [checked]:
+    - checkbox "全部" [checked]
+    - generic: 全部
+  - checkbox "个人视频":
+    - checkbox "个人视频"
+    - generic: 个人视频
+  - checkbox "星图视频":
+    - checkbox "星图视频"
+    - generic: 星图视频
+- textbox "请输入关键词搜索"
+- textbox
+- textbox "开始日期"
+- generic: ~
+- textbox "结束日期"
+- generic: 全部 (19)
+- generic: 男生发型 (7)
+- generic: 男性妆容 (2)
+- generic: 高颅顶造型 (2)
+- generic: 创意发型 (1)
+- generic: 复古穿搭 (1)
+- generic: 情侣美妆 (1)
+- generic: 护发技巧 (1)
+- generic: 日常穿搭 (1)
+- generic: 高颅顶发型 (1)
+- generic: 其他 (10)
+- button "展开":
+  - generic: 展开
+- generic: "男生所有变帅方法从夯到拉？ #男生变帅成本有多低 #变帅技巧 #焚决 #从夯到拉 @DOU+小助手"
+- generic: 男生发型
+- generic: 高颅顶造型
+- generic: 男性妆容
+- generic: 播放量
+- generic: 78.1w
+- generic: 点赞量
+- generic: 4.5w
+- generic: 评论量
+- generic: "541"
+- generic: "你怎么不早说阿！ #理发前vs理发后 #男生发型 #超简单 #男生变帅成本有多低 #海洋至尊双态发泥喷雾"
+- generic: 男生发型
+- generic: 高颅顶发型
+- generic: 播放量
+- generic: 357.3w
+- generic: 点赞量
+- generic: 2w
+- generic: 评论量
+- generic: "472"
+- generic: "看完这期，你就知道什么发型适合自己了 #发型 #脸型 #帅哥 #男生变帅成本有多低 @DOU+小助手"
+- generic: 男生发型
+- generic: 播放量
+- generic: 34.7w
+- generic: 点赞量
+- generic: 2w
+- generic: 评论量
+- generic: "766"
+- generic: "何事落到这收场 #crush #油腻 #帅哥 #去油 #海洋至尊三棱镜洗面奶 @DOU+小助手"
+- generic: 播放量
+- generic: 173.1w
+- generic: 点赞量
+- generic: 1.4w
+- generic: 评论量
+- generic: "184"
+- generic: "当你找到建模的优点后，会有一个质的飞跃 #建模 #变帅干货 #审美积累 #男生变帅成本有多低 @DOU+小助手"
+- generic: 男生发型
+- generic: 护发技巧
+- generic: 播放量
+- generic: 48.6w
+- generic: 点赞量
+- generic: 2.2w
+- generic: 评论量
+- generic: 9,966
+- generic: "什么发型最夯阿 #从夯到拉 #男生发型 #锐评 @DOU+小助手"
+- generic: 男生发型
+- generic: 播放量
+- generic: 329.7w
+- generic: 点赞量
+- generic: 9.8w
+- generic: 评论量
+- generic: 6,083
+- generic: "只有意志坚定的人才能到达彼岸 #穿搭邪修 #男生穿搭 #审美积累 #衣品 @DOU+小助手"
+- generic: 日常穿搭
+- generic: 复古穿搭
+- generic: 播放量
+- generic: 78.8w
+- generic: 点赞量
+- generic: 5.6w
+- generic: 评论量
+- generic: "519"
+- generic: "10个变帅邪修，轻松摆脱路人感 #男生变帅成本有多低 #变帅干货 #审美 @DOU+小助手"
+- generic: 男生发型
+- generic: 播放量
+- generic: 58.5w
+- generic: 点赞量
+- generic: 4w
+- generic: 评论量
+- generic: "403"
+- button "" [disabled]:
+  - generic: 
+- list:
+  - listitem: "1"
+  - listitem: "2"
+  - listitem: "3"
+- button "":
+  - generic: 
+
+## 创作能力 · 评论量
+口径：平台固定：最新15条，全部视频，未排除营销流量
+
+- tablist:
+  - tab "达人概览":
+    - generic: 达人概览
+  - tab "商业能力":
+    - generic: 商业能力
+  - tab "创作能力" [selected]:
+    - generic: 创作能力
+  - tab "履约能力":
+    - generic: 履约能力
+  - tab "连接用户":
+    - generic: 连接用户
+- tabpanel "创作能力"
+- heading "最新15个视频表现柱状图" [level=3]
+- group "checkbox-group":
+  - checkbox "排除营销流量"
+  - generic: 排除营销流量
+- group "checkbox-group":
+  - checkbox "全部" [checked]:
+    - checkbox "全部" [checked]
+    - generic: 全部
+  - checkbox "个人视频":
+    - checkbox "个人视频"
+    - generic: 个人视频
+  - checkbox "星图视频":
+    - checkbox "星图视频"
+    - generic: 星图视频
+- generic: 播放量
+- generic: 点赞量
+- generic: 评论量
+- generic: 转发量
+- generic: 结果概览
+- generic: 最新15个视频中最低评论量
+- generic: "111"
+- generic: 最高评论量
+- generic: "9966"
+- generic: 评论量均值为
+- generic: "1478"
+- generic: 个人视频
+- generic: 星图视频
+- paragraph: 均值1478
+- heading "全部视频" [level=3]
+- group "checkbox-group":
+  - checkbox "全部" [checked]:
+    - checkbox "全部" [checked]
+    - generic: 全部
+  - checkbox "个人视频":
+    - checkbox "个人视频"
+    - generic: 个人视频
+  - checkbox "星图视频":
+    - checkbox "星图视频"
+    - generic: 星图视频
+- textbox "请输入关键词搜索"
+- textbox
+- textbox "开始日期"
+- generic: ~
+- textbox "结束日期"
+- generic: 全部 (19)
+- generic: 男生发型 (7)
+- generic: 男性妆容 (2)
+- generic: 高颅顶造型 (2)
+- generic: 创意发型 (1)
+- generic: 复古穿搭 (1)
+- generic: 情侣美妆 (1)
+- generic: 护发技巧 (1)
+- generic: 日常穿搭 (1)
+- generic: 高颅顶发型 (1)
+- generic: 其他 (10)
+- button "展开":
+  - generic: 展开
+- generic: "男生所有变帅方法从夯到拉？ #男生变帅成本有多低 #变帅技巧 #焚决 #从夯到拉 @DOU+小助手"
+- generic: 男生发型
+- generic: 高颅顶造型
+- generic: 男性妆容
+- generic: 播放量
+- generic: 78.1w
+- generic: 点赞量
+- generic: 4.5w
+- generic: 评论量
+- generic: "541"
+- generic: "你怎么不早说阿！ #理发前vs理发后 #男生发型 #超简单 #男生变帅成本有多低 #海洋至尊双态发泥喷雾"
+- generic: 男生发型
+- generic: 高颅顶发型
+- generic: 播放量
+- generic: 357.3w
+- generic: 点赞量
+- generic: 2w
+- generic: 评论量
+- generic: "472"
+- generic: "看完这期，你就知道什么发型适合自己了 #发型 #脸型 #帅哥 #男生变帅成本有多低 @DOU+小助手"
+- generic: 男生发型
+- generic: 播放量
+- generic: 34.7w
+- generic: 点赞量
+- generic: 2w
+- generic: 评论量
+- generic: "766"
+- generic: "何事落到这收场 #crush #油腻 #帅哥 #去油 #海洋至尊三棱镜洗面奶 @DOU+小助手"
+- generic: 播放量
+- generic: 173.1w
+- generic: 点赞量
+- generic: 1.4w
+- generic: 评论量
+- generic: "184"
+- generic: "当你找到建模的优点后，会有一个质的飞跃 #建模 #变帅干货 #审美积累 #男生变帅成本有多低 @DOU+小助手"
+- generic: 男生发型
+- generic: 护发技巧
+- generic: 播放量
+- generic: 48.6w
+- generic: 点赞量
+- generic: 2.2w
+- generic: 评论量
+- generic: 9,966
+- generic: "什么发型最夯阿 #从夯到拉 #男生发型 #锐评 @DOU+小助手"
+- generic: 男生发型
+- generic: 播放量
+- generic: 329.7w
+- generic: 点赞量
+- generic: 9.8w
+- generic: 评论量
+- generic: 6,083
+- generic: "只有意志坚定的人才能到达彼岸 #穿搭邪修 #男生穿搭 #审美积累 #衣品 @DOU+小助手"
+- generic: 日常穿搭
+- generic: 复古穿搭
+- generic: 播放量
+- generic: 78.8w
+- generic: 点赞量
+- generic: 5.6w
+- generic: 评论量
+- generic: "519"
+- generic: "10个变帅邪修，轻松摆脱路人感 #男生变帅成本有多低 #变帅干货 #审美 @DOU+小助手"
+- generic: 男生发型
+- generic: 播放量
+- generic: 58.5w
+- generic: 点赞量
+- generic: 4w
+- generic: 评论量
+- generic: "403"
+- button "" [disabled]:
+  - generic: 
+- list:
+  - listitem: "1"
+  - listitem: "2"
+  - listitem: "3"
+- button "":
+  - generic: 
+
+## 创作能力 · 转发量
+口径：平台固定：最新15条，全部视频，未排除营销流量
+
+- tablist:
+  - tab "达人概览":
+    - generic: 达人概览
+  - tab "商业能力":
+    - generic: 商业能力
+  - tab "创作能力" [selected]:
+    - generic: 创作能力
+  - tab "履约能力":
+    - generic: 履约能力
+  - tab "连接用户":
+    - generic: 连接用户
+- tabpanel "创作能力"
+- heading "最新15个视频表现柱状图" [level=3]
+- group "checkbox-group":
+  - checkbox "排除营销流量"
+  - generic: 排除营销流量
+- group "checkbox-group":
+  - checkbox "全部" [checked]:
+    - checkbox "全部" [checked]
+    - generic: 全部
+  - checkbox "个人视频":
+    - checkbox "个人视频"
+    - generic: 个人视频
+  - checkbox "星图视频":
+    - checkbox "星图视频"
+    - generic: 星图视频
+- generic: 播放量
+- generic: 点赞量
+- generic: 评论量
+- generic: 转发量
+- generic: 结果概览
+- generic: 最新15个视频中最低转发量
+- generic: "772"
+- generic: 最高转发量
+- generic: 1.1w
+- generic: 转发量均值为
+- generic: "3166"
+- generic: 个人视频
+- generic: 星图视频
+- paragraph: 均值3166
+- heading "全部视频" [level=3]
+- group "checkbox-group":
+  - checkbox "全部" [checked]:
+    - checkbox "全部" [checked]
+    - generic: 全部
+  - checkbox "个人视频":
+    - checkbox "个人视频"
+    - generic: 个人视频
+  - checkbox "星图视频":
+    - checkbox "星图视频"
+    - generic: 星图视频
+- textbox "请输入关键词搜索"
+- textbox
+- textbox "开始日期"
+- generic: ~
+- textbox "结束日期"
+- generic: 全部 (19)
+- generic: 男生发型 (7)
+- generic: 男性妆容 (2)
+- generic: 高颅顶造型 (2)
+- generic: 创意发型 (1)
+- generic: 复古穿搭 (1)
+- generic: 情侣美妆 (1)
+- generic: 护发技巧 (1)
+- generic: 日常穿搭 (1)
+- generic: 高颅顶发型 (1)
+- generic: 其他 (10)
+- button "展开":
+  - generic: 展开
+- generic: "男生所有变帅方法从夯到拉？ #男生变帅成本有多低 #变帅技巧 #焚决 #从夯到拉 @DOU+小助手"
+- generic: 男生发型
+- generic: 高颅顶造型
+- generic: 男性妆容
+- generic: 播放量
+- generic: 78.1w
+- generic: 点赞量
+- generic: 4.5w
+- generic: 评论量
+- generic: "541"
+- generic: "你怎么不早说阿！ #理发前vs理发后 #男生发型 #超简单 #男生变帅成本有多低 #海洋至尊双态发泥喷雾"
+- generic: 男生发型
+- generic: 高颅顶发型
+- generic: 播放量
+- generic: 357.3w
+- generic: 点赞量
+- generic: 2w
+- generic: 评论量
+- generic: "472"
+- generic: "看完这期，你就知道什么发型适合自己了 #发型 #脸型 #帅哥 #男生变帅成本有多低 @DOU+小助手"
+- generic: 男生发型
+- generic: 播放量
+- generic: 34.7w
+- generic: 点赞量
+- generic: 2w
+- generic: 评论量
+- generic: "766"
+- generic: "何事落到这收场 #crush #油腻 #帅哥 #去油 #海洋至尊三棱镜洗面奶 @DOU+小助手"
+- generic: 播放量
+- generic: 173.1w
+- generic: 点赞量
+- generic: 1.4w
+- generic: 评论量
+- generic: "184"
+- generic: "当你找到建模的优点后，会有一个质的飞跃 #建模 #变帅干货 #审美积累 #男生变帅成本有多低 @DOU+小助手"
+- generic: 男生发型
+- generic: 护发技巧
+- generic: 播放量
+- generic: 48.6w
+- generic: 点赞量
+- generic: 2.2w
+- generic: 评论量
+- generic: 9,966
+- generic: "什么发型最夯阿 #从夯到拉 #男生发型 #锐评 @DOU+小助手"
+- generic: 男生发型
+- generic: 播放量
+- generic: 329.7w
+- generic: 点赞量
+- generic: 9.8w
+- generic: 评论量
+- generic: 6,083
+- generic: "只有意志坚定的人才能到达彼岸 #穿搭邪修 #男生穿搭 #审美积累 #衣品 @DOU+小助手"
+- generic: 日常穿搭
+- generic: 复古穿搭
+- generic: 播放量
+- generic: 78.8w
+- generic: 点赞量
+- generic: 5.6w
+- generic: 评论量
+- generic: "519"
+- generic: "10个变帅邪修，轻松摆脱路人感 #男生变帅成本有多低 #变帅干货 #审美 @DOU+小助手"
+- generic: 男生发型
+- generic: 播放量
+- generic: 58.5w
+- generic: 点赞量
+- generic: 4w
+- generic: 评论量
+- generic: "403"
+- button "" [disabled]:
+  - generic: 
+- list:
+  - listitem: "1"
+  - listitem: "2"
+  - listitem: "3"
+- button "":
+  - generic: 
+
+## 商业能力 · 个人视频传播
+口径：近90天，排除营销流量
+
+- tablist:
+  - tab "达人概览":
+    - generic: 达人概览
+  - tab "商业能力" [selected]:
+    - generic: 商业能力
+  - tab "创作能力":
+    - generic: 创作能力
+  - tab "履约能力":
+    - generic: 履约能力
+  - tab "连接用户":
+    - generic: 连接用户
+- tabpanel "商业能力"
+- heading "传播价值" [level=2]
+- generic: 内容数据
+- group "checkbox-group":
+  - checkbox "排除营销流量" [checked]
+  - generic: 排除营销流量
+- group "checkbox-group":
+  - checkbox "个人视频" [checked]:
+    - checkbox "个人视频" [checked]
+    - generic: 个人视频
+  - checkbox "星图视频":
+    - checkbox "星图视频"
+    - generic: 星图视频
+- textbox
+- generic: 数据范围：
+- generic: 近90天
+- generic: 播放量中位数
+- generic: 57.8w
+- generic: 优于
+- generic: 99.46%
+- generic: 同类型达人
+- generic: 完播率
+- generic: 9.1%
+- generic: 优于
+- generic: 54.8%
+- generic: 同类型达人
+- generic: 互动率
+- generic: 4.8%
+- generic: 优于
+- generic: 77.27%
+- generic: 同类型达人
+- generic: 发布作品
+- generic: "10"
+- generic: 平均时长
+- generic: 163s
+- generic: 平均点赞
+- generic: 3.2w
+- generic: 平均评论
+- generic: 2,517
+- generic: 平均转发
+- generic: 5,394
+- generic: 性价比/效果预估
+- checkbox "排除营销流量" [checked]
+- generic: 排除营销流量
+- textbox
+- generic: 视频类型：
+- generic: 植入视频
+- generic: 预期CPM
+- generic: "88.6"
+- generic: 预期CPE
+- generic: "6.3"
+- generic: 预期播放量
+- generic: 44w
+- generic: 爆文率
+- generic: "-"
+- generic: 优秀传播视频
+- generic: "何事落到这收场 #crush #油腻 #帅哥 #去油 #海洋至尊三棱镜洗面奶 @DOU+小助手"
+- generic: 播放量
+- generic: 173.1w
+- generic: 点赞量
+- generic: 1.4w
+- generic: 评论量
+- generic: "184"
+- generic: "什么发型最夯阿 #从夯到拉 #男生发型 #锐评 @DOU+小助手"
+- generic: 播放量
+- generic: 329.7w
+- generic: 点赞量
+- generic: 9.8w
+- generic: 评论量
+- generic: 6,084
+- generic: "男生所有变帅方法从夯到拉？ #男生变帅成本有多低 #变帅技巧 #焚决 #从夯到拉 @DOU+小助手"
+- generic: 播放量
+- generic: 78.1w
+- generic: 点赞量
+- generic: 4.5w
+- generic: 评论量
+- generic: "541"
+- generic: "你怎么不早说阿！ #理发前vs理发后 #男生发型 #超简单 #男生变帅成本有多低 #海洋至尊双态发泥喷雾"
+- generic: 播放量
+- generic: 357.6w
+- generic: 点赞量
+- generic: 2w
+- generic: 评论量
+- generic: "472"
+- heading "种草价值" [level=2]
+- textbox
+- generic: 数据范围：
+- generic: 近90天
+- generic: 商单视频平均看后搜次数
+- generic: 1,000 - 5,000
+- generic: 优于
+- generic: 75%
+- generic: 同类型达人
+- generic: 商单视频看后搜率
+- generic: 0.1% - 0.25%
+- generic: 优于
+- generic: 50%
+- generic: 同类型达人
+- generic: 商单视频小蓝词点击率
+- generic: 1%
+- generic: 个人视频平均看后搜次数
+- generic: 1,000 - 5,000
+- generic: 优于
+- generic: 90%
+- generic: 同类型达人
+- generic: 个人视频看后搜率
+- generic: 0.1% - 0.25%
+- generic: 优于
+- generic: 90%
+- generic: 同类型达人
+- generic: 个人视频小蓝词点击率
+- generic: 1%
+- generic: A3增长数
+- generic: 20,000 - 100,000
+- generic: 优于
+- generic: 90%
+- generic: 同类型达人
+- generic: 进店成本
+- generic: "-"
+- generic: 优秀种草视频
+- generic: "女神不回信息？三分钟变帅之让她主动找我！ #变帅 #希思黎全能乳液 #全能乳液升级版"
+- generic: 播放量
+- generic: 314w
+- generic: 点赞量
+- generic: 2.2w
+- generic: 评论量
+- generic: "500"
+- generic: "原来发型也有半永久…#男士发型 #理然 #理然黑金定型喷雾 @DOU+小助手"
+- generic: 播放量
+- generic: 840.9w
+- generic: 点赞量
+- generic: 4.2w
+- generic: 评论量
+- generic: 1,002
+- heading "转化价值" [level=2]
+- textbox
+- generic: 数据范围：
+- generic: 近90天
+- generic: 相关视频数
+- generic: "2"
+- generic: 播放中位数
+- generic: 261.5w
+- generic: 组件点击量
+- generic: 3万-5万
+- generic: 组件点击率
+- generic: 2%-4%
+- generic: CPC
+- generic: "0"
+- generic: 带货商品数
+- generic: "2"
+- generic: 平均销售额
+- generic: 10万-20万
+- generic: 带货商品价格
+- generic: 100-300
+- generic: GPM
+- generic: 50-100
+- generic: 抖音小店带货分析
+- table:
+  - rowgroup:
+    - row "品类名称 销售额 销售额占比":
+      - columnheader "品类名称":
+        - generic: 品类名称
+      - columnheader "销售额":
+        - generic: 销售额
+      - columnheader "销售额占比":
+        - generic: 销售额占比
+- table:
+  - rowgroup:
+    - row "个护家清 ¥3000-1万 100%":
+      - cell "个护家清":
+        - generic: 个护家清
+      - cell "¥3000-1万":
+        - generic: ¥3000-1万
+      - cell "100%":
+        - generic: 100%
+
+## 商业能力完整栏目 · 1
+口径：近90天；星图视频只看指派、排除营销流量；效果预估为平台模型
+
+- tablist:
+  - tab "达人概览":
+    - generic: 达人概览
+  - tab "商业能力" [selected]:
+    - generic: 商业能力
+  - tab "创作能力":
+    - generic: 创作能力
+  - tab "履约能力":
+    - generic: 履约能力
+  - tab "连接用户":
+    - generic: 连接用户
+- tabpanel "商业能力"
+- heading "传播价值" [level=2]
+- generic: 内容数据
+- group "checkbox-group":
+  - checkbox "只看指派" [checked]
+  - generic: 只看指派
+- group "checkbox-group":
+  - checkbox "排除营销流量" [checked]
+  - generic: 排除营销流量
+- group "checkbox-group":
+  - checkbox "个人视频":
+    - checkbox "个人视频"
+    - generic: 个人视频
+  - checkbox "星图视频" [checked]:
+    - checkbox "星图视频" [checked]
+    - generic: 星图视频
+- textbox
+- generic: 数据范围：
+- generic: 近90天
+- generic: 播放量中位数
+- generic: 125.4w
+- generic: 优于
+- generic: 99.35%
+- generic: 同类型达人
+- generic: 完播率
+- generic: 1%
+- generic: 优于
+- generic: 92.34%
+- generic: 同类型达人
+- generic: 互动率
+- generic: 0.6%
+- generic: 优于
+- generic: 28.59%
+- generic: 同类型达人
+- generic: 发布作品
+- generic: <5
+- generic: 平均时长
+- generic: 213.7s
+- generic: 平均点赞
+- generic: 1.5w
+- generic: 平均评论
+- generic: "367"
+- generic: 平均转发
+- generic: 2,717
+- generic: 性价比/效果预估
+- checkbox "排除营销流量" [checked]
+- generic: 排除营销流量
+- textbox
+- generic: 视频类型：
+- generic: 植入视频
+- generic: 预期CPM
+- generic: "88.6"
+- generic: 预期CPE
+- generic: "6.3"
+- generic: 预期播放量
+- generic: 44w
+- generic: 爆文率
+- generic: "-"
+- generic: 优秀传播视频
+- generic: "何事落到这收场 #crush #油腻 #帅哥 #去油 #海洋至尊三棱镜洗面奶 @DOU+小助手"
+- generic: 播放量
+- generic: 173.1w
+- generic: 点赞量
+- generic: 1.4w
+- generic: 评论量
+- generic: "184"
+- generic: "什么发型最夯阿 #从夯到拉 #男生发型 #锐评 @DOU+小助手"
+- generic: 播放量
+- generic: 329.7w
+- generic: 点赞量
+- generic: 9.8w
+- generic: 评论量
+- generic: 6,084
+- generic: "男生所有变帅方法从夯到拉？ #男生变帅成本有多低 #变帅技巧 #焚决 #从夯到拉 @DOU+小助手"
+- generic: 播放量
+- generic: 78.1w
+- generic: 点赞量
+- generic: 4.5w
+- generic: 评论量
+- generic: "541"
+- generic: "你怎么不早说阿！ #理发前vs理发后 #男生发型 #超简单 #男生变帅成本有多低 #海洋至尊双态发泥喷雾"
+- generic: 播放量
+- generic: 357.6w
+- generic: 点赞量
+- generic: 2w
+- generic: 评论量
+- generic: "472"
+- heading "种草价值" [level=2]
+- textbox
+- generic: 数据范围：
+- generic: 近90天
+- generic: 商单视频平均看后搜次数
+- generic: 1,000 - 5,000
+- generic: 优于
+- generic: 75%
+- generic: 同类型达人
+- generic: 商单视频看后搜率
+- generic: 0.1% - 0.25%
+- generic: 优于
+- generic: 50%
+- generic: 同类型达人
+- generic: 商单视频小蓝词点击率
+- generic: 1%
+- generic: 个人视频平均看后搜次数
+- generic: 1,000 - 5,000
+- generic: 优于
+- generic: 90%
+- generic: 同类型达人
+- generic: 个人视频看后搜率
+- generic: 0.1% - 0.25%
+- generic: 优于
+- generic: 90%
+- generic: 同类型达人
+- generic: 个人视频小蓝词点击率
+- generic: 1%
+- generic: A3增长数
+- generic: 20,000 - 100,000
+- generic: 优于
+- generic: 90%
+- generic: 同类型达人
+- generic: 进店成本
+- generic: "-"
+- generic: 优秀种草视频
+- generic: "女神不回信息？三分钟变帅之让她主动找我！ #变帅 #希思黎全能乳液 #全能乳液升级版"
+- generic: 播放量
+- generic: 314w
+- generic: 点赞量
+- generic: 2.2w
+- generic: 评论量
+- generic: "500"
+- generic: "原来发型也有半永久…#男士发型 #理然 #理然黑金定型喷雾 @DOU+小助手"
+- generic: 播放量
+- generic: 840.9w
+- generic: 点赞量
+- generic: 4.2w
+- generic: 评论量
+- generic: 1,002
+- heading "转化价值" [level=2]
+- textbox
+- generic: 数据范围：
+- generic: 近90天
+- generic: 相关视频数
+- generic: "2"
+- generic: 播放中位数
+- generic: 261.5w
+- generic: 组件点击量
+- generic: 3万-5万
+- generic: 组件点击率
+- generic: 2%-4%
+- generic: CPC
+- generic: "0"
+- generic: 带货商品数
+- generic: "2"
+- generic: 平均销售额
+- generic: 10万-20万
+- generic: 带货商品价格
+- generic: 100-300
+- generic: GPM
+- generic: 50-100
+- generic: 抖音小店带货分析
+- table:
+  - rowgroup:
+    - row "品类名称 销售额 销售额占比":
+      - columnheader "品类名称":
+        - generic: 品类名称
+      - columnheader "销售额":
+        - generic: 销售额
+      - columnheader "销售额占比":
+        - generic: 销售额占比
+- table:
+  - rowgroup:
+    - row "个护家清 ¥3000-1万 100%":
+      - cell "个护家清":
+        - generic: 个护家清
+      - cell "¥3000-1万":
+        - generic: ¥3000-1万
+      - cell "100%":
+        - generic: 100%
+
+## 商业能力完整栏目 · 5
+口径：近90天；星图视频只看指派、排除营销流量；效果预估为平台模型
+
+- tablist:
+  - tab "达人概览":
+    - generic: 达人概览
+  - tab "商业能力" [selected]:
+    - generic: 商业能力
+  - tab "创作能力":
+    - generic: 创作能力
+  - tab "履约能力":
+    - generic: 履约能力
+  - tab "连接用户":
+    - generic: 连接用户
+- tabpanel "商业能力"
+- heading "传播价值" [level=2]
+- generic: 内容数据
+- group "checkbox-group":
+  - checkbox "只看指派" [checked]
+  - generic: 只看指派
+- group "checkbox-group":
+  - checkbox "排除营销流量" [checked]
+  - generic: 排除营销流量
+- group "checkbox-group":
+  - checkbox "个人视频":
+    - checkbox "个人视频"
+    - generic: 个人视频
+  - checkbox "星图视频" [checked]:
+    - checkbox "星图视频" [checked]
+    - generic: 星图视频
+- textbox
+- generic: 数据范围：
+- generic: 近90天
+- generic: 播放量中位数
+- generic: 125.4w
+- generic: 优于
+- generic: 99.35%
+- generic: 同类型达人
+- generic: 完播率
+- generic: 1%
+- generic: 优于
+- generic: 92.34%
+- generic: 同类型达人
+- generic: 互动率
+- generic: 0.6%
+- generic: 优于
+- generic: 28.59%
+- generic: 同类型达人
+- generic: 发布作品
+- generic: <5
+- generic: 平均时长
+- generic: 213.7s
+- generic: 平均点赞
+- generic: 1.5w
+- generic: 平均评论
+- generic: "367"
+- generic: 平均转发
+- generic: 2,717
+- generic: 性价比/效果预估
+- checkbox "排除营销流量" [checked]
+- generic: 排除营销流量
+- textbox
+- generic: 视频类型：
+- generic: 植入视频
+- generic: 预期CPM
+- generic: "88.6"
+- generic: 预期CPE
+- generic: "6.3"
+- generic: 预期播放量
+- generic: 44w
+- generic: 爆文率
+- generic: "-"
+- generic: 优秀传播视频
+- generic: "何事落到这收场 #crush #油腻 #帅哥 #去油 #海洋至尊三棱镜洗面奶 @DOU+小助手"
+- generic: 播放量
+- generic: 173.1w
+- generic: 点赞量
+- generic: 1.4w
+- generic: 评论量
+- generic: "184"
+- generic: "什么发型最夯阿 #从夯到拉 #男生发型 #锐评 @DOU+小助手"
+- generic: 播放量
+- generic: 329.7w
+- generic: 点赞量
+- generic: 9.8w
+- generic: 评论量
+- generic: 6,084
+- generic: "男生所有变帅方法从夯到拉？ #男生变帅成本有多低 #变帅技巧 #焚决 #从夯到拉 @DOU+小助手"
+- generic: 播放量
+- generic: 78.1w
+- generic: 点赞量
+- generic: 4.5w
+- generic: 评论量
+- generic: "541"
+- generic: "你怎么不早说阿！ #理发前vs理发后 #男生发型 #超简单 #男生变帅成本有多低 #海洋至尊双态发泥喷雾"
+- generic: 播放量
+- generic: 357.6w
+- generic: 点赞量
+- generic: 2w
+- generic: 评论量
+- generic: "472"
+- heading "种草价值" [level=2]
+- textbox
+- generic: 数据范围：
+- generic: 近90天
+- generic: 商单视频平均看后搜次数
+- generic: 1,000 - 5,000
+- generic: 优于
+- generic: 75%
+- generic: 同类型达人
+- generic: 商单视频看后搜率
+- generic: 0.1% - 0.25%
+- generic: 优于
+- generic: 50%
+- generic: 同类型达人
+- generic: 商单视频小蓝词点击率
+- generic: 1%
+- generic: 个人视频平均看后搜次数
+- generic: 1,000 - 5,000
+- generic: 优于
+- generic: 90%
+- generic: 同类型达人
+- generic: 个人视频看后搜率
+- generic: 0.1% - 0.25%
+- generic: 优于
+- generic: 90%
+- generic: 同类型达人
+- generic: 个人视频小蓝词点击率
+- generic: 1%
+- generic: A3增长数
+- generic: 20,000 - 100,000
+- generic: 优于
+- generic: 90%
+- generic: 同类型达人
+- generic: 进店成本
+- generic: "-"
+- generic: 优秀种草视频
+- generic: "女神不回信息？三分钟变帅之让她主动找我！ #变帅 #希思黎全能乳液 #全能乳液升级版"
+- generic: 播放量
+- generic: 314w
+- generic: 点赞量
+- generic: 2.2w
+- generic: 评论量
+- generic: "500"
+- generic: "原来发型也有半永久…#男士发型 #理然 #理然黑金定型喷雾 @DOU+小助手"
+- generic: 播放量
+- generic: 840.9w
+- generic: 点赞量
+- generic: 4.2w
+- generic: 评论量
+- generic: 1,002
+- heading "转化价值" [level=2]
+- textbox
+- generic: 数据范围：
+- generic: 近90天
+- generic: 相关视频数
+- generic: "2"
+- generic: 播放中位数
+- generic: 261.5w
+- generic: 组件点击量
+- generic: 3万-5万
+- generic: 组件点击率
+- generic: 2%-4%
+- generic: CPC
+- generic: "0"
+- generic: 带货商品数
+- generic: "2"
+- generic: 平均销售额
+- generic: 10万-20万
+- generic: 带货商品价格
+- generic: 100-300
+- generic: GPM
+- generic: 50-100
+- generic: 抖音小店带货分析
+- table:
+  - rowgroup:
+    - row "品类名称 销售额 销售额占比":
+      - columnheader "品类名称":
+        - generic: 品类名称
+      - columnheader "销售额":
+        - generic: 销售额
+      - columnheader "销售额占比":
+        - generic: 销售额占比
+- table:
+  - rowgroup:
+    - row "个护家清 ¥3000-1万 100%":
+      - cell "个护家清":
+        - generic: 个护家清
+      - cell "¥3000-1万":
+        - generic: ¥3000-1万
+      - cell "100%":
+        - generic: 100%
+- generic: 转化视频
+- group "checkbox-group":
+  - checkbox "相关视频数据" [checked]:
+    - checkbox "相关视频数据" [checked]
+    - generic: 相关视频数据
+  - checkbox "相关商品数据":
+    - checkbox "相关商品数据"
+    - generic: 相关商品数据
+- table:
+  - rowgroup:
+    - row "视频信息 带货商品 播放量 互动率 点赞 评论 转发 组件点击量 组件点击率 营销额 视频GPM":
+      - columnheader "视频信息":
+        - generic: 视频信息
+      - columnheader "带货商品":
+        - generic: 带货商品
+      - columnheader "播放量":
+        - generic: 播放量
+      - columnheader "互动率":
+        - generic: 互动率
+      - columnheader "点赞":
+        - generic: 点赞
+      - columnheader "评论":
+        - generic: 评论
+      - columnheader "转发":
+        - generic: 转发
+      - columnheader "组件点击量":
+        - generic: 组件点击量
+      - columnheader "组件点击率":
+        - generic: 组件点击率
+      - columnheader "营销额":
+        - generic: 营销额
+      - columnheader "视频GPM":
+        - generic: 视频GPM
+- table:
+  - rowgroup
+- generic: 暂无内容
+- generic: 加载中...
+- button "" [disabled]:
+  - generic: 
+- list:
+  - listitem: "1"
+- button "" [disabled]:
+  - generic: 
+- text: 前往
+- spinbutton: "1"
+- text: 页
+- text:  
+
+## 商业能力完整栏目 · 6
+口径：近90天；星图视频只看指派、排除营销流量；效果预估为平台模型
+
+- tablist:
+  - tab "达人概览":
+    - generic: 达人概览
+  - tab "商业能力" [selected]:
+    - generic: 商业能力
+  - tab "创作能力":
+    - generic: 创作能力
+  - tab "履约能力":
+    - generic: 履约能力
+  - tab "连接用户":
+    - generic: 连接用户
+- tabpanel "商业能力"
+- heading "传播价值" [level=2]
+- generic: 内容数据
+- group "checkbox-group":
+  - checkbox "只看指派" [checked]
+  - generic: 只看指派
+- group "checkbox-group":
+  - checkbox "排除营销流量" [checked]
+  - generic: 排除营销流量
+- group "checkbox-group":
+  - checkbox "个人视频":
+    - checkbox "个人视频"
+    - generic: 个人视频
+  - checkbox "星图视频" [checked]:
+    - checkbox "星图视频" [checked]
+    - generic: 星图视频
+- textbox
+- generic: 数据范围：
+- generic: 近90天
+- generic: 播放量中位数
+- generic: 125.4w
+- generic: 优于
+- generic: 99.35%
+- generic: 同类型达人
+- generic: 完播率
+- generic: 1%
+- generic: 优于
+- generic: 92.34%
+- generic: 同类型达人
+- generic: 互动率
+- generic: 0.6%
+- generic: 优于
+- generic: 28.59%
+- generic: 同类型达人
+- generic: 发布作品
+- generic: <5
+- generic: 平均时长
+- generic: 213.7s
+- generic: 平均点赞
+- generic: 1.5w
+- generic: 平均评论
+- generic: "367"
+- generic: 平均转发
+- generic: 2,717
+- generic: 性价比/效果预估
+- checkbox "排除营销流量" [checked]
+- generic: 排除营销流量
+- textbox
+- generic: 视频类型：
+- generic: 植入视频
+- generic: 预期CPM
+- generic: "88.6"
+- generic: 预期CPE
+- generic: "6.3"
+- generic: 预期播放量
+- generic: 44w
+- generic: 爆文率
+- generic: "-"
+- generic: 优秀传播视频
+- generic: "何事落到这收场 #crush #油腻 #帅哥 #去油 #海洋至尊三棱镜洗面奶 @DOU+小助手"
+- generic: 播放量
+- generic: 173.1w
+- generic: 点赞量
+- generic: 1.4w
+- generic: 评论量
+- generic: "184"
+- generic: "什么发型最夯阿 #从夯到拉 #男生发型 #锐评 @DOU+小助手"
+- generic: 播放量
+- generic: 329.7w
+- generic: 点赞量
+- generic: 9.8w
+- generic: 评论量
+- generic: 6,084
+- generic: "男生所有变帅方法从夯到拉？ #男生变帅成本有多低 #变帅技巧 #焚决 #从夯到拉 @DOU+小助手"
+- generic: 播放量
+- generic: 78.1w
+- generic: 点赞量
+- generic: 4.5w
+- generic: 评论量
+- generic: "541"
+- generic: "你怎么不早说阿！ #理发前vs理发后 #男生发型 #超简单 #男生变帅成本有多低 #海洋至尊双态发泥喷雾"
+- generic: 播放量
+- generic: 357.6w
+- generic: 点赞量
+- generic: 2w
+- generic: 评论量
+- generic: "472"
+- heading "种草价值" [level=2]
+- textbox
+- generic: 数据范围：
+- generic: 近90天
+- generic: 商单视频平均看后搜次数
+- generic: 1,000 - 5,000
+- generic: 优于
+- generic: 75%
+- generic: 同类型达人
+- generic: 商单视频看后搜率
+- generic: 0.1% - 0.25%
+- generic: 优于
+- generic: 50%
+- generic: 同类型达人
+- generic: 商单视频小蓝词点击率
+- generic: 1%
+- generic: 个人视频平均看后搜次数
+- generic: 1,000 - 5,000
+- generic: 优于
+- generic: 90%
+- generic: 同类型达人
+- generic: 个人视频看后搜率
+- generic: 0.1% - 0.25%
+- generic: 优于
+- generic: 90%
+- generic: 同类型达人
+- generic: 个人视频小蓝词点击率
+- generic: 1%
+- generic: A3增长数
+- generic: 20,000 - 100,000
+- generic: 优于
+- generic: 90%
+- generic: 同类型达人
+- generic: 进店成本
+- generic: "-"
+- generic: 优秀种草视频
+- generic: "女神不回信息？三分钟变帅之让她主动找我！ #变帅 #希思黎全能乳液 #全能乳液升级版"
+- generic: 播放量
+- generic: 314w
+- generic: 点赞量
+- generic: 2.2w
+- generic: 评论量
+- generic: "500"
+- generic: "原来发型也有半永久…#男士发型 #理然 #理然黑金定型喷雾 @DOU+小助手"
+- generic: 播放量
+- generic: 840.9w
+- generic: 点赞量
+- generic: 4.2w
+- generic: 评论量
+- generic: 1,002
+- heading "转化价值" [level=2]
+- textbox
+- generic: 数据范围：
+- generic: 近90天
+- generic: 相关视频数
+- generic: "2"
+- generic: 播放中位数
+- generic: 261.5w
+- generic: 组件点击量
+- generic: 3万-5万
+- generic: 组件点击率
+- generic: 2%-4%
+- generic: CPC
+- generic: "0"
+- generic: 带货商品数
+- generic: "2"
+- generic: 平均销售额
+- generic: 10万-20万
+- generic: 带货商品价格
+- generic: 100-300
+- generic: GPM
+- generic: 50-100
+- generic: 抖音小店带货分析
+- table:
+  - rowgroup:
+    - row "品类名称 销售额 销售额占比":
+      - columnheader "品类名称":
+        - generic: 品类名称
+      - columnheader "销售额":
+        - generic: 销售额
+      - columnheader "销售额占比":
+        - generic: 销售额占比
+- table:
+  - rowgroup:
+    - row "个护家清 ¥3000-1万 100%":
+      - cell "个护家清":
+        - generic: 个护家清
+      - cell "¥3000-1万":
+        - generic: ¥3000-1万
+      - cell "100%":
+        - generic: 100%
+- generic: 转化视频
+- group "checkbox-group":
+  - checkbox "相关视频数据" [checked]:
+    - checkbox "相关视频数据" [checked]
+    - generic: 相关视频数据
+  - checkbox "相关商品数据":
+    - checkbox "相关商品数据"
+    - generic: 相关商品数据
+- table:
+  - rowgroup:
+    - row "视频信息 带货商品 播放量 互动率 点赞 评论 转发 组件点击量 组件点击率 营销额 视频GPM":
+      - columnheader "视频信息":
+        - generic: 视频信息
+      - columnheader "带货商品":
+        - generic: 带货商品
+      - columnheader "播放量":
+        - generic: 播放量
+      - columnheader "互动率":
+        - generic: 互动率
+      - columnheader "点赞":
+        - generic: 点赞
+      - columnheader "评论":
+        - generic: 评论
+      - columnheader "转发":
+        - generic: 转发
+      - columnheader "组件点击量":
+        - generic: 组件点击量
+      - columnheader "组件点击率":
+        - generic: 组件点击率
+      - columnheader "营销额":
+        - generic: 营销额
+      - columnheader "视频GPM":
+        - generic: 视频GPM
+- table:
+  - rowgroup:
+    - 'row "你怎么不早说阿！ #理发前vs理发后 #男生发型 #超简单 #男生变帅成本有多低 #海洋至尊双态发泥喷雾 发布时间： 2026-09-12 查看商品 358w 1% 2w 473 3337 4w 2% 20万-50万 50-100"':
+      - 'cell "你怎么不早说阿！ #理发前vs理发后 #男生发型 #超简单 #男生变帅成本有多低 #海洋至尊双态发泥喷雾 发布时间： 2026-09-12"':
+        - generic: "你怎么不早说阿！ #理发前vs理发后 #男生发型 #超简单 #男生变帅成本有多低 #海洋至尊双态发泥喷雾"
+        - generic: 发布时间： 2026-09-12
+      - cell "查看商品":
+        - button "查看商品"
+      - cell "358w":
+        - generic: 358w
+      - cell "1%":
+        - generic: 1%
+      - cell "2w":
+        - generic: 2w
+      - cell "473":
+        - generic: "473"
+      - cell "3337":
+        - generic: "3337"
+      - cell "4w":
+        - generic: 4w
+      - cell "2%":
+        - generic: 2%
+      - cell "20万-50万":
+        - generic: 20万-50万
+      - cell "50-100":
+        - generic: 50-100
+    - 'row "何事落到这收场 #crush #油腻 #帅哥 #去油 #海洋至尊三棱镜洗面奶 @DOU+小助手 发布时间： 2026-08-31 查看商品 173w 1% 1w 184 773 4w 2% 1万-10万 30-50"':
+      - 'cell "何事落到这收场 #crush #油腻 #帅哥 #去油 #海洋至尊三棱镜洗面奶 @DOU+小助手 发布时间： 2026-08-31"':
+        - generic: "何事落到这收场 #crush #油腻 #帅哥 #去油 #海洋至尊三棱镜洗面奶 @DOU+小助手"
+        - generic: 发布时间： 2026-08-31
+      - cell "查看商品":
+        - button "查看商品"
+      - cell "173w":
+        - generic: 173w
+      - cell "1%":
+        - generic: 1%
+      - cell "1w":
+        - generic: 1w
+      - cell "184":
+        - generic: "184"
+      - cell "773":
+        - generic: "773"
+      - cell "4w":
+        - generic: 4w
+      - cell "2%":
+        - generic: 2%
+      - cell "1万-10万":
+        - generic: 1万-10万
+      - cell "30-50":
+        - generic: 30-50
+- button "" [disabled]:
+  - generic: 
+- list:
+  - listitem: "1"
+- button "" [disabled]:
+  - generic: 
+- text: 前往
+- spinbutton: "1"
+- text: 页
+- text:  
+
+## 履约能力与行业图表 · 1
+口径：近90天
+
+- tablist:
+  - tab "达人概览":
+    - generic: 达人概览
+  - tab "商业能力":
+    - generic: 商业能力
+  - tab "创作能力":
+    - generic: 创作能力
+  - tab "履约能力" [selected]:
+    - generic: 履约能力
+  - tab "连接用户":
+    - generic: 连接用户
+- tabpanel "履约能力"
+- heading "履约能力分析" [level=2]
+- textbox
+- generic: 数据范围：
+- generic: 近90天
+- generic: 48h消息回复率
+- heading "0" [level=2]
+- generic: "%"
+- generic: 好评率
+- heading "-" [level=2]
+- generic: 信用分
+- heading "80" [level=2]
+- generic: 信用普通
+- generic: 合作行业数
+- heading "2" [level=2]
+- generic: 合作商单数
+- heading "2" [level=2]
+- generic: 进行中任务数
+- heading "3" [level=2]
+- generic: 最大同时进行任务数
+- heading "3" [level=2]
+- generic: 合作行业商单分析
+- generic: 合作行业播放量分析
+
+## 连接用户 · 趋势漏斗和观众画像 · 1
+口径：平台固定月度及30天环比，行业不限
+
+- tablist:
+  - tab "达人概览":
+    - generic: 达人概览
+  - tab "商业能力":
+    - generic: 商业能力
+  - tab "创作能力":
+    - generic: 创作能力
+  - tab "履约能力":
+    - generic: 履约能力
+  - tab "连接用户" [selected]:
+    - generic: 连接用户
+- tabpanel "连接用户"
+- heading "连接用户分布" [level=2]
+- textbox
+- generic: 行业：
+- generic: 不限
+- generic: 连接用户数
+- generic: 4,609,340
+- generic: 30天环比 +7.5%
+- generic: 了解
+- generic: 3,071,576
+- generic: 30天环比 +36.8%
+- generic: 兴趣
+- generic: 691,089
+- generic: 30天环比 -1.9%
+- generic: 喜欢
+- generic: 840,759
+- generic: 30天环比 -37%
+- generic: 追随
+- generic: 5,916
+- generic: 30天环比 +306.6%
+- heading "连接用户趋势" [level=2]
+- heading "连接用户漏斗" [level=2]
+- generic: 洞察“达人”和“已观看视频的去重用户”之间的远近关系
+- button "查看全部":
+  - generic: 查看全部
+- generic: 了解
+- generic: 66.6%
+- generic: 307.2w
+- generic: 兴趣
+- generic: 15%
+- generic: 69.1w
+- generic: 喜欢
+- generic: 18.2%
+- generic: 84.1w
+- generic: 追随
+- generic: 0.1%
+- generic: 5,916
+- heading "种草型达人" [level=2]
+- generic: 总结
+- paragraph:
+  - text: 月度连接总用户数
+  - strong: 460.9w，环比 +7.5%
+- paragraph:
+  - text: 位于行业内
+  - strong: TOP 10%
+- generic: 连接用户类型
+- paragraph:
+  - text: 触达用户
+  - strong: 18-23岁居多，男性居多
+- paragraph:
+  - text: 集中
+  - strong: 分布在一线城市
+- generic: 加载中...
+
+## 连接用户 · 趋势漏斗和观众画像 · 2
+口径：平台固定月度及30天环比，行业不限
+
+- tablist:
+  - tab "达人概览":
+    - generic: 达人概览
+  - tab "商业能力":
+    - generic: 商业能力
+  - tab "创作能力":
+    - generic: 创作能力
+  - tab "履约能力":
+    - generic: 履约能力
+  - tab "连接用户" [selected]:
+    - generic: 连接用户
+- tabpanel "连接用户"
+- heading "连接用户分布" [level=2]
+- textbox
+- generic: 行业：
+- generic: 不限
+- generic: 连接用户数
+- generic: 4,609,340
+- generic: 30天环比 +7.5%
+- generic: 了解
+- generic: 3,071,576
+- generic: 30天环比 +36.8%
+- generic: 兴趣
+- generic: 691,089
+- generic: 30天环比 -1.9%
+- generic: 喜欢
+- generic: 840,759
+- generic: 30天环比 -37%
+- generic: 追随
+- generic: 5,916
+- generic: 30天环比 +306.6%
+- heading "连接用户趋势" [level=2]
+- heading "连接用户漏斗" [level=2]
+- generic: 洞察“达人”和“已观看视频的去重用户”之间的远近关系
+- button "查看全部":
+  - generic: 查看全部
+- generic: 了解
+- generic: 66.6%
+- generic: 307.2w
+- generic: 兴趣
+- generic: 15%
+- generic: 69.1w
+- generic: 喜欢
+- generic: 18.2%
+- generic: 84.1w
+- generic: 追随
+- generic: 0.1%
+- generic: 5,916
+- heading "种草型达人" [level=2]
+- generic: 总结
+- paragraph:
+  - text: 月度连接总用户数
+  - strong: 460.9w，环比 +7.5%
+- paragraph:
+  - text: 位于行业内
+  - strong: TOP 10%
+- generic: 连接用户类型
+- paragraph:
+  - text: 触达用户
+  - strong: 18-23岁居多，男性居多
+- paragraph:
+  - text: 集中
+  - strong: 分布在一线城市
+- generic: 连接用户来源
+- text: 流量来源
+- generic: 暂无数据
+- generic: 内容一级标签
+- generic: 暂无数据
+- generic: 内容二级标签
+- generic: 暂无数据
+- generic: 连接用户画像
+- group "checkbox-group":
+  - checkbox "观众画像" [checked]:
+    - checkbox "观众画像" [checked]
+    - generic: 观众画像
+  - checkbox "粉丝画像":
+    - checkbox "粉丝画像"
+    - generic: 粉丝画像
+  - checkbox "铁粉画像":
+    - checkbox "铁粉画像"
+    - generic: 铁粉画像
+- paragraph: 性别分布
+- generic: 男性占比
+- generic: 87.5%
+- generic: 女性占比
+- generic: 12.5%
+- paragraph: 年龄分布
+- paragraph: 全国省份分布
+- text: 地域占比 TOP10
+- group "checkbox-group":
+  - checkbox "省份" [checked]:
+    - checkbox "省份" [checked]
+    - generic: 省份
+  - checkbox "城市":
+    - checkbox "城市"
+    - generic: 城市
+- paragraph: 城市等级分布
+- paragraph: 兴趣分布
+- paragraph: 八大人群占比
+- paragraph: 设备分布
+- generic: 加载中...
+
+## 连接用户 · 趋势漏斗和观众画像 · 3
+口径：平台固定月度及30天环比，行业不限
+
+- tablist:
+  - tab "达人概览":
+    - generic: 达人概览
+  - tab "商业能力":
+    - generic: 商业能力
+  - tab "创作能力":
+    - generic: 创作能力
+  - tab "履约能力":
+    - generic: 履约能力
+  - tab "连接用户" [selected]:
+    - generic: 连接用户
+- tabpanel "连接用户"
+- heading "连接用户分布" [level=2]
+- textbox
+- generic: 行业：
+- generic: 不限
+- generic: 连接用户数
+- generic: 4,609,340
+- generic: 30天环比 +7.5%
+- generic: 了解
+- generic: 3,071,576
+- generic: 30天环比 +36.8%
+- generic: 兴趣
+- generic: 691,089
+- generic: 30天环比 -1.9%
+- generic: 喜欢
+- generic: 840,759
+- generic: 30天环比 -37%
+- generic: 追随
+- generic: 5,916
+- generic: 30天环比 +306.6%
+- heading "连接用户趋势" [level=2]
+- heading "连接用户漏斗" [level=2]
+- generic: 洞察“达人”和“已观看视频的去重用户”之间的远近关系
+- button "查看全部":
+  - generic: 查看全部
+- generic: 了解
+- generic: 66.6%
+- generic: 307.2w
+- generic: 兴趣
+- generic: 15%
+- generic: 69.1w
+- generic: 喜欢
+- generic: 18.2%
+- generic: 84.1w
+- generic: 追随
+- generic: 0.1%
+- generic: 5,916
+- heading "种草型达人" [level=2]
+- generic: 总结
+- paragraph:
+  - text: 月度连接总用户数
+  - strong: 460.9w，环比 +7.5%
+- paragraph:
+  - text: 位于行业内
+  - strong: TOP 10%
+- generic: 连接用户类型
+- paragraph:
+  - text: 触达用户
+  - strong: 18-23岁居多，男性居多
+- paragraph:
+  - text: 集中
+  - strong: 分布在一线城市
+- generic: 连接用户来源
+- generic: 流量来源
+- generic: 内容一级标签
+- button "星图视频":
+  - generic: 星图视频
+- generic: 内容二级标签
+- button "时尚":
+  - generic: 时尚
+- generic: 连接用户画像
+- group "checkbox-group":
+  - checkbox "观众画像" [checked]:
+    - checkbox "观众画像" [checked]
+    - generic: 观众画像
+  - checkbox "粉丝画像":
+    - checkbox "粉丝画像"
+    - generic: 粉丝画像
+  - checkbox "铁粉画像":
+    - checkbox "铁粉画像"
+    - generic: 铁粉画像
+- paragraph: 性别分布
+- generic: 男性占比
+- generic: 87.5%
+- generic: 女性占比
+- generic: 12.5%
+- paragraph: 年龄分布
+- paragraph: 全国省份分布
+- text: 地域占比 TOP10
+- group "checkbox-group":
+  - checkbox "省份" [checked]:
+    - checkbox "省份" [checked]
+    - generic: 省份
+  - checkbox "城市":
+    - checkbox "城市"
+    - generic: 城市
+- paragraph: 城市等级分布
+- paragraph: 兴趣分布
+- paragraph: 八大人群占比
+- paragraph: 设备分布
+
+## 观众 · 城市分布
+口径：平台画像固定口径
+
+- tablist:
+  - tab "达人概览":
+    - generic: 达人概览
+  - tab "商业能力":
+    - generic: 商业能力
+  - tab "创作能力":
+    - generic: 创作能力
+  - tab "履约能力":
+    - generic: 履约能力
+  - tab "连接用户" [selected]:
+    - generic: 连接用户
+- tabpanel "连接用户"
+- heading "连接用户分布" [level=2]
+- textbox
+- generic: 行业：
+- generic: 不限
+- generic: 连接用户数
+- generic: 4,609,340
+- generic: 30天环比 +7.5%
+- generic: 了解
+- generic: 3,071,576
+- generic: 30天环比 +36.8%
+- generic: 兴趣
+- generic: 691,089
+- generic: 30天环比 -1.9%
+- generic: 喜欢
+- generic: 840,759
+- generic: 30天环比 -37%
+- generic: 追随
+- generic: 5,916
+- generic: 30天环比 +306.6%
+- heading "连接用户趋势" [level=2]
+- heading "连接用户漏斗" [level=2]
+- generic: 洞察“达人”和“已观看视频的去重用户”之间的远近关系
+- button "查看全部":
+  - generic: 查看全部
+- generic: 了解
+- generic: 66.6%
+- generic: 307.2w
+- generic: 兴趣
+- generic: 15%
+- generic: 69.1w
+- generic: 喜欢
+- generic: 18.2%
+- generic: 84.1w
+- generic: 追随
+- generic: 0.1%
+- generic: 5,916
+- heading "种草型达人" [level=2]
+- generic: 总结
+- paragraph:
+  - text: 月度连接总用户数
+  - strong: 460.9w，环比 +7.5%
+- paragraph:
+  - text: 位于行业内
+  - strong: TOP 10%
+- generic: 连接用户类型
+- paragraph:
+  - text: 触达用户
+  - strong: 18-23岁居多，男性居多
+- paragraph:
+  - text: 集中
+  - strong: 分布在一线城市
+- generic: 连接用户来源
+- generic: 流量来源
+- generic: 内容一级标签
+- button "星图视频":
+  - generic: 星图视频
+- generic: 内容二级标签
+- button "时尚":
+  - generic: 时尚
+- generic: 连接用户画像
+- group "checkbox-group":
+  - checkbox "观众画像" [checked]:
+    - checkbox "观众画像" [checked]
+    - generic: 观众画像
+  - checkbox "粉丝画像":
+    - checkbox "粉丝画像"
+    - generic: 粉丝画像
+  - checkbox "铁粉画像":
+    - checkbox "铁粉画像"
+    - generic: 铁粉画像
+- paragraph: 性别分布
+- generic: 男性占比
+- generic: 87.5%
+- generic: 女性占比
+- generic: 12.5%
+- paragraph: 年龄分布
+- paragraph: 全国省份分布
+- text: 地域占比 TOP10
+- group "checkbox-group":
+  - checkbox "省份":
+    - checkbox "省份"
+    - generic: 省份
+  - checkbox "城市" [checked]:
+    - checkbox "城市" [checked]
+    - generic: 城市
+- paragraph: 城市等级分布
+- paragraph: 兴趣分布
+- paragraph: 八大人群占比
+- paragraph: 设备分布
+
+## 连接用户 · 粉丝画像 · 1
+口径：平台画像固定口径
+
+- tablist:
+  - tab "达人概览":
+    - generic: 达人概览
+  - tab "商业能力":
+    - generic: 商业能力
+  - tab "创作能力":
+    - generic: 创作能力
+  - tab "履约能力":
+    - generic: 履约能力
+  - tab "连接用户" [selected]:
+    - generic: 连接用户
+- tabpanel "连接用户"
+- heading "连接用户分布" [level=2]
+- textbox
+- generic: 行业：
+- generic: 不限
+- generic: 连接用户数
+- generic: 4,609,340
+- generic: 30天环比 +7.5%
+- generic: 了解
+- generic: 3,071,576
+- generic: 30天环比 +36.8%
+- generic: 兴趣
+- generic: 691,089
+- generic: 30天环比 -1.9%
+- generic: 喜欢
+- generic: 840,759
+- generic: 30天环比 -37%
+- generic: 追随
+- generic: 5,916
+- generic: 30天环比 +306.6%
+- heading "连接用户趋势" [level=2]
+- heading "连接用户漏斗" [level=2]
+- generic: 洞察“达人”和“已观看视频的去重用户”之间的远近关系
+- button "查看全部":
+  - generic: 查看全部
+- generic: 了解
+- generic: 66.6%
+- generic: 307.2w
+- generic: 兴趣
+- generic: 15%
+- generic: 69.1w
+- generic: 喜欢
+- generic: 18.2%
+- generic: 84.1w
+- generic: 追随
+- generic: 0.1%
+- generic: 5,916
+- heading "种草型达人" [level=2]
+- generic: 总结
+- paragraph:
+  - text: 月度连接总用户数
+  - strong: 460.9w，环比 +7.5%
+- paragraph:
+  - text: 位于行业内
+  - strong: TOP 10%
+- generic: 连接用户类型
+- paragraph:
+  - text: 触达用户
+  - strong: 18-23岁居多，男性居多
+- paragraph:
+  - text: 集中
+  - strong: 分布在一线城市
+- generic: 连接用户来源
+- generic: 流量来源
+- generic: 内容一级标签
+- button "星图视频":
+  - generic: 星图视频
+- generic: 内容二级标签
+- button "时尚":
+  - generic: 时尚
+- generic: 连接用户画像
+- group "checkbox-group":
+  - checkbox "观众画像":
+    - checkbox "观众画像"
+    - generic: 观众画像
+  - checkbox "粉丝画像" [checked]:
+    - checkbox "粉丝画像" [checked]
+    - generic: 粉丝画像
+  - checkbox "铁粉画像":
+    - checkbox "铁粉画像"
+    - generic: 铁粉画像
+- paragraph: 性别分布
+- generic: 男性占比
+- generic: 72.1%
+- generic: 女性占比
+- generic: 27.9%
+- paragraph: 年龄分布
+- paragraph: 全国省份分布
+- text: 地域占比 TOP10
+- group "checkbox-group":
+  - checkbox "省份":
+    - checkbox "省份"
+    - generic: 省份
+  - checkbox "城市" [checked]:
+    - checkbox "城市" [checked]
+    - generic: 城市
+- paragraph: 城市等级分布
+- paragraph: 兴趣分布
+- paragraph: 八大人群占比
+- paragraph: 设备分布
+
+## 连接用户 · 铁粉画像 · 1
+口径：平台画像固定口径
+
+- tablist:
+  - tab "达人概览":
+    - generic: 达人概览
+  - tab "商业能力":
+    - generic: 商业能力
+  - tab "创作能力":
+    - generic: 创作能力
+  - tab "履约能力":
+    - generic: 履约能力
+  - tab "连接用户" [selected]:
+    - generic: 连接用户
+- tabpanel "连接用户"
+- heading "连接用户分布" [level=2]
+- textbox
+- generic: 行业：
+- generic: 不限
+- generic: 连接用户数
+- generic: 4,609,340
+- generic: 30天环比 +7.5%
+- generic: 了解
+- generic: 3,071,576
+- generic: 30天环比 +36.8%
+- generic: 兴趣
+- generic: 691,089
+- generic: 30天环比 -1.9%
+- generic: 喜欢
+- generic: 840,759
+- generic: 30天环比 -37%
+- generic: 追随
+- generic: 5,916
+- generic: 30天环比 +306.6%
+- heading "连接用户趋势" [level=2]
+- heading "连接用户漏斗" [level=2]
+- generic: 洞察“达人”和“已观看视频的去重用户”之间的远近关系
+- button "查看全部":
+  - generic: 查看全部
+- generic: 了解
+- generic: 66.6%
+- generic: 307.2w
+- generic: 兴趣
+- generic: 15%
+- generic: 69.1w
+- generic: 喜欢
+- generic: 18.2%
+- generic: 84.1w
+- generic: 追随
+- generic: 0.1%
+- generic: 5,916
+- heading "种草型达人" [level=2]
+- generic: 总结
+- paragraph:
+  - text: 月度连接总用户数
+  - strong: 460.9w，环比 +7.5%
+- paragraph:
+  - text: 位于行业内
+  - strong: TOP 10%
+- generic: 连接用户类型
+- paragraph:
+  - text: 触达用户
+  - strong: 18-23岁居多，男性居多
+- paragraph:
+  - text: 集中
+  - strong: 分布在一线城市
+- generic: 连接用户来源
+- generic: 流量来源
+- generic: 内容一级标签
+- button "星图视频":
+  - generic: 星图视频
+- generic: 内容二级标签
+- button "时尚":
+  - generic: 时尚
+- generic: 连接用户画像
+- group "checkbox-group":
+  - checkbox "观众画像":
+    - checkbox "观众画像"
+    - generic: 观众画像
+  - checkbox "粉丝画像":
+    - checkbox "粉丝画像"
+    - generic: 粉丝画像
+  - checkbox "铁粉画像" [checked]:
+    - checkbox "铁粉画像" [checked]
+    - generic: 铁粉画像
+- paragraph: 年龄分布
+- paragraph: 全国省份分布
+- text: 地域占比 TOP10
+- group "checkbox-group":
+  - checkbox "省份":
+    - checkbox "省份"
+    - generic: 省份
+  - checkbox "城市" [checked]:
+    - checkbox "城市" [checked]
+    - generic: 城市
+- paragraph: 城市等级分布
+- paragraph: 兴趣分布
+- paragraph: 八大人群占比
+- paragraph: 设备分布
+
+## 达人概览完整栏目 · 1
+口径：商业与履约近90天；代表作品与月度画像保持平台口径
+
+- tablist:
+  - tab "达人概览" [selected]:
+    - generic: 达人概览
+  - tab "商业能力":
+    - generic: 商业能力
+  - tab "创作能力":
+    - generic: 创作能力
+  - tab "履约能力":
+    - generic: 履约能力
+  - tab "连接用户":
+    - generic: 连接用户
+- tabpanel "达人概览"
+- heading "商业能力" [level=2]
+- generic: 衡量达人过往商单效果
+- textbox
+- generic: 数据范围：
+- generic: 近90天
+- button "查看全部":
+  - generic: 查看全部
+- generic: 达人主页升级后，原星图指数五维图已下线，你可通过查看下方数据评估达人的「传播价值」「种草价值」和「转化价值」。
+- generic: 传播价值
+- generic: 个人视频
+- generic: 星图视频
+- group "checkbox-group":
+  - checkbox "只看指派" [checked]
+  - generic: 只看指派
+- group "checkbox-group":
+  - checkbox "排除营销流量" [checked]
+  - generic: 排除营销流量
+- generic: 播放量中位数
+- generic: 125.4w
+- generic: 优于
+- generic: 99.35%
+- generic: 同类型达人
+- generic: 预期CPM
+- generic: "88.6"
+- generic: 完播率
+- generic: 1%
+- generic: 优于
+- generic: 92.34%
+- generic: 同类型达人
+- generic: 互动率
+- generic: 0.6%
+- generic: 优于
+- generic: 28.59%
+- generic: 同类型达人
+- generic: 种草价值
+- generic: 商单视频看后搜率
+- generic: 0.1% - 0.25%
+- generic: 优于
+- generic: 50%
+- generic: 同类型达人
+- generic: 个人视频看后搜率
+- generic: 0.1% - 0.25%
+- generic: 优于
+- generic: 90%
+- generic: 同类型达人
+- generic: A3增长数
+- generic: 20,000 - 100,000
+- generic: 优于
+- generic: 90%
+- generic: 同类型达人
+- generic: 进店成本
+- generic: "-"
+- generic: 转化价值
+- generic: 相关视频数
+- generic: "2"
+- generic: 组件点击率
+- generic: 2%-4%
+- generic: CPC
+- generic: "0"
+- generic: 带货商品数
+- generic: "2"
+- generic: 平均销售额
+- generic: 10万-20万
+- generic: 带货商品价格
+- generic: 100-300
+- generic: GPM
+- generic: 50-100
+- heading "历史合作行业" [level=3]
+- text: 行业占比
+- generic: 个护家清(100%)
+- text: 类目
+- generic: 一级类目
+- generic: 二级类目
+- generic: 一级类目
+- generic: 个人护理
+- heading "创作能力" [level=2]
+- generic: 包括达人内容类型及内容数据表现
+- textbox "请输入关键词搜索"
+- button "查看全部":
+  - generic: 查看全部
+- generic: 个人爆文
+- generic: "男人的不可能三角 #好男人 #情感 #不可能三角 @DOU+小助手"
+- generic: 播放量
+- generic: 526.8w
+- generic: 点赞量
+- generic: 18.7w
+- generic: 评论量
+- generic: 1.3w
+- generic: 商单爆文
+- generic: "直男有自己的邪修之“微分碎盖” #夹板 #发型教程 #一学就会 #微分碎盖 #康王酮康唑 @DOU+小助手"
+- generic: 播放量
+- generic: 603.7w
+- generic: 点赞量
+- generic: 7.1w
+- generic: 评论量
+- generic: 2,003
+- generic: 代表视频
+- generic: "直男有自己的“xie”修之 春风满面 #大宝早C晚A #护肤教程 #大宝发光棒 #大宝擀面杖 #养成系"
+- generic: 播放量
+- generic: 484.1w
+- generic: 点赞量
+- generic: 1.8w
+- generic: 评论量
+- generic: "211"
+- generic: 最新视频
+- generic: "嫌啰嗦可以不学，最起码我的帅商 兄弟学了不烧心#男生变帅成本有多低 #变帅干货 #变帅技巧 #不烧心 @DOU+小助手"
+- generic: 播放量
+- generic: 19w
+- generic: 点赞量
+- generic: 1.4w
+- generic: 评论量
+- generic: "175"
+- heading "履约能力" [level=2]
+- generic: 达人过往的履约情况及合作表现
+- textbox
+- generic: 数据范围：
+- generic: 近90天
+- button "查看全部":
+  - generic: 查看全部
+- generic: 48h消息回复率
+- heading "0" [level=2]
+- generic: "%"
+- generic: 好评率
+- heading "-" [level=2]
+- generic: 信用分
+- heading "80" [level=2]
+- heading "连接用户漏斗" [level=2]
+- generic: 洞察“达人”和“已观看视频的去重用户”之间的远近关系
+- textbox
+- generic: 行业：
+- generic: 不限
+- button "查看全部":
+  - generic: 查看全部
+- generic: 了解
+- generic: 66.6%
+- generic: 307.2w
+- generic: 兴趣
+- generic: 15%
+- generic: 69.1w
+- generic: 喜欢
+- generic: 18.2%
+- generic: 84.1w
+- generic: 追随
+- generic: 0.1%
+- generic: 5,916
+- heading "种草型达人" [level=2]
+- generic: 总结
+- paragraph:
+  - text: 月度连接总用户数
+  - strong: 460.9w，环比 +7.5%
+- paragraph:
+  - text: 位于行业内
+  - strong: TOP 10%
+- generic: 连接用户类型
+- paragraph:
+  - text: 触达用户
+  - strong: 18-23岁居多，男性居多
+- paragraph:
+  - text: 集中
+  - strong: 分布在一线城市
+
+## 创作栏目与作品列表第1页 · 1
+口径：表现图固定最新15条；作品列表2026-07-17至2026-10-14
+
+- tablist:
+  - tab "达人概览":
+    - generic: 达人概览
+  - tab "商业能力":
+    - generic: 商业能力
+  - tab "创作能力" [selected]:
+    - generic: 创作能力
+  - tab "履约能力":
+    - generic: 履约能力
+  - tab "连接用户":
+    - generic: 连接用户
+- tabpanel "创作能力"
+- heading "最新15个视频表现柱状图" [level=3]
+- group "checkbox-group":
+  - checkbox "排除营销流量"
+  - generic: 排除营销流量
+- group "checkbox-group":
+  - checkbox "全部" [checked]:
+    - checkbox "全部" [checked]
+    - generic: 全部
+  - checkbox "个人视频":
+    - checkbox "个人视频"
+    - generic: 个人视频
+  - checkbox "星图视频":
+    - checkbox "星图视频"
+    - generic: 星图视频
+- generic: 播放量
+- generic: 点赞量
+- generic: 评论量
+- generic: 转发量
+- generic: 结果概览
+- generic: 最新15个视频中最低转发量
+- generic: "772"
+- generic: 最高转发量
+- generic: 1.1w
+- generic: 转发量均值为
+- generic: "3166"
+- generic: 个人视频
+- generic: 星图视频
+- paragraph: 均值3166
+- generic: "当你找到建模的优点后，会有一个质的飞跃 #建模 #变帅干货 #审美积累 #男生变帅成本有多低 @DOU+小助手"
+- generic: 转发量 1,260
+- generic: 2026-08-29 17:09
+- heading "全部视频" [level=3]
+- group "checkbox-group":
+  - checkbox "全部" [checked]:
+    - checkbox "全部" [checked]
+    - generic: 全部
+  - checkbox "个人视频":
+    - checkbox "个人视频"
+    - generic: 个人视频
+  - checkbox "星图视频":
+    - checkbox "星图视频"
+    - generic: 星图视频
+- textbox "请输入关键词搜索"
+- textbox
+- textbox "开始日期": 2026-07-17
+- generic: ~
+- textbox "结束日期": 2026-10-14
+- generic: 全部 (11)
+- generic: 男生发型 (7)
+- generic: 男性妆容 (2)
+- generic: 高颅顶造型 (2)
+- generic: 创意发型 (1)
+- generic: 复古穿搭 (1)
+- generic: 情侣美妆 (1)
+- generic: 护发技巧 (1)
+- generic: 日常穿搭 (1)
+- generic: 高颅顶发型 (1)
+- generic: 其他 (2)
+- button "展开":
+  - generic: 展开
+- generic: "男生所有变帅方法从夯到拉？ #男生变帅成本有多低 #变帅技巧 #焚决 #从夯到拉 @DOU+小助手"
+- generic: 男生发型
+- generic: 高颅顶造型
+- generic: 男性妆容
+- generic: 播放量
+- generic: 78.1w
+- generic: 点赞量
+- generic: 4.5w
+- generic: 评论量
+- generic: "541"
+- generic: "你怎么不早说阿！ #理发前vs理发后 #男生发型 #超简单 #男生变帅成本有多低 #海洋至尊双态发泥喷雾"
+- generic: 男生发型
+- generic: 高颅顶发型
+- generic: 播放量
+- generic: 357.8w
+- generic: 点赞量
+- generic: 2w
+- generic: 评论量
+- generic: "473"
+- generic: "看完这期，你就知道什么发型适合自己了 #发型 #脸型 #帅哥 #男生变帅成本有多低 @DOU+小助手"
+- generic: 男生发型
+- generic: 播放量
+- generic: 34.7w
+- generic: 点赞量
+- generic: 2w
+- generic: 评论量
+- generic: "769"
+- generic: "何事落到这收场 #crush #油腻 #帅哥 #去油 #海洋至尊三棱镜洗面奶 @DOU+小助手"
+- generic: 播放量
+- generic: 173.2w
+- generic: 点赞量
+- generic: 1.4w
+- generic: 评论量
+- generic: "184"
+- generic: "当你找到建模的优点后，会有一个质的飞跃 #建模 #变帅干货 #审美积累 #男生变帅成本有多低 @DOU+小助手"
+- generic: 男生发型
+- generic: 护发技巧
+- generic: 播放量
+- generic: 48.6w
+- generic: 点赞量
+- generic: 2.2w
+- generic: 评论量
+- generic: 9,968
+- generic: "什么发型最夯阿 #从夯到拉 #男生发型 #锐评 @DOU+小助手"
+- generic: 男生发型
+- generic: 播放量
+- generic: 329.8w
+- generic: 点赞量
+- generic: 9.8w
+- generic: 评论量
+- generic: 6,085
+- generic: "只有意志坚定的人才能到达彼岸 #穿搭邪修 #男生穿搭 #审美积累 #衣品 @DOU+小助手"
+- generic: 日常穿搭
+- generic: 复古穿搭
+- generic: 播放量
+- generic: 78.9w
+- generic: 点赞量
+- generic: 5.6w
+- generic: 评论量
+- generic: "520"
+- generic: "10个变帅邪修，轻松摆脱路人感 #男生变帅成本有多低 #变帅干货 #审美 @DOU+小助手"
+- generic: 男生发型
+- generic: 播放量
+- generic: 58.5w
+- generic: 点赞量
+- generic: 4w
+- generic: 评论量
+- generic: "404"
+- button "" [disabled]:
+  - generic: 
+- list:
+  - listitem: "1"
+  - listitem: "2"
+- button "":
+  - generic: 
+- generic: 内容类型分析
+- generic: 时尚
+- generic: 100%
+
+## 创作栏目与作品列表第1页 · 2
+口径：表现图固定最新15条；作品列表2026-07-17至2026-10-14
+
+- tablist:
+  - tab "达人概览":
+    - generic: 达人概览
+  - tab "商业能力":
+    - generic: 商业能力
+  - tab "创作能力" [selected]:
+    - generic: 创作能力
+  - tab "履约能力":
+    - generic: 履约能力
+  - tab "连接用户":
+    - generic: 连接用户
+- tabpanel "创作能力"
+- heading "最新15个视频表现柱状图" [level=3]
+- group "checkbox-group":
+  - checkbox "排除营销流量"
+  - generic: 排除营销流量
+- group "checkbox-group":
+  - checkbox "全部" [checked]:
+    - checkbox "全部" [checked]
+    - generic: 全部
+  - checkbox "个人视频":
+    - checkbox "个人视频"
+    - generic: 个人视频
+  - checkbox "星图视频":
+    - checkbox "星图视频"
+    - generic: 星图视频
+- generic: 播放量
+- generic: 点赞量
+- generic: 评论量
+- generic: 转发量
+- generic: 结果概览
+- generic: 最新15个视频中最低转发量
+- generic: "772"
+- generic: 最高转发量
+- generic: 1.1w
+- generic: 转发量均值为
+- generic: "3166"
+- generic: 个人视频
+- generic: 星图视频
+- paragraph: 均值3166
+- heading "全部视频" [level=3]
+- group "checkbox-group":
+  - checkbox "全部" [checked]:
+    - checkbox "全部" [checked]
+    - generic: 全部
+  - checkbox "个人视频":
+    - checkbox "个人视频"
+    - generic: 个人视频
+  - checkbox "星图视频":
+    - checkbox "星图视频"
+    - generic: 星图视频
+- textbox "请输入关键词搜索"
+- textbox
+- textbox "开始日期": 2026-07-17
+- generic: ~
+- textbox "结束日期": 2026-10-14
+- generic: 全部 (11)
+- generic: 男生发型 (7)
+- generic: 男性妆容 (2)
+- generic: 高颅顶造型 (2)
+- generic: 创意发型 (1)
+- generic: 复古穿搭 (1)
+- generic: 情侣美妆 (1)
+- generic: 护发技巧 (1)
+- generic: 日常穿搭 (1)
+- generic: 高颅顶发型 (1)
+- generic: 其他 (2)
+- button "展开":
+  - generic: 展开
+- generic: "男生所有变帅方法从夯到拉？ #男生变帅成本有多低 #变帅技巧 #焚决 #从夯到拉 @DOU+小助手"
+- generic: 男生发型
+- generic: 高颅顶造型
+- generic: 男性妆容
+- generic: 播放量
+- generic: 78.1w
+- generic: 点赞量
+- generic: 4.5w
+- generic: 评论量
+- generic: "541"
+- generic: "你怎么不早说阿！ #理发前vs理发后 #男生发型 #超简单 #男生变帅成本有多低 #海洋至尊双态发泥喷雾"
+- generic: 男生发型
+- generic: 高颅顶发型
+- generic: 播放量
+- generic: 357.8w
+- generic: 点赞量
+- generic: 2w
+- generic: 评论量
+- generic: "473"
+- generic: "看完这期，你就知道什么发型适合自己了 #发型 #脸型 #帅哥 #男生变帅成本有多低 @DOU+小助手"
+- generic: 男生发型
+- generic: 播放量
+- generic: 34.7w
+- generic: 点赞量
+- generic: 2w
+- generic: 评论量
+- generic: "769"
+- generic: "何事落到这收场 #crush #油腻 #帅哥 #去油 #海洋至尊三棱镜洗面奶 @DOU+小助手"
+- generic: 播放量
+- generic: 173.2w
+- generic: 点赞量
+- generic: 1.4w
+- generic: 评论量
+- generic: "184"
+- generic: "当你找到建模的优点后，会有一个质的飞跃 #建模 #变帅干货 #审美积累 #男生变帅成本有多低 @DOU+小助手"
+- generic: 男生发型
+- generic: 护发技巧
+- generic: 播放量
+- generic: 48.6w
+- generic: 点赞量
+- generic: 2.2w
+- generic: 评论量
+- generic: 9,968
+- generic: "什么发型最夯阿 #从夯到拉 #男生发型 #锐评 @DOU+小助手"
+- generic: 男生发型
+- generic: 播放量
+- generic: 329.8w
+- generic: 点赞量
+- generic: 9.8w
+- generic: 评论量
+- generic: 6,085
+- generic: "只有意志坚定的人才能到达彼岸 #穿搭邪修 #男生穿搭 #审美积累 #衣品 @DOU+小助手"
+- generic: 日常穿搭
+- generic: 复古穿搭
+- generic: 播放量
+- generic: 78.9w
+- generic: 点赞量
+- generic: 5.6w
+- generic: 评论量
+- generic: "520"
+- generic: "10个变帅邪修，轻松摆脱路人感 #男生变帅成本有多低 #变帅干货 #审美 @DOU+小助手"
+- generic: 男生发型
+- generic: 播放量
+- generic: 58.5w
+- generic: 点赞量
+- generic: 4w
+- generic: 评论量
+- generic: "404"
+- button "" [disabled]:
+  - generic: 
+- list:
+  - listitem: "1"
+  - listitem: "2"
+- button "":
+  - generic: 
+- generic: 内容类型分析
+- generic: 时尚
+- generic: 100%
+
+## 创作栏目与作品列表第1页 · 4
+口径：表现图固定最新15条；作品列表2026-07-17至2026-10-14
+
+- tablist:
+  - tab "达人概览":
+    - generic: 达人概览
+  - tab "商业能力":
+    - generic: 商业能力
+  - tab "创作能力" [selected]:
+    - generic: 创作能力
+  - tab "履约能力":
+    - generic: 履约能力
+  - tab "连接用户":
+    - generic: 连接用户
+- tabpanel "创作能力"
+- heading "最新15个视频表现柱状图" [level=3]
+- group "checkbox-group":
+  - checkbox "排除营销流量"
+  - generic: 排除营销流量
+- group "checkbox-group":
+  - checkbox "全部" [checked]:
+    - checkbox "全部" [checked]
+    - generic: 全部
+  - checkbox "个人视频":
+    - checkbox "个人视频"
+    - generic: 个人视频
+  - checkbox "星图视频":
+    - checkbox "星图视频"
+    - generic: 星图视频
+- generic: 播放量
+- generic: 点赞量
+- generic: 评论量
+- generic: 转发量
+- generic: 结果概览
+- generic: 最新15个视频中最低转发量
+- generic: "772"
+- generic: 最高转发量
+- generic: 1.1w
+- generic: 转发量均值为
+- generic: "3166"
+- generic: 个人视频
+- generic: 星图视频
+- paragraph: 均值3166
+- heading "全部视频" [level=3]
+- group "checkbox-group":
+  - checkbox "全部" [checked]:
+    - checkbox "全部" [checked]
+    - generic: 全部
+  - checkbox "个人视频":
+    - checkbox "个人视频"
+    - generic: 个人视频
+  - checkbox "星图视频":
+    - checkbox "星图视频"
+    - generic: 星图视频
+- textbox "请输入关键词搜索"
+- textbox
+- textbox "开始日期": 2026-07-17
+- generic: ~
+- textbox "结束日期": 2026-10-14
+- generic: 全部 (11)
+- generic: 男生发型 (7)
+- generic: 男性妆容 (2)
+- generic: 高颅顶造型 (2)
+- generic: 创意发型 (1)
+- generic: 复古穿搭 (1)
+- generic: 情侣美妆 (1)
+- generic: 护发技巧 (1)
+- generic: 日常穿搭 (1)
+- generic: 高颅顶发型 (1)
+- generic: 其他 (2)
+- button "展开":
+  - generic: 展开
+- generic: "男生所有变帅方法从夯到拉？ #男生变帅成本有多低 #变帅技巧 #焚决 #从夯到拉 @DOU+小助手"
+- generic: 男生发型
+- generic: 高颅顶造型
+- generic: 男性妆容
+- generic: 播放量
+- generic: 78.1w
+- generic: 点赞量
+- generic: 4.5w
+- generic: 评论量
+- generic: "541"
+- generic: "你怎么不早说阿！ #理发前vs理发后 #男生发型 #超简单 #男生变帅成本有多低 #海洋至尊双态发泥喷雾"
+- generic: 男生发型
+- generic: 高颅顶发型
+- generic: 播放量
+- generic: 357.8w
+- generic: 点赞量
+- generic: 2w
+- generic: 评论量
+- generic: "473"
+- generic: "看完这期，你就知道什么发型适合自己了 #发型 #脸型 #帅哥 #男生变帅成本有多低 @DOU+小助手"
+- generic: 男生发型
+- generic: 播放量
+- generic: 34.7w
+- generic: 点赞量
+- generic: 2w
+- generic: 评论量
+- generic: "769"
+- generic: "何事落到这收场 #crush #油腻 #帅哥 #去油 #海洋至尊三棱镜洗面奶 @DOU+小助手"
+- generic: 播放量
+- generic: 173.2w
+- generic: 点赞量
+- generic: 1.4w
+- generic: 评论量
+- generic: "184"
+- generic: "当你找到建模的优点后，会有一个质的飞跃 #建模 #变帅干货 #审美积累 #男生变帅成本有多低 @DOU+小助手"
+- generic: 男生发型
+- generic: 护发技巧
+- generic: 播放量
+- generic: 48.6w
+- generic: 点赞量
+- generic: 2.2w
+- generic: 评论量
+- generic: 9,968
+- generic: "什么发型最夯阿 #从夯到拉 #男生发型 #锐评 @DOU+小助手"
+- generic: 男生发型
+- generic: 播放量
+- generic: 329.8w
+- generic: 点赞量
+- generic: 9.8w
+- generic: 评论量
+- generic: 6,085
+- generic: "只有意志坚定的人才能到达彼岸 #穿搭邪修 #男生穿搭 #审美积累 #衣品 @DOU+小助手"
+- generic: 日常穿搭
+- generic: 复古穿搭
+- generic: 播放量
+- generic: 78.9w
+- generic: 点赞量
+- generic: 5.6w
+- generic: 评论量
+- generic: "520"
+- generic: "10个变帅邪修，轻松摆脱路人感 #男生变帅成本有多低 #变帅干货 #审美 @DOU+小助手"
+- generic: 男生发型
+- generic: 播放量
+- generic: 58.5w
+- generic: 点赞量
+- generic: 4w
+- generic: 评论量
+- generic: "404"
+- button "" [disabled]:
+  - generic: 
+- list:
+  - listitem: "1"
+  - listitem: "2"
+- button "":
+  - generic: 
+- generic: 内容类型分析
+- generic: 时尚
+- generic: 100%
+- generic: 热词分析
+- group "checkbox-group":
+  - checkbox "评论热词" [checked]:
+    - checkbox "评论热词" [checked]
+    - generic: 评论热词
+  - checkbox "内容热词":
+    - checkbox "内容热词"
+    - generic: 内容热词
+- generic: 暂无数据
+- generic: 加载中...
+
+## 创作栏目与作品列表第1页 · 5
+口径：表现图固定最新15条；作品列表2026-07-17至2026-10-14
+
+- tablist:
+  - tab "达人概览":
+    - generic: 达人概览
+  - tab "商业能力":
+    - generic: 商业能力
+  - tab "创作能力" [selected]:
+    - generic: 创作能力
+  - tab "履约能力":
+    - generic: 履约能力
+  - tab "连接用户":
+    - generic: 连接用户
+- tabpanel "创作能力"
+- heading "最新15个视频表现柱状图" [level=3]
+- group "checkbox-group":
+  - checkbox "排除营销流量"
+  - generic: 排除营销流量
+- group "checkbox-group":
+  - checkbox "全部" [checked]:
+    - checkbox "全部" [checked]
+    - generic: 全部
+  - checkbox "个人视频":
+    - checkbox "个人视频"
+    - generic: 个人视频
+  - checkbox "星图视频":
+    - checkbox "星图视频"
+    - generic: 星图视频
+- generic: 播放量
+- generic: 点赞量
+- generic: 评论量
+- generic: 转发量
+- generic: 结果概览
+- generic: 最新15个视频中最低转发量
+- generic: "772"
+- generic: 最高转发量
+- generic: 1.1w
+- generic: 转发量均值为
+- generic: "3166"
+- generic: 个人视频
+- generic: 星图视频
+- paragraph: 均值3166
+- heading "全部视频" [level=3]
+- group "checkbox-group":
+  - checkbox "全部" [checked]:
+    - checkbox "全部" [checked]
+    - generic: 全部
+  - checkbox "个人视频":
+    - checkbox "个人视频"
+    - generic: 个人视频
+  - checkbox "星图视频":
+    - checkbox "星图视频"
+    - generic: 星图视频
+- textbox "请输入关键词搜索"
+- textbox
+- textbox "开始日期": 2026-07-17
+- generic: ~
+- textbox "结束日期": 2026-10-14
+- generic: 全部 (11)
+- generic: 男生发型 (7)
+- generic: 男性妆容 (2)
+- generic: 高颅顶造型 (2)
+- generic: 创意发型 (1)
+- generic: 复古穿搭 (1)
+- generic: 情侣美妆 (1)
+- generic: 护发技巧 (1)
+- generic: 日常穿搭 (1)
+- generic: 高颅顶发型 (1)
+- generic: 其他 (2)
+- button "展开":
+  - generic: 展开
+- generic: "男生所有变帅方法从夯到拉？ #男生变帅成本有多低 #变帅技巧 #焚决 #从夯到拉 @DOU+小助手"
+- generic: 男生发型
+- generic: 高颅顶造型
+- generic: 男性妆容
+- generic: 播放量
+- generic: 78.1w
+- generic: 点赞量
+- generic: 4.5w
+- generic: 评论量
+- generic: "541"
+- generic: "你怎么不早说阿！ #理发前vs理发后 #男生发型 #超简单 #男生变帅成本有多低 #海洋至尊双态发泥喷雾"
+- generic: 男生发型
+- generic: 高颅顶发型
+- generic: 播放量
+- generic: 357.8w
+- generic: 点赞量
+- generic: 2w
+- generic: 评论量
+- generic: "473"
+- generic: "看完这期，你就知道什么发型适合自己了 #发型 #脸型 #帅哥 #男生变帅成本有多低 @DOU+小助手"
+- generic: 男生发型
+- generic: 播放量
+- generic: 34.7w
+- generic: 点赞量
+- generic: 2w
+- generic: 评论量
+- generic: "769"
+- generic: "何事落到这收场 #crush #油腻 #帅哥 #去油 #海洋至尊三棱镜洗面奶 @DOU+小助手"
+- generic: 播放量
+- generic: 173.2w
+- generic: 点赞量
+- generic: 1.4w
+- generic: 评论量
+- generic: "184"
+- generic: "当你找到建模的优点后，会有一个质的飞跃 #建模 #变帅干货 #审美积累 #男生变帅成本有多低 @DOU+小助手"
+- generic: 男生发型
+- generic: 护发技巧
+- generic: 播放量
+- generic: 48.6w
+- generic: 点赞量
+- generic: 2.2w
+- generic: 评论量
+- generic: 9,968
+- generic: "什么发型最夯阿 #从夯到拉 #男生发型 #锐评 @DOU+小助手"
+- generic: 男生发型
+- generic: 播放量
+- generic: 329.8w
+- generic: 点赞量
+- generic: 9.8w
+- generic: 评论量
+- generic: 6,085
+- generic: "只有意志坚定的人才能到达彼岸 #穿搭邪修 #男生穿搭 #审美积累 #衣品 @DOU+小助手"
+- generic: 日常穿搭
+- generic: 复古穿搭
+- generic: 播放量
+- generic: 78.9w
+- generic: 点赞量
+- generic: 5.6w
+- generic: 评论量
+- generic: "520"
+- generic: "10个变帅邪修，轻松摆脱路人感 #男生变帅成本有多低 #变帅干货 #审美 @DOU+小助手"
+- generic: 男生发型
+- generic: 播放量
+- generic: 58.5w
+- generic: 点赞量
+- generic: 4w
+- generic: 评论量
+- generic: "404"
+- button "" [disabled]:
+  - generic: 
+- list:
+  - listitem: "1"
+  - listitem: "2"
+- button "":
+  - generic: 
+- generic: 内容类型分析
+- generic: 时尚
+- generic: 100%
+- generic: 热词分析
+- group "checkbox-group":
+  - checkbox "评论热词" [checked]:
+    - checkbox "评论热词" [checked]
+    - generic: 评论热词
+  - checkbox "内容热词":
+    - checkbox "内容热词"
+    - generic: 内容热词
+
+## 近90天作品列表 · 第2页 · 1
+口径：2026-07-17 至 2026-10-14；页面原始卡片
+
+- tablist:
+  - tab "达人概览":
+    - generic: 达人概览
+  - tab "商业能力":
+    - generic: 商业能力
+  - tab "创作能力" [selected]:
+    - generic: 创作能力
+  - tab "履约能力":
+    - generic: 履约能力
+  - tab "连接用户":
+    - generic: 连接用户
+- tabpanel "创作能力"
+- heading "最新15个视频表现柱状图" [level=3]
+- group "checkbox-group":
+  - checkbox "排除营销流量"
+  - generic: 排除营销流量
+- group "checkbox-group":
+  - checkbox "全部" [checked]:
+    - checkbox "全部" [checked]
+    - generic: 全部
+  - checkbox "个人视频":
+    - checkbox "个人视频"
+    - generic: 个人视频
+  - checkbox "星图视频":
+    - checkbox "星图视频"
+    - generic: 星图视频
+- generic: 播放量
+- generic: 点赞量
+- generic: 评论量
+- generic: 转发量
+- generic: 结果概览
+- generic: 最新15个视频中最低转发量
+- generic: "772"
+- generic: 最高转发量
+- generic: 1.1w
+- generic: 转发量均值为
+- generic: "3166"
+- generic: 个人视频
+- generic: 星图视频
+- paragraph: 均值3166
+- heading "全部视频" [level=3]
+- group "checkbox-group":
+  - checkbox "全部" [checked]:
+    - checkbox "全部" [checked]
+    - generic: 全部
+  - checkbox "个人视频":
+    - checkbox "个人视频"
+    - generic: 个人视频
+  - checkbox "星图视频":
+    - checkbox "星图视频"
+    - generic: 星图视频
+- textbox "请输入关键词搜索"
+- textbox
+- textbox "开始日期": 2026-07-17
+- generic: ~
+- textbox "结束日期": 2026-10-14
+- generic: 全部 (11)
+- generic: 男生发型 (7)
+- generic: 男性妆容 (2)
+- generic: 高颅顶造型 (2)
+- generic: 创意发型 (1)
+- generic: 复古穿搭 (1)
+- generic: 情侣美妆 (1)
+- generic: 护发技巧 (1)
+- generic: 日常穿搭 (1)
+- generic: 高颅顶发型 (1)
+- generic: 其他 (2)
+- button "展开":
+  - generic: 展开
+- generic: "怎么说呢 还是不说了 #锐评 #建模 #粉丝投稿 #变好看 @DOU+小助手"
+- generic: 播放量
+- generic: 43.9w
+- generic: 点赞量
+- generic: 2.2w
+- generic: 评论量
+- generic: 1,129
+- generic: "正在留长发，过程太尴尬，的一个日常打理教程 #长发男生 #留长发的尴尬期 #造型 #发型 @DOU+小助手"
+- generic: 男生发型
+- generic: 高颅顶造型
+- generic: 创意发型
+- generic: 播放量
+- generic: 101.9w
+- generic: 点赞量
+- generic: 2.9w
+- generic: 评论量
+- generic: "614"
+- generic: "家里有男朋友的先别急着扔 #给男朋友化妆 #改造前vs改造后 #帅哥 #化妆 #蔡徐坤 @DOU+小助手"
+- generic: 男性妆容
+- generic: 情侣美妆
+- generic: 播放量
+- generic: 21w
+- generic: 点赞量
+- generic: 1.6w
+- generic: 评论量
+- generic: "215"
+- button "":
+  - generic: 
+- list:
+  - listitem: "1"
+  - listitem: "2"
+- button "" [disabled]:
+  - generic: 
+- generic: 内容类型分析
+- generic: 时尚
+- generic: 100%
+- generic: 热词分析
+- group "checkbox-group":
+  - checkbox "评论热词" [checked]:
+    - checkbox "评论热词" [checked]
+    - generic: 评论热词
+  - checkbox "内容热词":
+    - checkbox "内容热词"
+    - generic: 内容热词
+
+## 近90天作品列表 · 第2页 · 5
+口径：2026-07-17 至 2026-10-14；页面原始卡片
+
+- tablist:
+  - tab "达人概览":
+    - generic: 达人概览
+  - tab "商业能力":
+    - generic: 商业能力
+  - tab "创作能力" [selected]:
+    - generic: 创作能力
+  - tab "履约能力":
+    - generic: 履约能力
+  - tab "连接用户":
+    - generic: 连接用户
+- tabpanel "创作能力"
+- heading "最新15个视频表现柱状图" [level=3]
+- group "checkbox-group":
+  - checkbox "排除营销流量"
+  - generic: 排除营销流量
+- group "checkbox-group":
+  - checkbox "全部" [checked]:
+    - checkbox "全部" [checked]
+    - generic: 全部
+  - checkbox "个人视频":
+    - checkbox "个人视频"
+    - generic: 个人视频
+  - checkbox "星图视频":
+    - checkbox "星图视频"
+    - generic: 星图视频
+- generic: 播放量
+- generic: 点赞量
+- generic: 评论量
+- generic: 转发量
+- generic: 结果概览
+- generic: 最新15个视频中最低转发量
+- generic: "772"
+- generic: 最高转发量
+- generic: 1.1w
+- generic: 转发量均值为
+- generic: "3166"
+- generic: 个人视频
+- generic: 星图视频
+- paragraph: 均值3166
+- heading "全部视频" [level=3]
+- group "checkbox-group":
+  - checkbox "全部" [checked]:
+    - checkbox "全部" [checked]
+    - generic: 全部
+  - checkbox "个人视频":
+    - checkbox "个人视频"
+    - generic: 个人视频
+  - checkbox "星图视频":
+    - checkbox "星图视频"
+    - generic: 星图视频
+- textbox "请输入关键词搜索"
+- textbox
+- textbox "开始日期": 2026-07-17
+- generic: ~
+- textbox "结束日期": 2026-10-14
+- generic: 全部 (11)
+- generic: 男生发型 (7)
+- generic: 男性妆容 (2)
+- generic: 高颅顶造型 (2)
+- generic: 创意发型 (1)
+- generic: 复古穿搭 (1)
+- generic: 情侣美妆 (1)
+- generic: 护发技巧 (1)
+- generic: 日常穿搭 (1)
+- generic: 高颅顶发型 (1)
+- generic: 其他 (2)
+- button "展开":
+  - generic: 展开
+- generic: "怎么说呢 还是不说了 #锐评 #建模 #粉丝投稿 #变好看 @DOU+小助手"
+- generic: 播放量
+- generic: 43.9w
+- generic: 点赞量
+- generic: 2.2w
+- generic: 评论量
+- generic: 1,129
+- generic: "正在留长发，过程太尴尬，的一个日常打理教程 #长发男生 #留长发的尴尬期 #造型 #发型 @DOU+小助手"
+- generic: 男生发型
+- generic: 高颅顶造型
+- generic: 创意发型
+- generic: 播放量
+- generic: 101.9w
+- generic: 点赞量
+- generic: 2.9w
+- generic: 评论量
+- generic: "614"
+- generic: "家里有男朋友的先别急着扔 #给男朋友化妆 #改造前vs改造后 #帅哥 #化妆 #蔡徐坤 @DOU+小助手"
+- generic: 男性妆容
+- generic: 情侣美妆
+- generic: 播放量
+- generic: 21w
+- generic: 点赞量
+- generic: 1.6w
+- generic: 评论量
+- generic: "215"
+- button "":
+  - generic: 
+- list:
+  - listitem: "1"
+  - listitem: "2"
+- button "" [disabled]:
+  - generic: 
+- generic: 内容类型分析
+- generic: 时尚
+- generic: 100%
+- generic: 热词分析
+- group "checkbox-group":
+  - checkbox "评论热词" [checked]:
+    - checkbox "评论热词" [checked]
+    - generic: 评论热词
+  - checkbox "内容热词":
+    - checkbox "内容热词"
+    - generic: 内容热词
+- generic: 化妆
+- generic: 评论数
+- generic: "383"
+
+## 连接用户 · 粉丝画像（省份） · 1
+口径：平台画像固定口径
+
+- tablist:
+  - tab "达人概览":
+    - generic: 达人概览
+  - tab "商业能力":
+    - generic: 商业能力
+  - tab "创作能力":
+    - generic: 创作能力
+  - tab "履约能力":
+    - generic: 履约能力
+  - tab "连接用户" [selected]:
+    - generic: 连接用户
+- tabpanel "连接用户"
+- heading "连接用户分布" [level=2]
+- textbox
+- generic: 行业：
+- generic: 不限
+- generic: 连接用户数
+- generic: 4,609,340
+- generic: 30天环比 +7.5%
+- generic: 了解
+- generic: 3,071,576
+- generic: 30天环比 +36.8%
+- generic: 兴趣
+- generic: 691,089
+- generic: 30天环比 -1.9%
+- generic: 喜欢
+- generic: 840,759
+- generic: 30天环比 -37%
+- generic: 追随
+- generic: 5,916
+- generic: 30天环比 +306.6%
+- heading "连接用户趋势" [level=2]
+- heading "连接用户漏斗" [level=2]
+- generic: 洞察“达人”和“已观看视频的去重用户”之间的远近关系
+- button "查看全部":
+  - generic: 查看全部
+- generic: 了解
+- generic: 66.6%
+- generic: 307.2w
+- generic: 兴趣
+- generic: 15%
+- generic: 69.1w
+- generic: 喜欢
+- generic: 18.2%
+- generic: 84.1w
+- generic: 追随
+- generic: 0.1%
+- generic: 5,916
+- heading "种草型达人" [level=2]
+- generic: 总结
+- paragraph:
+  - text: 月度连接总用户数
+  - strong: 460.9w，环比 +7.5%
+- paragraph:
+  - text: 位于行业内
+  - strong: TOP 10%
+- generic: 连接用户类型
+- paragraph:
+  - text: 触达用户
+  - strong: 18-23岁居多，男性居多
+- paragraph:
+  - text: 集中
+  - strong: 分布在一线城市
+- generic: 连接用户来源
+- generic: 流量来源
+- generic: 内容一级标签
+- button "星图视频":
+  - generic: 星图视频
+- generic: 内容二级标签
+- button "时尚":
+  - generic: 时尚
+- generic: 连接用户画像
+- group "checkbox-group":
+  - checkbox "观众画像":
+    - checkbox "观众画像"
+    - generic: 观众画像
+  - checkbox "粉丝画像" [checked]:
+    - checkbox "粉丝画像"
+    - generic: 粉丝画像
+  - checkbox "铁粉画像":
+    - checkbox "铁粉画像"
+    - generic: 铁粉画像
+- paragraph: 性别分布
+- generic: 男性占比
+- generic: 72.1%
+- generic: 女性占比
+- generic: 27.9%
+- paragraph: 年龄分布
+- paragraph: 全国省份分布
+- text: 地域占比 TOP10
+- group "checkbox-group":
+  - checkbox "省份" [checked]:
+    - checkbox "省份" [checked]
+    - generic: 省份
+  - checkbox "城市":
+    - checkbox "城市"
+    - generic: 城市
+- paragraph: 城市等级分布
+- paragraph: 兴趣分布
+- paragraph: 八大人群占比
+- paragraph: 设备分布
+
+## 连接用户 · 铁粉画像（省份） · 1
+口径：平台画像固定口径
+
+- tablist:
+  - tab "达人概览":
+    - generic: 达人概览
+  - tab "商业能力":
+    - generic: 商业能力
+  - tab "创作能力":
+    - generic: 创作能力
+  - tab "履约能力":
+    - generic: 履约能力
+  - tab "连接用户" [selected]:
+    - generic: 连接用户
+- tabpanel "连接用户"
+- heading "连接用户分布" [level=2]
+- textbox
+- generic: 行业：
+- generic: 不限
+- generic: 连接用户数
+- generic: 4,609,340
+- generic: 30天环比 +7.5%
+- generic: 了解
+- generic: 3,071,576
+- generic: 30天环比 +36.8%
+- generic: 兴趣
+- generic: 691,089
+- generic: 30天环比 -1.9%
+- generic: 喜欢
+- generic: 840,759
+- generic: 30天环比 -37%
+- generic: 追随
+- generic: 5,916
+- generic: 30天环比 +306.6%
+- heading "连接用户趋势" [level=2]
+- heading "连接用户漏斗" [level=2]
+- generic: 洞察“达人”和“已观看视频的去重用户”之间的远近关系
+- button "查看全部":
+  - generic: 查看全部
+- generic: 了解
+- generic: 66.6%
+- generic: 307.2w
+- generic: 兴趣
+- generic: 15%
+- generic: 69.1w
+- generic: 喜欢
+- generic: 18.2%
+- generic: 84.1w
+- generic: 追随
+- generic: 0.1%
+- generic: 5,916
+- heading "种草型达人" [level=2]
+- generic: 总结
+- paragraph:
+  - text: 月度连接总用户数
+  - strong: 460.9w，环比 +7.5%
+- paragraph:
+  - text: 位于行业内
+  - strong: TOP 10%
+- generic: 连接用户类型
+- paragraph:
+  - text: 触达用户
+  - strong: 18-23岁居多，男性居多
+- paragraph:
+  - text: 集中
+  - strong: 分布在一线城市
+- generic: 连接用户来源
+- generic: 流量来源
+- generic: 内容一级标签
+- button "星图视频":
+  - generic: 星图视频
+- generic: 内容二级标签
+- button "时尚":
+  - generic: 时尚
+- generic: 连接用户画像
+- group "checkbox-group":
+  - checkbox "观众画像":
+    - checkbox "观众画像"
+    - generic: 观众画像
+  - checkbox "粉丝画像":
+    - checkbox "粉丝画像"
+    - generic: 粉丝画像
+  - checkbox "铁粉画像" [checked]:
+    - checkbox "铁粉画像" [checked]
+    - generic: 铁粉画像
+- paragraph: 年龄分布
+- paragraph: 全国省份分布
+- text: 地域占比 TOP10
+- group "checkbox-group":
+  - checkbox "省份" [checked]:
+    - checkbox "省份"
+    - generic: 省份
+  - checkbox "城市":
+    - checkbox "城市"
+    - generic: 城市
+- paragraph: 城市等级分布
+- paragraph: 兴趣分布
+- paragraph: 八大人群占比
+- paragraph: 设备分布
+
+## 商业能力 · 商品明细 · 1
+口径：近90天，平台商品数据视图
+
+- tablist:
+  - tab "达人概览":
+    - generic: 达人概览
+  - tab "商业能力" [selected]:
+    - generic: 商业能力
+  - tab "创作能力":
+    - generic: 创作能力
+  - tab "履约能力":
+    - generic: 履约能力
+  - tab "连接用户":
+    - generic: 连接用户
+- tabpanel "商业能力"
+- heading "传播价值" [level=2]
+- generic: 内容数据
+- group "checkbox-group":
+  - checkbox "只看指派" [checked]
+  - generic: 只看指派
+- group "checkbox-group":
+  - checkbox "排除营销流量" [checked]
+  - generic: 排除营销流量
+- group "checkbox-group":
+  - checkbox "个人视频":
+    - checkbox "个人视频"
+    - generic: 个人视频
+  - checkbox "星图视频" [checked]:
+    - checkbox "星图视频" [checked]
+    - generic: 星图视频
+- textbox
+- generic: 数据范围：
+- generic: 近90天
+- generic: 播放量中位数
+- generic: 125.4w
+- generic: 优于
+- generic: 99.35%
+- generic: 同类型达人
+- generic: 完播率
+- generic: 1%
+- generic: 优于
+- generic: 92.34%
+- generic: 同类型达人
+- generic: 互动率
+- generic: 0.6%
+- generic: 优于
+- generic: 28.59%
+- generic: 同类型达人
+- generic: 发布作品
+- generic: <5
+- generic: 平均时长
+- generic: 213.7s
+- generic: 平均点赞
+- generic: 1.5w
+- generic: 平均评论
+- generic: "367"
+- generic: 平均转发
+- generic: 2,717
+- generic: 性价比/效果预估
+- checkbox "排除营销流量" [checked]
+- generic: 排除营销流量
+- textbox
+- generic: 视频类型：
+- generic: 植入视频
+- generic: 预期CPM
+- generic: "88.6"
+- generic: 预期CPE
+- generic: "6.3"
+- generic: 预期播放量
+- generic: 44w
+- generic: 爆文率
+- generic: "-"
+- generic: 优秀传播视频
+- generic: "何事落到这收场 #crush #油腻 #帅哥 #去油 #海洋至尊三棱镜洗面奶 @DOU+小助手"
+- generic: 播放量
+- generic: 173.1w
+- generic: 点赞量
+- generic: 1.4w
+- generic: 评论量
+- generic: "184"
+- generic: "什么发型最夯阿 #从夯到拉 #男生发型 #锐评 @DOU+小助手"
+- generic: 播放量
+- generic: 329.7w
+- generic: 点赞量
+- generic: 9.8w
+- generic: 评论量
+- generic: 6,084
+- generic: "男生所有变帅方法从夯到拉？ #男生变帅成本有多低 #变帅技巧 #焚决 #从夯到拉 @DOU+小助手"
+- generic: 播放量
+- generic: 78.1w
+- generic: 点赞量
+- generic: 4.5w
+- generic: 评论量
+- generic: "541"
+- generic: "你怎么不早说阿！ #理发前vs理发后 #男生发型 #超简单 #男生变帅成本有多低 #海洋至尊双态发泥喷雾"
+- generic: 播放量
+- generic: 357.6w
+- generic: 点赞量
+- generic: 2w
+- generic: 评论量
+- generic: "472"
+- heading "种草价值" [level=2]
+- textbox
+- generic: 数据范围：
+- generic: 近90天
+- generic: 商单视频平均看后搜次数
+- generic: 1,000 - 5,000
+- generic: 优于
+- generic: 75%
+- generic: 同类型达人
+- generic: 商单视频看后搜率
+- generic: 0.1% - 0.25%
+- generic: 优于
+- generic: 50%
+- generic: 同类型达人
+- generic: 商单视频小蓝词点击率
+- generic: 1%
+- generic: 个人视频平均看后搜次数
+- generic: 1,000 - 5,000
+- generic: 优于
+- generic: 90%
+- generic: 同类型达人
+- generic: 个人视频看后搜率
+- generic: 0.1% - 0.25%
+- generic: 优于
+- generic: 90%
+- generic: 同类型达人
+- generic: 个人视频小蓝词点击率
+- generic: 1%
+- generic: A3增长数
+- generic: 20,000 - 100,000
+- generic: 优于
+- generic: 90%
+- generic: 同类型达人
+- generic: 进店成本
+- generic: "-"
+- generic: 优秀种草视频
+- generic: "女神不回信息？三分钟变帅之让她主动找我！ #变帅 #希思黎全能乳液 #全能乳液升级版"
+- generic: 播放量
+- generic: 314w
+- generic: 点赞量
+- generic: 2.2w
+- generic: 评论量
+- generic: "500"
+- generic: "原来发型也有半永久…#男士发型 #理然 #理然黑金定型喷雾 @DOU+小助手"
+- generic: 播放量
+- generic: 840.9w
+- generic: 点赞量
+- generic: 4.2w
+- generic: 评论量
+- generic: 1,002
+- heading "转化价值" [level=2]
+- textbox
+- generic: 数据范围：
+- generic: 近90天
+- generic: 相关视频数
+- generic: "2"
+- generic: 播放中位数
+- generic: 264w
+- generic: 组件点击量
+- generic: 3万-5万
+- generic: 组件点击率
+- generic: 2%-4%
+- generic: CPC
+- generic: "0"
+- generic: 带货商品数
+- generic: "2"
+- generic: 平均销售额
+- generic: 10万-20万
+- generic: 带货商品价格
+- generic: 100-300
+- generic: GPM
+- generic: 50-100
+- generic: 抖音小店带货分析
+- table:
+  - rowgroup:
+    - row "品类名称 销售额 销售额占比":
+      - columnheader "品类名称":
+        - generic: 品类名称
+      - columnheader "销售额":
+        - generic: 销售额
+      - columnheader "销售额占比":
+        - generic: 销售额占比
+- table:
+  - rowgroup:
+    - row "个护家清 ¥3000-1万 100%":
+      - cell "个护家清":
+        - generic: 个护家清
+      - cell "¥3000-1万":
+        - generic: ¥3000-1万
+      - cell "100%":
+        - generic: 100%
+- generic: 转化视频
+- group "checkbox-group":
+  - checkbox "相关视频数据":
+    - checkbox "相关视频数据"
+    - generic: 相关视频数据
+  - checkbox "相关商品数据" [checked]:
+    - checkbox "相关商品数据" [checked]
+    - generic: 相关商品数据
+- text:  
+- table:
+  - rowgroup:
+    - row "商品信息 商品类目 价格(¥) 关联视频数 销售额区间(¥)":
+      - columnheader "商品信息":
+        - generic: 商品信息
+      - columnheader "商品类目":
+        - generic: 商品类目
+      - columnheader "价格(¥)":
+        - generic: 价格(¥)
+      - columnheader "关联视频数":
+        - generic: 关联视频数
+      - columnheader "销售额区间(¥)":
+        - generic: 销售额区间(¥)
+- table:
+  - rowgroup:
+    - row "【官媒推荐】海洋至尊双态发泥喷雾男士造型蓬松水发泥二合一留香 个护家清 79.9 1 10万以上":
+      - cell "【官媒推荐】海洋至尊双态发泥喷雾男士造型蓬松水发泥二合一留香":
+        - generic: 【官媒推荐】海洋至尊双态发泥喷雾男士造型蓬松水发泥二合一留香
+      - cell "个护家清":
+        - generic: 个护家清
+      - cell "79.9":
+        - generic: "79.9"
+      - cell "1":
+        - generic: "1"
+      - cell "10万以上":
+        - generic: 10万以上
+    - row "【双11抢先购】海洋至尊三棱镜洗面奶男士长效控油祛痘去黑头洁面露 个护家清 119.9 1 5万-10万":
+      - cell "【双11抢先购】海洋至尊三棱镜洗面奶男士长效控油祛痘去黑头洁面露":
+        - generic: 【双11抢先购】海洋至尊三棱镜洗面奶男士长效控油祛痘去黑头洁面露
+      - cell "个护家清":
+        - generic: 个护家清
+      - cell "119.9":
+        - generic: "119.9"
+      - cell "1":
+        - generic: "1"
+      - cell "5万-10万":
+        - generic: 5万-10万
+- button "" [disabled]:
+  - generic: 
+- list:
+  - listitem: "1"
+- button "" [disabled]:
+  - generic: 
+- generic: 共 2 条

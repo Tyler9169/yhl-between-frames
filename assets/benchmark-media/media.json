@@ -1,0 +1,33 @@
+{
+  "yang": {
+    "title": "底层逻辑解构鸡肉，理解胸、腿、翅、杂的区别和做法，不用死记硬背",
+    "name": "杨光_建厨师",
+    "url": "https://www.bilibili.com/video/BV1MNNj6kEtT/",
+    "account": "https://space.bilibili.com/21950148",
+    "cover": "assets/benchmark-media/yang-cover.jpg",
+    "avatar": "assets/benchmark-media/yang-avatar.jpg"
+  },
+  "tiger": {
+    "title": "老抽越浓稠，上色就越好吗？从发酵原理到炒牛河实测",
+    "name": "硬核料理男子Tiger",
+    "url": "https://www.bilibili.com/video/BV1gt896UEUh/",
+    "account": "https://space.bilibili.com/12383027",
+    "cover": "assets/benchmark-media/tiger-cover.jpg",
+    "avatar": "assets/benchmark-media/tiger-avatar.jpg"
+  },
+  "will": {
+    "title": "🔥我把大黄鱼做成了米其林！",
+    "name": "主厨Will",
+    "url": "https://www.bilibili.com/video/BV1tUVe6yE7f/",
+    "account": "https://space.bilibili.com/286124890",
+    "cover": "assets/benchmark-media/will-cover.jpg",
+    "avatar": "assets/benchmark-media/will-avatar.jpg"
+  },
+  "chris": {
+    "title": "Is Basting Secretly B*llshit?",
+    "name": "Chris Young",
+    "url": "https://www.youtube.com/watch?v=3FHxYig9o1Y",
+    "account": "https://www.youtube.com/@ChrisYoungCooks",
+    "cover": "assets/benchmark-media/chris-cover.jpg"
+  }
+}

@@ -1,0 +1,16 @@
+'use strict';
+document.addEventListener('DOMContentLoaded',()=>{
+ if(document.body.dataset.account!=='gaohan')return;
+ const $=s=>document.querySelector(s);
+ const ticker=document.createElement('div');ticker.className='ga-ticker';ticker.setAttribute('aria-hidden','true');ticker.innerHTML='<div class="ga-ticker-track">'+Array(4).fill('<span>Ingredients · Technique · Flavour · 食材 · 技法 · 风味 ·</span>').join('')+'</div>';$('.ga-kitchen-story').after(ticker);
+ const main=$('main');
+ const chapters=[['01','THE WORK / 作品','从一道菜开始',['timeline']],['02','THE THINKING / 表达','读懂作品背后的判断',['ga-overview','ga-position','ga-evidence']],['03','BILIBILI / 长内容','沿着一个问题，继续往里走',['ga-bilibili','ga-bili-audience','ga-platforms']],['04','THE EVIDENCE / 数据','让每一个判断，有据可查',['ga-diagnosis','performance','account','business','ledger','xingtu-evidence']],['05','THE NEXT / 下一步','把观察，变成下一次尝试',['ga-plan','ga-review','sources']]];
+ chapters.forEach(([number,en,title,ids])=>{const group=document.createElement('div');group.className='ga-chapter';const head=document.createElement('div');head.className='ga-chapter-head';head.innerHTML=`<span class="ga-chapter-number" aria-hidden="true">${number}</span><div><p>${en}</p><h2>${title}</h2></div>`;group.append(head);ids.forEach(id=>{const section=document.getElementById(id);if(section)group.append(section)});main.append(group)});
+ // Tables keep their real columns; make their horizontal scroll affordance explicit.
+ document.querySelectorAll('.table-wrap,.xt-table-wrap').forEach((wrap,i)=>{wrap.tabIndex=0;wrap.setAttribute('role','region');wrap.setAttribute('aria-label','可横向滚动的数据表 '+(i+1));const hint=document.createElement('p');hint.className='ga-table-hint';hint.textContent='左右滑动查看完整表格 ↔';wrap.before(hint)});
+ const footer=$('footer');footer.className='ga-research-footer';footer.innerHTML='<div><strong>高寒 · 厨房笔记</strong>独立账号研究 · 非官方主页<br>资料快照：2026.10.14—10.16 · 设计更新：2026.10.22</div><div class="ga-footer-links"><a href="#timeline">翻阅作品 ↗</a><a href="#sources">来源与范围 ↗</a><a href="#">回到顶部 ↑</a></div>';
+ // Enlarge static chapter headings on entry; keep portrait pixels completely still.
+ const reduced=matchMedia('(prefers-reduced-motion: reduce)');
+ if(!reduced.matches&&'IntersectionObserver' in window){document.body.classList.add('journal-motion');const observer=new IntersectionObserver(entries=>entries.forEach(entry=>{if(entry.isIntersecting){entry.target.classList.add('journal-visible');observer.unobserve(entry.target)}}),{threshold:.08,rootMargin:'0px 0px 30px 0px'});document.querySelectorAll('.ga-chapter-head,.ga-story-heading,.ga-story-note,.ga-story-photo,main section>h2,.ga-case,.ga-grid article,.ga-bili-card').forEach((node,i)=>{node.classList.add('journal-reveal');node.style.setProperty('--reveal-delay',String(i%2*65)+'ms');observer.observe(node)});reduced.addEventListener('change',event=>{if(event.matches){document.body.classList.remove('journal-motion');observer.disconnect()}})}
+ document.querySelectorAll('dialog').forEach(dialog=>{dialog.addEventListener('click',event=>{if(event.target!==dialog)return;const r=dialog.getBoundingClientRect();if(event.clientX<r.left||event.clientX>r.right||event.clientY<r.top||event.clientY>r.bottom)dialog.close()})});
+});

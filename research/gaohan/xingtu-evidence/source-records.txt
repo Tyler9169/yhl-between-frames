@@ -1,0 +1,2134 @@
+鞑厨高寒 · 星图可见页面记录
+采集日期：2026-10-14
+
+## 创作能力 · 播放量
+口径：平台固定：最新15条，全部视频，未排除营销流量
+
+- tablist:
+  - tab "达人概览":
+    - generic: 达人概览
+  - tab "商业能力":
+    - generic: 商业能力
+  - tab "创作能力" [selected]:
+    - generic: 创作能力
+  - tab "履约能力":
+    - generic: 履约能力
+  - tab "连接用户":
+    - generic: 连接用户
+- tabpanel "创作能力"
+- heading "最新15个视频表现柱状图" [level=3]
+- group "checkbox-group":
+  - checkbox "排除营销流量"
+  - generic: 排除营销流量
+- group "checkbox-group":
+  - checkbox "全部" [checked]:
+    - checkbox "全部" [checked]
+    - generic: 全部
+  - checkbox "个人视频":
+    - checkbox "个人视频"
+    - generic: 个人视频
+  - checkbox "星图视频":
+    - checkbox "星图视频"
+    - generic: 星图视频
+- generic: 播放量
+- generic: 点赞量
+- generic: 评论量
+- generic: 转发量
+- generic: 结果概览
+- generic: 最新15个视频中最低播放量
+- generic: 6.9w
+- generic: 最高播放量
+- generic: 138.2w
+- generic: 播放量均值为
+- generic: 49w
+- generic: 个人视频
+- generic: 星图视频
+- paragraph: 均值49w
+- heading "全部视频" [level=3]
+- group "checkbox-group":
+  - checkbox "全部" [checked]:
+    - checkbox "全部" [checked]
+    - generic: 全部
+  - checkbox "个人视频":
+    - checkbox "个人视频"
+    - generic: 个人视频
+  - checkbox "星图视频":
+    - checkbox "星图视频"
+    - generic: 星图视频
+- textbox "请输入关键词搜索"
+- textbox
+- textbox "开始日期"
+- generic: ~
+- textbox "结束日期"
+- generic: 全部 (16)
+- generic: 减脂美食 (1)
+- generic: 夏日饮品 (1)
+- generic: 家常菜教程 (1)
+- generic: 海鲜烹饪 (1)
+- generic: 蔬菜美食 (1)
+- generic: 饮品制作 (1)
+- generic: 其他 (13)
+- generic: 【活动】花雅联名活动抽奖公布 恭喜0329、0331、0492、0519、0734、0860这六位幸运的朋友，获得喜鹊派课堂·开放厨房一日集中体验。 记得带上你的兑奖凭证（三个都需要）： 1.手持奖券拍一张照 2.订单编号 3.手机号码 找到你下单购买平台的花雅客服进行名额兑换（本活动不含机酒）。 最终兑奖截止时间：2026年12月1日。大家尽早找客服核验，尽早来玩啊！！
+- generic: 播放量
+- generic: 6.9w
+- generic: 点赞量
+- generic: 1,351
+- generic: 评论量
+- generic: "31"
+- generic: 土豆的国外花样
+- generic: 播放量
+- generic: 15.3w
+- generic: 点赞量
+- generic: 5,905
+- generic: 评论量
+- generic: "47"
+- generic: 怎么将一堆叶子卖出去...
+- generic: 蔬菜美食
+- generic: 减脂美食
+- generic: 播放量
+- generic: 29.2w
+- generic: 点赞量
+- generic: 1.3w
+- generic: 评论量
+- generic: "137"
+- generic: 【摆盘技巧03】摆盘重要思路：主题性
+- generic: 海鲜烹饪
+- generic: 家常菜教程
+- generic: 播放量
+- generic: 10.6w
+- generic: 点赞量
+- generic: 3,250
+- generic: 评论量
+- generic: "34"
+- generic: 没有美术背景，怎么摆盘
+- generic: 播放量
+- generic: 18.6w
+- generic: 点赞量
+- generic: 6,269
+- generic: 评论量
+- generic: "74"
+- generic: 食物太丑，再好吃也减分
+- generic: 播放量
+- generic: 31.4w
+- generic: 点赞量
+- generic: 1.4w
+- generic: 评论量
+- generic: "178"
+- generic: 只用100元，做一大餐意大利菜
+- generic: 播放量
+- generic: 82.6w
+- generic: 点赞量
+- generic: 3.5w
+- generic: 评论量
+- generic: "293"
+- generic: 联名活动｜用运气打开鞑厨的课堂厨房 【重要】参与活动方式：主页点开橱窗，购买关联产品 9月我们会发布本次活动的开奖视频，随机抽取幸运编号。被抽中编号的朋友将有机会获得参加之后“鞑厨高寒课堂厨房”的体验名额。参与抽奖的朋友请妥善保存好此卡片！等不及在课堂见到你了！ 本活动时间： 2026年7月1日-8月31日。 卡片随箱发放1张，发完为止。
+- generic: 饮品制作
+- generic: 夏日饮品
+- generic: 播放量
+- generic: 23.8w
+- generic: 点赞量
+- generic: 5,916
+- generic: 评论量
+- generic: "77"
+- button "" [disabled]:
+  - generic: 
+- list:
+  - listitem: "1"
+  - listitem: "2"
+- button "":
+  - generic: 
+
+## 创作能力 · 点赞量
+口径：平台固定：最新15条，全部视频，未排除营销流量
+
+- tablist:
+  - tab "达人概览":
+    - generic: 达人概览
+  - tab "商业能力":
+    - generic: 商业能力
+  - tab "创作能力" [selected]:
+    - generic: 创作能力
+  - tab "履约能力":
+    - generic: 履约能力
+  - tab "连接用户":
+    - generic: 连接用户
+- tabpanel "创作能力"
+- heading "最新15个视频表现柱状图" [level=3]
+- group "checkbox-group":
+  - checkbox "排除营销流量"
+  - generic: 排除营销流量
+- group "checkbox-group":
+  - checkbox "全部" [checked]:
+    - checkbox "全部" [checked]
+    - generic: 全部
+  - checkbox "个人视频":
+    - checkbox "个人视频"
+    - generic: 个人视频
+  - checkbox "星图视频":
+    - checkbox "星图视频"
+    - generic: 星图视频
+- generic: 播放量
+- generic: 点赞量
+- generic: 评论量
+- generic: 转发量
+- generic: 结果概览
+- generic: 最新15个视频中最低点赞量
+- generic: "1351"
+- generic: 最高点赞量
+- generic: 5.2w
+- generic: 点赞量均值为
+- generic: 1.9w
+- generic: 个人视频
+- generic: 星图视频
+- paragraph: 均值1.9w
+- heading "全部视频" [level=3]
+- group "checkbox-group":
+  - checkbox "全部" [checked]:
+    - checkbox "全部" [checked]
+    - generic: 全部
+  - checkbox "个人视频":
+    - checkbox "个人视频"
+    - generic: 个人视频
+  - checkbox "星图视频":
+    - checkbox "星图视频"
+    - generic: 星图视频
+- textbox "请输入关键词搜索"
+- textbox
+- textbox "开始日期"
+- generic: ~
+- textbox "结束日期"
+- generic: 全部 (16)
+- generic: 减脂美食 (1)
+- generic: 夏日饮品 (1)
+- generic: 家常菜教程 (1)
+- generic: 海鲜烹饪 (1)
+- generic: 蔬菜美食 (1)
+- generic: 饮品制作 (1)
+- generic: 其他 (13)
+- generic: 【活动】花雅联名活动抽奖公布 恭喜0329、0331、0492、0519、0734、0860这六位幸运的朋友，获得喜鹊派课堂·开放厨房一日集中体验。 记得带上你的兑奖凭证（三个都需要）： 1.手持奖券拍一张照 2.订单编号 3.手机号码 找到你下单购买平台的花雅客服进行名额兑换（本活动不含机酒）。 最终兑奖截止时间：2026年12月1日。大家尽早找客服核验，尽早来玩啊！！
+- generic: 播放量
+- generic: 6.9w
+- generic: 点赞量
+- generic: 1,351
+- generic: 评论量
+- generic: "31"
+- generic: 土豆的国外花样
+- generic: 播放量
+- generic: 15.3w
+- generic: 点赞量
+- generic: 5,905
+- generic: 评论量
+- generic: "47"
+- generic: 怎么将一堆叶子卖出去...
+- generic: 蔬菜美食
+- generic: 减脂美食
+- generic: 播放量
+- generic: 29.2w
+- generic: 点赞量
+- generic: 1.3w
+- generic: 评论量
+- generic: "137"
+- generic: 【摆盘技巧03】摆盘重要思路：主题性
+- generic: 海鲜烹饪
+- generic: 家常菜教程
+- generic: 播放量
+- generic: 10.6w
+- generic: 点赞量
+- generic: 3,250
+- generic: 评论量
+- generic: "34"
+- generic: 没有美术背景，怎么摆盘
+- generic: 播放量
+- generic: 18.6w
+- generic: 点赞量
+- generic: 6,269
+- generic: 评论量
+- generic: "74"
+- generic: 食物太丑，再好吃也减分
+- generic: 播放量
+- generic: 31.4w
+- generic: 点赞量
+- generic: 1.4w
+- generic: 评论量
+- generic: "178"
+- generic: 只用100元，做一大餐意大利菜
+- generic: 播放量
+- generic: 82.6w
+- generic: 点赞量
+- generic: 3.5w
+- generic: 评论量
+- generic: "293"
+- generic: 联名活动｜用运气打开鞑厨的课堂厨房 【重要】参与活动方式：主页点开橱窗，购买关联产品 9月我们会发布本次活动的开奖视频，随机抽取幸运编号。被抽中编号的朋友将有机会获得参加之后“鞑厨高寒课堂厨房”的体验名额。参与抽奖的朋友请妥善保存好此卡片！等不及在课堂见到你了！ 本活动时间： 2026年7月1日-8月31日。 卡片随箱发放1张，发完为止。
+- generic: 饮品制作
+- generic: 夏日饮品
+- generic: 播放量
+- generic: 23.8w
+- generic: 点赞量
+- generic: 5,916
+- generic: 评论量
+- generic: "77"
+- button "" [disabled]:
+  - generic: 
+- list:
+  - listitem: "1"
+  - listitem: "2"
+- button "":
+  - generic: 
+
+## 创作能力 · 评论量
+口径：平台固定：最新15条，全部视频，未排除营销流量
+
+- tablist:
+  - tab "达人概览":
+    - generic: 达人概览
+  - tab "商业能力":
+    - generic: 商业能力
+  - tab "创作能力" [selected]:
+    - generic: 创作能力
+  - tab "履约能力":
+    - generic: 履约能力
+  - tab "连接用户":
+    - generic: 连接用户
+- tabpanel "创作能力"
+- heading "最新15个视频表现柱状图" [level=3]
+- group "checkbox-group":
+  - checkbox "排除营销流量"
+  - generic: 排除营销流量
+- group "checkbox-group":
+  - checkbox "全部" [checked]:
+    - checkbox "全部" [checked]
+    - generic: 全部
+  - checkbox "个人视频":
+    - checkbox "个人视频"
+    - generic: 个人视频
+  - checkbox "星图视频":
+    - checkbox "星图视频"
+    - generic: 星图视频
+- generic: 播放量
+- generic: 点赞量
+- generic: 评论量
+- generic: 转发量
+- generic: 结果概览
+- generic: 最新15个视频中最低评论量
+- generic: "31"
+- generic: 最高评论量
+- generic: "397"
+- generic: 评论量均值为
+- generic: "172"
+- generic: 个人视频
+- generic: 星图视频
+- paragraph: 均值172
+- heading "全部视频" [level=3]
+- group "checkbox-group":
+  - checkbox "全部" [checked]:
+    - checkbox "全部" [checked]
+    - generic: 全部
+  - checkbox "个人视频":
+    - checkbox "个人视频"
+    - generic: 个人视频
+  - checkbox "星图视频":
+    - checkbox "星图视频"
+    - generic: 星图视频
+- textbox "请输入关键词搜索"
+- textbox
+- textbox "开始日期"
+- generic: ~
+- textbox "结束日期"
+- generic: 全部 (16)
+- generic: 减脂美食 (1)
+- generic: 夏日饮品 (1)
+- generic: 家常菜教程 (1)
+- generic: 海鲜烹饪 (1)
+- generic: 蔬菜美食 (1)
+- generic: 饮品制作 (1)
+- generic: 其他 (13)
+- generic: 【活动】花雅联名活动抽奖公布 恭喜0329、0331、0492、0519、0734、0860这六位幸运的朋友，获得喜鹊派课堂·开放厨房一日集中体验。 记得带上你的兑奖凭证（三个都需要）： 1.手持奖券拍一张照 2.订单编号 3.手机号码 找到你下单购买平台的花雅客服进行名额兑换（本活动不含机酒）。 最终兑奖截止时间：2026年12月1日。大家尽早找客服核验，尽早来玩啊！！
+- generic: 播放量
+- generic: 6.9w
+- generic: 点赞量
+- generic: 1,351
+- generic: 评论量
+- generic: "31"
+- generic: 土豆的国外花样
+- generic: 播放量
+- generic: 15.3w
+- generic: 点赞量
+- generic: 5,905
+- generic: 评论量
+- generic: "47"
+- generic: 怎么将一堆叶子卖出去...
+- generic: 蔬菜美食
+- generic: 减脂美食
+- generic: 播放量
+- generic: 29.2w
+- generic: 点赞量
+- generic: 1.3w
+- generic: 评论量
+- generic: "137"
+- generic: 【摆盘技巧03】摆盘重要思路：主题性
+- generic: 海鲜烹饪
+- generic: 家常菜教程
+- generic: 播放量
+- generic: 10.6w
+- generic: 点赞量
+- generic: 3,250
+- generic: 评论量
+- generic: "34"
+- generic: 没有美术背景，怎么摆盘
+- generic: 播放量
+- generic: 18.6w
+- generic: 点赞量
+- generic: 6,269
+- generic: 评论量
+- generic: "74"
+- generic: 食物太丑，再好吃也减分
+- generic: 播放量
+- generic: 31.4w
+- generic: 点赞量
+- generic: 1.4w
+- generic: 评论量
+- generic: "178"
+- generic: 只用100元，做一大餐意大利菜
+- generic: 播放量
+- generic: 82.6w
+- generic: 点赞量
+- generic: 3.5w
+- generic: 评论量
+- generic: "293"
+- generic: 联名活动｜用运气打开鞑厨的课堂厨房 【重要】参与活动方式：主页点开橱窗，购买关联产品 9月我们会发布本次活动的开奖视频，随机抽取幸运编号。被抽中编号的朋友将有机会获得参加之后“鞑厨高寒课堂厨房”的体验名额。参与抽奖的朋友请妥善保存好此卡片！等不及在课堂见到你了！ 本活动时间： 2026年7月1日-8月31日。 卡片随箱发放1张，发完为止。
+- generic: 饮品制作
+- generic: 夏日饮品
+- generic: 播放量
+- generic: 23.8w
+- generic: 点赞量
+- generic: 5,916
+- generic: 评论量
+- generic: "77"
+- button "" [disabled]:
+  - generic: 
+- list:
+  - listitem: "1"
+  - listitem: "2"
+- button "":
+  - generic: 
+
+## 创作能力 · 转发量
+口径：平台固定：最新15条，全部视频，未排除营销流量
+
+- tablist:
+  - tab "达人概览":
+    - generic: 达人概览
+  - tab "商业能力":
+    - generic: 商业能力
+  - tab "创作能力" [selected]:
+    - generic: 创作能力
+  - tab "履约能力":
+    - generic: 履约能力
+  - tab "连接用户":
+    - generic: 连接用户
+- tabpanel "创作能力"
+- heading "最新15个视频表现柱状图" [level=3]
+- group "checkbox-group":
+  - checkbox "排除营销流量"
+  - generic: 排除营销流量
+- group "checkbox-group":
+  - checkbox "全部" [checked]:
+    - checkbox "全部" [checked]
+    - generic: 全部
+  - checkbox "个人视频":
+    - checkbox "个人视频"
+    - generic: 个人视频
+  - checkbox "星图视频":
+    - checkbox "星图视频"
+    - generic: 星图视频
+- generic: 播放量
+- generic: 点赞量
+- generic: 评论量
+- generic: 转发量
+- generic: 结果概览
+- generic: 最新15个视频中最低转发量
+- generic: "28"
+- generic: 最高转发量
+- generic: "4329"
+- generic: 转发量均值为
+- generic: "1491"
+- generic: 个人视频
+- generic: 星图视频
+- paragraph: 均值1491
+- heading "全部视频" [level=3]
+- group "checkbox-group":
+  - checkbox "全部" [checked]:
+    - checkbox "全部" [checked]
+    - generic: 全部
+  - checkbox "个人视频":
+    - checkbox "个人视频"
+    - generic: 个人视频
+  - checkbox "星图视频":
+    - checkbox "星图视频"
+    - generic: 星图视频
+- textbox "请输入关键词搜索"
+- textbox
+- textbox "开始日期"
+- generic: ~
+- textbox "结束日期"
+- generic: 全部 (16)
+- generic: 减脂美食 (1)
+- generic: 夏日饮品 (1)
+- generic: 家常菜教程 (1)
+- generic: 海鲜烹饪 (1)
+- generic: 蔬菜美食 (1)
+- generic: 饮品制作 (1)
+- generic: 其他 (13)
+- generic: 【活动】花雅联名活动抽奖公布 恭喜0329、0331、0492、0519、0734、0860这六位幸运的朋友，获得喜鹊派课堂·开放厨房一日集中体验。 记得带上你的兑奖凭证（三个都需要）： 1.手持奖券拍一张照 2.订单编号 3.手机号码 找到你下单购买平台的花雅客服进行名额兑换（本活动不含机酒）。 最终兑奖截止时间：2026年12月1日。大家尽早找客服核验，尽早来玩啊！！
+- generic: 播放量
+- generic: 6.9w
+- generic: 点赞量
+- generic: 1,351
+- generic: 评论量
+- generic: "31"
+- generic: 土豆的国外花样
+- generic: 播放量
+- generic: 15.3w
+- generic: 点赞量
+- generic: 5,905
+- generic: 评论量
+- generic: "47"
+- generic: 怎么将一堆叶子卖出去...
+- generic: 蔬菜美食
+- generic: 减脂美食
+- generic: 播放量
+- generic: 29.2w
+- generic: 点赞量
+- generic: 1.3w
+- generic: 评论量
+- generic: "137"
+- generic: 【摆盘技巧03】摆盘重要思路：主题性
+- generic: 海鲜烹饪
+- generic: 家常菜教程
+- generic: 播放量
+- generic: 10.6w
+- generic: 点赞量
+- generic: 3,250
+- generic: 评论量
+- generic: "34"
+- generic: 没有美术背景，怎么摆盘
+- generic: 播放量
+- generic: 18.6w
+- generic: 点赞量
+- generic: 6,269
+- generic: 评论量
+- generic: "74"
+- generic: 食物太丑，再好吃也减分
+- generic: 播放量
+- generic: 31.4w
+- generic: 点赞量
+- generic: 1.4w
+- generic: 评论量
+- generic: "178"
+- generic: 只用100元，做一大餐意大利菜
+- generic: 播放量
+- generic: 82.6w
+- generic: 点赞量
+- generic: 3.5w
+- generic: 评论量
+- generic: "293"
+- generic: 联名活动｜用运气打开鞑厨的课堂厨房 【重要】参与活动方式：主页点开橱窗，购买关联产品 9月我们会发布本次活动的开奖视频，随机抽取幸运编号。被抽中编号的朋友将有机会获得参加之后“鞑厨高寒课堂厨房”的体验名额。参与抽奖的朋友请妥善保存好此卡片！等不及在课堂见到你了！ 本活动时间： 2026年7月1日-8月31日。 卡片随箱发放1张，发完为止。
+- generic: 饮品制作
+- generic: 夏日饮品
+- generic: 播放量
+- generic: 23.8w
+- generic: 点赞量
+- generic: 5,916
+- generic: 评论量
+- generic: "77"
+- button "" [disabled]:
+  - generic: 
+- list:
+  - listitem: "1"
+  - listitem: "2"
+- button "":
+  - generic: 
+
+## 商业能力完整栏目 · 1
+口径：近90天，个人视频，未排除营销流量；商单暂无数据
+
+- tablist:
+  - tab "达人概览":
+    - generic: 达人概览
+  - tab "商业能力" [selected]:
+    - generic: 商业能力
+  - tab "创作能力":
+    - generic: 创作能力
+  - tab "履约能力":
+    - generic: 履约能力
+  - tab "连接用户":
+    - generic: 连接用户
+- tabpanel "商业能力"
+- heading "传播价值" [level=2]
+- generic: 内容数据
+- generic: 该达人近90天内暂无商单数据
+- group "checkbox-group":
+  - checkbox "排除营销流量"
+  - generic: 排除营销流量
+- group "checkbox-group":
+  - checkbox "个人视频" [checked]:
+    - checkbox "个人视频" [checked]
+    - generic: 个人视频
+  - checkbox "星图视频" [disabled]:
+    - checkbox "星图视频" [disabled]
+    - generic: 星图视频
+- textbox
+- generic: 数据范围：
+- generic: 近90天
+- generic: 播放量中位数
+- generic: 14w
+- generic: 优于
+- generic: 98.96%
+- generic: 同类型达人
+- generic: 完播率
+- generic: 3.3%
+- generic: 优于
+- generic: 9.75%
+- generic: 同类型达人
+- generic: 互动率
+- generic: 5.2%
+- generic: 优于
+- generic: 72.76%
+- generic: 同类型达人
+- generic: 发布作品
+- generic: "6"
+- generic: 平均时长
+- generic: 461s
+- generic: 平均点赞
+- generic: 6,214
+- generic: 平均评论
+- generic: "83"
+- generic: 平均转发
+- generic: 1,265
+- generic: 性价比/效果预估
+- checkbox "排除营销流量"
+- generic: 排除营销流量
+- textbox
+- generic: 视频类型：
+- generic: 植入视频
+- generic: 预期CPM
+- generic: "419.2"
+- generic: 预期CPE
+- generic: "8.7"
+- generic: 预期播放量
+- generic: 14.8w
+- generic: 爆文率
+- generic: "-"
+- generic: 优秀传播视频
+- generic: 怎么将一堆叶子卖出去...
+- generic: 播放量
+- generic: 29.2w
+- generic: 点赞量
+- generic: 1.3w
+- generic: 评论量
+- generic: "137"
+- generic: 食物太丑，再好吃也减分
+- generic: 播放量
+- generic: 31.4w
+- generic: 点赞量
+- generic: 1.4w
+- generic: 评论量
+- generic: "178"
+- generic: 【活动】花雅联名活动抽奖公布 恭喜0329、0331、0492、0519、0734、0860这六位幸运的朋友，获得喜鹊派课堂·开放厨房一日集中体验。 记得带上你的兑奖凭证（三个都需要）： 1.手持奖券拍一张照 2.订单编号 3.手机号码 找到你下单购买平台的花雅客服进行名额兑换（本活动不含机酒）。 最终兑奖截止时间：2026年12月1日。大家尽早找客服核验，尽早来玩啊！！
+- generic: 播放量
+- generic: 6.9w
+- generic: 点赞量
+- generic: 1,351
+- generic: 评论量
+- generic: "31"
+- generic: 土豆的国外花样
+- generic: 播放量
+- generic: 15.3w
+- generic: 点赞量
+- generic: 5,905
+- generic: 评论量
+- generic: "47"
+- heading "种草价值" [level=2]
+- textbox
+- generic: 数据范围：
+- generic: 近90天
+- generic: 该达人近90天内暂无商单数据
+- heading "转化价值" [level=2]
+- textbox
+- generic: 数据范围：
+- generic: 近90天
+- generic: 该达人近90天内商单中暂未挂载组件
+
+## 履约能力与行业图表 · 1
+口径：近90天
+
+- tablist:
+  - tab "达人概览":
+    - generic: 达人概览
+  - tab "商业能力":
+    - generic: 商业能力
+  - tab "创作能力":
+    - generic: 创作能力
+  - tab "履约能力" [selected]:
+    - generic: 履约能力
+  - tab "连接用户":
+    - generic: 连接用户
+- tabpanel "履约能力"
+- heading "履约能力分析" [level=2]
+- textbox
+- generic: 数据范围：
+- generic: 近90天
+- generic: 48h消息回复率
+- heading "0" [level=2]
+- generic: "%"
+- generic: 好评率
+- heading "-" [level=2]
+- generic: 信用分
+- heading "70" [level=2]
+- generic: 信用普通
+- generic: 合作行业数
+- heading "-" [level=2]
+- generic: 合作商单数
+- heading "0" [level=2]
+- generic: 进行中任务数
+- heading "0" [level=2]
+- generic: 最大同时进行任务数
+- heading "-" [level=2]
+- generic: 合作行业商单分析
+- generic: 暂无数据
+- generic: 合作行业播放量分析
+- generic: 暂无数据
+
+## 连接用户 · 趋势漏斗和观众画像 · 1
+口径：平台固定月度及30天环比，行业不限
+
+- tablist:
+  - tab "达人概览":
+    - generic: 达人概览
+  - tab "商业能力":
+    - generic: 商业能力
+  - tab "创作能力":
+    - generic: 创作能力
+  - tab "履约能力":
+    - generic: 履约能力
+  - tab "连接用户" [selected]:
+    - generic: 连接用户
+- tabpanel "连接用户"
+- heading "连接用户分布" [level=2]
+- textbox
+- generic: 行业：
+- generic: 不限
+- generic: 连接用户数
+- generic: 402,149
+- generic: 30天环比 -32.6%
+- generic: 了解
+- generic: 291,987
+- generic: 30天环比 -30.1%
+- generic: 兴趣
+- generic: 87,597
+- generic: 30天环比 -37.2%
+- generic: 喜欢
+- generic: 22,372
+- generic: 30天环比 -42.6%
+- generic: 追随
+- generic: "193"
+- generic: 30天环比 +18.4%
+- heading "连接用户趋势" [level=2]
+- heading "连接用户漏斗" [level=2]
+- generic: 洞察“达人”和“已观看视频的去重用户”之间的远近关系
+- button "查看全部":
+  - generic: 查看全部
+- generic: 了解
+- generic: 72.6%
+- generic: 29.2w
+- generic: 兴趣
+- generic: 21.8%
+- generic: 8.8w
+- generic: 喜欢
+- generic: 5.6%
+- generic: 2.2w
+- generic: 追随
+- generic: 0%
+- generic: "193"
+- heading "传播型达人" [level=2]
+- generic: 总结
+- paragraph:
+  - text: 月度连接总用户数
+  - strong: 40.2w，环比 -32.6%
+- paragraph:
+  - text: 位于行业内
+  - strong: TOP 50%
+- generic: 连接用户类型
+- paragraph:
+  - text: 触达用户
+  - strong: 18-23岁居多，男性居多
+- paragraph:
+  - text: 集中
+  - strong: 分布在一线城市
+
+## 连接用户 · 趋势漏斗和观众画像 · 2
+口径：平台固定月度及30天环比，行业不限
+
+- tablist:
+  - tab "达人概览":
+    - generic: 达人概览
+  - tab "商业能力":
+    - generic: 商业能力
+  - tab "创作能力":
+    - generic: 创作能力
+  - tab "履约能力":
+    - generic: 履约能力
+  - tab "连接用户" [selected]:
+    - generic: 连接用户
+- tabpanel "连接用户"
+- heading "连接用户分布" [level=2]
+- textbox
+- generic: 行业：
+- generic: 不限
+- generic: 连接用户数
+- generic: 402,149
+- generic: 30天环比 -32.6%
+- generic: 了解
+- generic: 291,987
+- generic: 30天环比 -30.1%
+- generic: 兴趣
+- generic: 87,597
+- generic: 30天环比 -37.2%
+- generic: 喜欢
+- generic: 22,372
+- generic: 30天环比 -42.6%
+- generic: 追随
+- generic: "193"
+- generic: 30天环比 +18.4%
+- heading "连接用户趋势" [level=2]
+- heading "连接用户漏斗" [level=2]
+- generic: 洞察“达人”和“已观看视频的去重用户”之间的远近关系
+- button "查看全部":
+  - generic: 查看全部
+- generic: 了解
+- generic: 72.6%
+- generic: 29.2w
+- generic: 兴趣
+- generic: 21.8%
+- generic: 8.8w
+- generic: 喜欢
+- generic: 5.6%
+- generic: 2.2w
+- generic: 追随
+- generic: 0%
+- generic: "193"
+- heading "传播型达人" [level=2]
+- generic: 总结
+- paragraph:
+  - text: 月度连接总用户数
+  - strong: 40.2w，环比 -32.6%
+- paragraph:
+  - text: 位于行业内
+  - strong: TOP 50%
+- generic: 连接用户类型
+- paragraph:
+  - text: 触达用户
+  - strong: 18-23岁居多，男性居多
+- paragraph:
+  - text: 集中
+  - strong: 分布在一线城市
+- generic: 连接用户来源
+- generic: 流量来源
+- generic: 内容一级标签
+- button "个人视频":
+  - generic: 个人视频
+- generic: 内容二级标签
+- button "美食":
+  - generic: 美食
+- generic: 连接用户画像
+- group "checkbox-group":
+  - checkbox "观众画像" [checked]:
+    - checkbox "观众画像" [checked]
+    - generic: 观众画像
+  - checkbox "粉丝画像":
+    - checkbox "粉丝画像"
+    - generic: 粉丝画像
+  - checkbox "铁粉画像":
+    - checkbox "铁粉画像"
+    - generic: 铁粉画像
+- paragraph: 性别分布
+- generic: 男性占比
+- generic: 76.4%
+- generic: 女性占比
+- generic: 23.6%
+- paragraph: 年龄分布
+- paragraph: 全国省份分布
+- text: 地域占比 TOP10
+- group "checkbox-group":
+  - checkbox "省份" [checked]:
+    - checkbox "省份" [checked]
+    - generic: 省份
+  - checkbox "城市":
+    - checkbox "城市"
+    - generic: 城市
+- paragraph: 城市等级分布
+- paragraph: 兴趣分布
+- paragraph: 八大人群占比
+- paragraph: 设备分布
+- generic: 加载中...
+
+## 连接用户 · 趋势漏斗和观众画像 · 3
+口径：平台固定月度及30天环比，行业不限
+
+- tablist:
+  - tab "达人概览":
+    - generic: 达人概览
+  - tab "商业能力":
+    - generic: 商业能力
+  - tab "创作能力":
+    - generic: 创作能力
+  - tab "履约能力":
+    - generic: 履约能力
+  - tab "连接用户" [selected]:
+    - generic: 连接用户
+- tabpanel "连接用户"
+- heading "连接用户分布" [level=2]
+- textbox
+- generic: 行业：
+- generic: 不限
+- generic: 连接用户数
+- generic: 402,149
+- generic: 30天环比 -32.6%
+- generic: 了解
+- generic: 291,987
+- generic: 30天环比 -30.1%
+- generic: 兴趣
+- generic: 87,597
+- generic: 30天环比 -37.2%
+- generic: 喜欢
+- generic: 22,372
+- generic: 30天环比 -42.6%
+- generic: 追随
+- generic: "193"
+- generic: 30天环比 +18.4%
+- heading "连接用户趋势" [level=2]
+- heading "连接用户漏斗" [level=2]
+- generic: 洞察“达人”和“已观看视频的去重用户”之间的远近关系
+- button "查看全部":
+  - generic: 查看全部
+- generic: 了解
+- generic: 72.6%
+- generic: 29.2w
+- generic: 兴趣
+- generic: 21.8%
+- generic: 8.8w
+- generic: 喜欢
+- generic: 5.6%
+- generic: 2.2w
+- generic: 追随
+- generic: 0%
+- generic: "193"
+- heading "传播型达人" [level=2]
+- generic: 总结
+- paragraph:
+  - text: 月度连接总用户数
+  - strong: 40.2w，环比 -32.6%
+- paragraph:
+  - text: 位于行业内
+  - strong: TOP 50%
+- generic: 连接用户类型
+- paragraph:
+  - text: 触达用户
+  - strong: 18-23岁居多，男性居多
+- paragraph:
+  - text: 集中
+  - strong: 分布在一线城市
+- generic: 连接用户来源
+- generic: 流量来源
+- generic: 内容一级标签
+- button "个人视频":
+  - generic: 个人视频
+- generic: 内容二级标签
+- button "美食":
+  - generic: 美食
+- generic: 连接用户画像
+- group "checkbox-group":
+  - checkbox "观众画像" [checked]:
+    - checkbox "观众画像" [checked]
+    - generic: 观众画像
+  - checkbox "粉丝画像":
+    - checkbox "粉丝画像"
+    - generic: 粉丝画像
+  - checkbox "铁粉画像":
+    - checkbox "铁粉画像"
+    - generic: 铁粉画像
+- paragraph: 性别分布
+- generic: 男性占比
+- generic: 76.4%
+- generic: 女性占比
+- generic: 23.6%
+- paragraph: 年龄分布
+- paragraph: 全国省份分布
+- text: 地域占比 TOP10
+- group "checkbox-group":
+  - checkbox "省份" [checked]:
+    - checkbox "省份" [checked]
+    - generic: 省份
+  - checkbox "城市":
+    - checkbox "城市"
+    - generic: 城市
+- paragraph: 城市等级分布
+- paragraph: 兴趣分布
+- paragraph: 八大人群占比
+- paragraph: 设备分布
+
+## 观众 · 城市分布
+口径：平台画像固定口径
+
+- tablist:
+  - tab "达人概览":
+    - generic: 达人概览
+  - tab "商业能力":
+    - generic: 商业能力
+  - tab "创作能力":
+    - generic: 创作能力
+  - tab "履约能力":
+    - generic: 履约能力
+  - tab "连接用户" [selected]:
+    - generic: 连接用户
+- tabpanel "连接用户"
+- heading "连接用户分布" [level=2]
+- textbox
+- generic: 行业：
+- generic: 不限
+- generic: 连接用户数
+- generic: 402,149
+- generic: 30天环比 -32.6%
+- generic: 了解
+- generic: 291,987
+- generic: 30天环比 -30.1%
+- generic: 兴趣
+- generic: 87,597
+- generic: 30天环比 -37.2%
+- generic: 喜欢
+- generic: 22,372
+- generic: 30天环比 -42.6%
+- generic: 追随
+- generic: "193"
+- generic: 30天环比 +18.4%
+- heading "连接用户趋势" [level=2]
+- heading "连接用户漏斗" [level=2]
+- generic: 洞察“达人”和“已观看视频的去重用户”之间的远近关系
+- button "查看全部":
+  - generic: 查看全部
+- generic: 了解
+- generic: 72.6%
+- generic: 29.2w
+- generic: 兴趣
+- generic: 21.8%
+- generic: 8.8w
+- generic: 喜欢
+- generic: 5.6%
+- generic: 2.2w
+- generic: 追随
+- generic: 0%
+- generic: "193"
+- heading "传播型达人" [level=2]
+- generic: 总结
+- paragraph:
+  - text: 月度连接总用户数
+  - strong: 40.2w，环比 -32.6%
+- paragraph:
+  - text: 位于行业内
+  - strong: TOP 50%
+- generic: 连接用户类型
+- paragraph:
+  - text: 触达用户
+  - strong: 18-23岁居多，男性居多
+- paragraph:
+  - text: 集中
+  - strong: 分布在一线城市
+- generic: 连接用户来源
+- generic: 流量来源
+- generic: 内容一级标签
+- button "个人视频":
+  - generic: 个人视频
+- generic: 内容二级标签
+- button "美食":
+  - generic: 美食
+- generic: 连接用户画像
+- group "checkbox-group":
+  - checkbox "观众画像" [checked]:
+    - checkbox "观众画像" [checked]
+    - generic: 观众画像
+  - checkbox "粉丝画像":
+    - checkbox "粉丝画像"
+    - generic: 粉丝画像
+  - checkbox "铁粉画像":
+    - checkbox "铁粉画像"
+    - generic: 铁粉画像
+- paragraph: 性别分布
+- generic: 男性占比
+- generic: 76.4%
+- generic: 女性占比
+- generic: 23.6%
+- paragraph: 年龄分布
+- paragraph: 全国省份分布
+- text: 地域占比 TOP10
+- group "checkbox-group":
+  - checkbox "省份":
+    - checkbox "省份"
+    - generic: 省份
+  - checkbox "城市" [checked]:
+    - checkbox "城市" [checked]
+    - generic: 城市
+- paragraph: 城市等级分布
+- paragraph: 兴趣分布
+- paragraph: 八大人群占比
+- paragraph: 设备分布
+
+## 连接用户 · 粉丝画像 · 1
+口径：平台画像固定口径
+
+- tablist:
+  - tab "达人概览":
+    - generic: 达人概览
+  - tab "商业能力":
+    - generic: 商业能力
+  - tab "创作能力":
+    - generic: 创作能力
+  - tab "履约能力":
+    - generic: 履约能力
+  - tab "连接用户" [selected]:
+    - generic: 连接用户
+- tabpanel "连接用户"
+- heading "连接用户分布" [level=2]
+- textbox
+- generic: 行业：
+- generic: 不限
+- generic: 连接用户数
+- generic: 402,149
+- generic: 30天环比 -32.6%
+- generic: 了解
+- generic: 291,987
+- generic: 30天环比 -30.1%
+- generic: 兴趣
+- generic: 87,597
+- generic: 30天环比 -37.2%
+- generic: 喜欢
+- generic: 22,372
+- generic: 30天环比 -42.6%
+- generic: 追随
+- generic: "193"
+- generic: 30天环比 +18.4%
+- heading "连接用户趋势" [level=2]
+- heading "连接用户漏斗" [level=2]
+- generic: 洞察“达人”和“已观看视频的去重用户”之间的远近关系
+- button "查看全部":
+  - generic: 查看全部
+- generic: 了解
+- generic: 72.6%
+- generic: 29.2w
+- generic: 兴趣
+- generic: 21.8%
+- generic: 8.8w
+- generic: 喜欢
+- generic: 5.6%
+- generic: 2.2w
+- generic: 追随
+- generic: 0%
+- generic: "193"
+- heading "传播型达人" [level=2]
+- generic: 总结
+- paragraph:
+  - text: 月度连接总用户数
+  - strong: 40.2w，环比 -32.6%
+- paragraph:
+  - text: 位于行业内
+  - strong: TOP 50%
+- generic: 连接用户类型
+- paragraph:
+  - text: 触达用户
+  - strong: 18-23岁居多，男性居多
+- paragraph:
+  - text: 集中
+  - strong: 分布在一线城市
+- generic: 连接用户来源
+- generic: 流量来源
+- generic: 内容一级标签
+- button "个人视频":
+  - generic: 个人视频
+- generic: 内容二级标签
+- button "美食":
+  - generic: 美食
+- generic: 连接用户画像
+- group "checkbox-group":
+  - checkbox "观众画像":
+    - checkbox "观众画像"
+    - generic: 观众画像
+  - checkbox "粉丝画像" [checked]:
+    - checkbox "粉丝画像" [checked]
+    - generic: 粉丝画像
+  - checkbox "铁粉画像":
+    - checkbox "铁粉画像"
+    - generic: 铁粉画像
+- paragraph: 性别分布
+- generic: 男性占比
+- generic: 84.4%
+- generic: 女性占比
+- generic: 15.6%
+- paragraph: 年龄分布
+- paragraph: 全国省份分布
+- text: 地域占比 TOP10
+- group "checkbox-group":
+  - checkbox "省份":
+    - checkbox "省份"
+    - generic: 省份
+  - checkbox "城市" [checked]:
+    - checkbox "城市" [checked]
+    - generic: 城市
+- paragraph: 城市等级分布
+- paragraph: 兴趣分布
+- paragraph: 八大人群占比
+- paragraph: 设备分布
+
+## 连接用户 · 铁粉画像 · 1
+口径：平台画像固定口径
+
+- tablist:
+  - tab "达人概览":
+    - generic: 达人概览
+  - tab "商业能力":
+    - generic: 商业能力
+  - tab "创作能力":
+    - generic: 创作能力
+  - tab "履约能力":
+    - generic: 履约能力
+  - tab "连接用户" [selected]:
+    - generic: 连接用户
+- tabpanel "连接用户"
+- heading "连接用户分布" [level=2]
+- textbox
+- generic: 行业：
+- generic: 不限
+- generic: 连接用户数
+- generic: 402,149
+- generic: 30天环比 -32.6%
+- generic: 了解
+- generic: 291,987
+- generic: 30天环比 -30.1%
+- generic: 兴趣
+- generic: 87,597
+- generic: 30天环比 -37.2%
+- generic: 喜欢
+- generic: 22,372
+- generic: 30天环比 -42.6%
+- generic: 追随
+- generic: "193"
+- generic: 30天环比 +18.4%
+- heading "连接用户趋势" [level=2]
+- heading "连接用户漏斗" [level=2]
+- generic: 洞察“达人”和“已观看视频的去重用户”之间的远近关系
+- button "查看全部":
+  - generic: 查看全部
+- generic: 了解
+- generic: 72.6%
+- generic: 29.2w
+- generic: 兴趣
+- generic: 21.8%
+- generic: 8.8w
+- generic: 喜欢
+- generic: 5.6%
+- generic: 2.2w
+- generic: 追随
+- generic: 0%
+- generic: "193"
+- heading "传播型达人" [level=2]
+- generic: 总结
+- paragraph:
+  - text: 月度连接总用户数
+  - strong: 40.2w，环比 -32.6%
+- paragraph:
+  - text: 位于行业内
+  - strong: TOP 50%
+- generic: 连接用户类型
+- paragraph:
+  - text: 触达用户
+  - strong: 18-23岁居多，男性居多
+- paragraph:
+  - text: 集中
+  - strong: 分布在一线城市
+- generic: 连接用户来源
+- generic: 流量来源
+- generic: 内容一级标签
+- button "个人视频":
+  - generic: 个人视频
+- generic: 内容二级标签
+- button "美食":
+  - generic: 美食
+- generic: 连接用户画像
+- group "checkbox-group":
+  - checkbox "观众画像":
+    - checkbox "观众画像"
+    - generic: 观众画像
+  - checkbox "粉丝画像":
+    - checkbox "粉丝画像"
+    - generic: 粉丝画像
+  - checkbox "铁粉画像" [checked]:
+    - checkbox "铁粉画像" [checked]
+    - generic: 铁粉画像
+- paragraph: 年龄分布
+- paragraph: 全国省份分布
+- text: 地域占比 TOP10
+- group "checkbox-group":
+  - checkbox "省份":
+    - checkbox "省份"
+    - generic: 省份
+  - checkbox "城市" [checked]:
+    - checkbox "城市" [checked]
+    - generic: 城市
+- paragraph: 城市等级分布
+- paragraph: 兴趣分布
+- paragraph: 八大人群占比
+- paragraph: 设备分布
+
+## 达人概览完整栏目 · 1
+口径：商业与履约近90天；代表作品与月度画像保持平台口径
+
+- tablist:
+  - tab "达人概览" [selected]:
+    - generic: 达人概览
+  - tab "商业能力":
+    - generic: 商业能力
+  - tab "创作能力":
+    - generic: 创作能力
+  - tab "履约能力":
+    - generic: 履约能力
+  - tab "连接用户":
+    - generic: 连接用户
+- tabpanel "达人概览"
+- heading "商业能力" [level=2]
+- generic: 衡量达人过往商单效果
+- generic: 该达人近90天内暂无商单数据
+- textbox
+- generic: 数据范围：
+- generic: 近90天
+- button "查看全部":
+  - generic: 查看全部
+- generic: 达人主页升级后，原星图指数五维图已下线，你可通过查看下方数据评估达人的「传播价值」「种草价值」和「转化价值」。
+- generic: 传播价值
+- generic: 个人视频
+- generic: 星图视频
+- group "checkbox-group":
+  - checkbox "排除营销流量"
+  - generic: 排除营销流量
+- generic: 播放量中位数
+- generic: 14w
+- generic: 优于
+- generic: 98.96%
+- generic: 同类型达人
+- generic: 预期CPM
+- generic: "419.2"
+- generic: 完播率
+- generic: 3.3%
+- generic: 优于
+- generic: 9.75%
+- generic: 同类型达人
+- generic: 互动率
+- generic: 5.2%
+- generic: 优于
+- generic: 72.76%
+- generic: 同类型达人
+- heading "创作能力" [level=2]
+- generic: 包括达人内容类型及内容数据表现
+- textbox "请输入关键词搜索"
+- button "查看全部":
+  - generic: 查看全部
+- generic: 个人爆文
+- generic: 说出来怕得罪懂哥，正宗西班牙烩饭根本没有海鲜！
+- generic: 播放量
+- generic: 138.2w
+- generic: 点赞量
+- generic: 5.2w
+- generic: 评论量
+- generic: "316"
+- generic: 代表视频
+- generic: 超解馋的墨西哥菜，很云贵川
+- generic: 播放量
+- generic: 79.7w
+- generic: 点赞量
+- generic: 3.4w
+- generic: 评论量
+- generic: "257"
+- generic: 代表视频
+- generic: 牛肉火锅，但是三明治
+- generic: 播放量
+- generic: 77.6w
+- generic: 点赞量
+- generic: 2.9w
+- generic: 评论量
+- generic: "158"
+- generic: 最新视频
+- generic: 【活动】花雅联名活动抽奖公布 恭喜0329、0331、0492、0519、0734、0860这六位幸运的朋友，获得喜鹊派课堂·开放厨房一日集中体验。 记得带上你的兑奖凭证（三个都需要）： 1.手持奖券拍一张照 2.订单编号 3.手机号码 找到你下单购买平台的花雅客服进行名额兑换（本活动不含机酒）。 最终兑奖截止时间：2026年12月1日。大家尽早找客服核验，尽早来玩啊！！
+- generic: 播放量
+- generic: 6.9w
+- generic: 点赞量
+- generic: 1,351
+- generic: 评论量
+- generic: "31"
+- heading "履约能力" [level=2]
+- generic: 达人过往的履约情况及合作表现
+- textbox
+- generic: 数据范围：
+- generic: 近90天
+- button "查看全部":
+  - generic: 查看全部
+- generic: 48h消息回复率
+- heading "0" [level=2]
+- generic: "%"
+- generic: 好评率
+- heading "-" [level=2]
+- generic: 信用分
+- heading "70" [level=2]
+- heading "连接用户漏斗" [level=2]
+- generic: 洞察“达人”和“已观看视频的去重用户”之间的远近关系
+- textbox
+- generic: 行业：
+- generic: 不限
+- button "查看全部":
+  - generic: 查看全部
+- generic: 了解
+- generic: 72.6%
+- generic: 29.2w
+- generic: 兴趣
+- generic: 21.8%
+- generic: 8.8w
+- generic: 喜欢
+- generic: 5.6%
+- generic: 2.2w
+- generic: 追随
+- generic: 0%
+- generic: "193"
+- heading "传播型达人" [level=2]
+- generic: 总结
+- paragraph:
+  - text: 月度连接总用户数
+  - strong: 40.2w，环比 -32.6%
+- paragraph:
+  - text: 位于行业内
+  - strong: TOP 50%
+- generic: 连接用户类型
+- paragraph:
+  - text: 触达用户
+  - strong: 18-23岁居多，男性居多
+- paragraph:
+  - text: 集中
+  - strong: 分布在一线城市
+
+## 创作栏目与作品列表第1页 · 1
+口径：表现图固定最新15条；作品列表2026-07-17至2026-10-14
+
+- tablist:
+  - tab "达人概览":
+    - generic: 达人概览
+  - tab "商业能力":
+    - generic: 商业能力
+  - tab "创作能力" [selected]:
+    - generic: 创作能力
+  - tab "履约能力":
+    - generic: 履约能力
+  - tab "连接用户":
+    - generic: 连接用户
+- tabpanel "创作能力"
+- heading "最新15个视频表现柱状图" [level=3]
+- group "checkbox-group":
+  - checkbox "排除营销流量"
+  - generic: 排除营销流量
+- group "checkbox-group":
+  - checkbox "全部" [checked]:
+    - checkbox "全部" [checked]
+    - generic: 全部
+  - checkbox "个人视频":
+    - checkbox "个人视频"
+    - generic: 个人视频
+  - checkbox "星图视频":
+    - checkbox "星图视频"
+    - generic: 星图视频
+- generic: 播放量
+- generic: 点赞量
+- generic: 评论量
+- generic: 转发量
+- generic: 结果概览
+- generic: 最新15个视频中最低转发量
+- generic: "28"
+- generic: 最高转发量
+- generic: "4329"
+- generic: 转发量均值为
+- generic: "1491"
+- generic: 个人视频
+- generic: 星图视频
+- paragraph: 均值1491
+- generic: 食物太丑，再好吃也减分
+- generic: 转发量 1,011
+- generic: 2026-08-08 20:05
+- heading "全部视频" [level=3]
+- group "checkbox-group":
+  - checkbox "全部" [checked]:
+    - checkbox "全部" [checked]
+    - generic: 全部
+  - checkbox "个人视频":
+    - checkbox "个人视频"
+    - generic: 个人视频
+  - checkbox "星图视频":
+    - checkbox "星图视频"
+    - generic: 星图视频
+- textbox "请输入关键词搜索"
+- textbox
+- textbox "开始日期": 2026-07-17
+- generic: ~
+- textbox "结束日期": 2026-10-14
+- generic: 全部 (6)
+- generic: 减脂美食 (1)
+- generic: 家常菜教程 (1)
+- generic: 海鲜烹饪 (1)
+- generic: 蔬菜美食 (1)
+- generic: 夏日饮品 (0)
+- generic: 饮品制作 (0)
+- generic: 其他 (4)
+- generic: 【活动】花雅联名活动抽奖公布 恭喜0329、0331、0492、0519、0734、0860这六位幸运的朋友，获得喜鹊派课堂·开放厨房一日集中体验。 记得带上你的兑奖凭证（三个都需要）： 1.手持奖券拍一张照 2.订单编号 3.手机号码 找到你下单购买平台的花雅客服进行名额兑换（本活动不含机酒）。 最终兑奖截止时间：2026年12月1日。大家尽早找客服核验，尽早来玩啊！！
+- generic: 播放量
+- generic: 6.9w
+- generic: 点赞量
+- generic: 1,352
+- generic: 评论量
+- generic: "31"
+- generic: 土豆的国外花样
+- generic: 播放量
+- generic: 15.3w
+- generic: 点赞量
+- generic: 5,905
+- generic: 评论量
+- generic: "47"
+- generic: 怎么将一堆叶子卖出去...
+- generic: 蔬菜美食
+- generic: 减脂美食
+- generic: 播放量
+- generic: 29.2w
+- generic: 点赞量
+- generic: 1.3w
+- generic: 评论量
+- generic: "137"
+- generic: 【摆盘技巧03】摆盘重要思路：主题性
+- generic: 海鲜烹饪
+- generic: 家常菜教程
+- generic: 播放量
+- generic: 10.6w
+- generic: 点赞量
+- generic: 3,250
+- generic: 评论量
+- generic: "34"
+- generic: 没有美术背景，怎么摆盘
+- generic: 播放量
+- generic: 18.6w
+- generic: 点赞量
+- generic: 6,269
+- generic: 评论量
+- generic: "74"
+- generic: 食物太丑，再好吃也减分
+- generic: 播放量
+- generic: 31.4w
+- generic: 点赞量
+- generic: 1.4w
+- generic: 评论量
+- generic: "178"
+- button "" [disabled]:
+  - generic: 
+- list:
+  - listitem: "1"
+- button "" [disabled]:
+  - generic: 
+
+## 创作栏目与作品列表第1页 · 2
+口径：表现图固定最新15条；作品列表2026-07-17至2026-10-14
+
+- tablist:
+  - tab "达人概览":
+    - generic: 达人概览
+  - tab "商业能力":
+    - generic: 商业能力
+  - tab "创作能力" [selected]:
+    - generic: 创作能力
+  - tab "履约能力":
+    - generic: 履约能力
+  - tab "连接用户":
+    - generic: 连接用户
+- tabpanel "创作能力"
+- heading "最新15个视频表现柱状图" [level=3]
+- group "checkbox-group":
+  - checkbox "排除营销流量"
+  - generic: 排除营销流量
+- group "checkbox-group":
+  - checkbox "全部" [checked]:
+    - checkbox "全部" [checked]
+    - generic: 全部
+  - checkbox "个人视频":
+    - checkbox "个人视频"
+    - generic: 个人视频
+  - checkbox "星图视频":
+    - checkbox "星图视频"
+    - generic: 星图视频
+- generic: 播放量
+- generic: 点赞量
+- generic: 评论量
+- generic: 转发量
+- generic: 结果概览
+- generic: 最新15个视频中最低转发量
+- generic: "28"
+- generic: 最高转发量
+- generic: "4329"
+- generic: 转发量均值为
+- generic: "1491"
+- generic: 个人视频
+- generic: 星图视频
+- paragraph: 均值1491
+- heading "全部视频" [level=3]
+- group "checkbox-group":
+  - checkbox "全部" [checked]:
+    - checkbox "全部" [checked]
+    - generic: 全部
+  - checkbox "个人视频":
+    - checkbox "个人视频"
+    - generic: 个人视频
+  - checkbox "星图视频":
+    - checkbox "星图视频"
+    - generic: 星图视频
+- textbox "请输入关键词搜索"
+- textbox
+- textbox "开始日期": 2026-07-17
+- generic: ~
+- textbox "结束日期": 2026-10-14
+- generic: 全部 (6)
+- generic: 减脂美食 (1)
+- generic: 家常菜教程 (1)
+- generic: 海鲜烹饪 (1)
+- generic: 蔬菜美食 (1)
+- generic: 夏日饮品 (0)
+- generic: 饮品制作 (0)
+- generic: 其他 (4)
+- generic: 【活动】花雅联名活动抽奖公布 恭喜0329、0331、0492、0519、0734、0860这六位幸运的朋友，获得喜鹊派课堂·开放厨房一日集中体验。 记得带上你的兑奖凭证（三个都需要）： 1.手持奖券拍一张照 2.订单编号 3.手机号码 找到你下单购买平台的花雅客服进行名额兑换（本活动不含机酒）。 最终兑奖截止时间：2026年12月1日。大家尽早找客服核验，尽早来玩啊！！
+- generic: 播放量
+- generic: 6.9w
+- generic: 点赞量
+- generic: 1,352
+- generic: 评论量
+- generic: "31"
+- generic: 土豆的国外花样
+- generic: 播放量
+- generic: 15.3w
+- generic: 点赞量
+- generic: 5,905
+- generic: 评论量
+- generic: "47"
+- generic: 怎么将一堆叶子卖出去...
+- generic: 蔬菜美食
+- generic: 减脂美食
+- generic: 播放量
+- generic: 29.2w
+- generic: 点赞量
+- generic: 1.3w
+- generic: 评论量
+- generic: "137"
+- generic: 【摆盘技巧03】摆盘重要思路：主题性
+- generic: 海鲜烹饪
+- generic: 家常菜教程
+- generic: 播放量
+- generic: 10.6w
+- generic: 点赞量
+- generic: 3,250
+- generic: 评论量
+- generic: "34"
+- generic: 没有美术背景，怎么摆盘
+- generic: 播放量
+- generic: 18.6w
+- generic: 点赞量
+- generic: 6,269
+- generic: 评论量
+- generic: "74"
+- generic: 食物太丑，再好吃也减分
+- generic: 播放量
+- generic: 31.4w
+- generic: 点赞量
+- generic: 1.4w
+- generic: 评论量
+- generic: "178"
+- button "" [disabled]:
+  - generic: 
+- list:
+  - listitem: "1"
+- button "" [disabled]:
+  - generic: 
+
+## 创作栏目与作品列表第1页 · 4
+口径：表现图固定最新15条；作品列表2026-07-17至2026-10-14
+
+- tablist:
+  - tab "达人概览":
+    - generic: 达人概览
+  - tab "商业能力":
+    - generic: 商业能力
+  - tab "创作能力" [selected]:
+    - generic: 创作能力
+  - tab "履约能力":
+    - generic: 履约能力
+  - tab "连接用户":
+    - generic: 连接用户
+- tabpanel "创作能力"
+- heading "最新15个视频表现柱状图" [level=3]
+- group "checkbox-group":
+  - checkbox "排除营销流量"
+  - generic: 排除营销流量
+- group "checkbox-group":
+  - checkbox "全部" [checked]:
+    - checkbox "全部" [checked]
+    - generic: 全部
+  - checkbox "个人视频":
+    - checkbox "个人视频"
+    - generic: 个人视频
+  - checkbox "星图视频":
+    - checkbox "星图视频"
+    - generic: 星图视频
+- generic: 播放量
+- generic: 点赞量
+- generic: 评论量
+- generic: 转发量
+- generic: 结果概览
+- generic: 最新15个视频中最低转发量
+- generic: "28"
+- generic: 最高转发量
+- generic: "4329"
+- generic: 转发量均值为
+- generic: "1491"
+- generic: 个人视频
+- generic: 星图视频
+- paragraph: 均值1491
+- heading "全部视频" [level=3]
+- group "checkbox-group":
+  - checkbox "全部" [checked]:
+    - checkbox "全部" [checked]
+    - generic: 全部
+  - checkbox "个人视频":
+    - checkbox "个人视频"
+    - generic: 个人视频
+  - checkbox "星图视频":
+    - checkbox "星图视频"
+    - generic: 星图视频
+- textbox "请输入关键词搜索"
+- textbox
+- textbox "开始日期": 2026-07-17
+- generic: ~
+- textbox "结束日期": 2026-10-14
+- generic: 全部 (6)
+- generic: 减脂美食 (1)
+- generic: 家常菜教程 (1)
+- generic: 海鲜烹饪 (1)
+- generic: 蔬菜美食 (1)
+- generic: 夏日饮品 (0)
+- generic: 饮品制作 (0)
+- generic: 其他 (4)
+- generic: 【活动】花雅联名活动抽奖公布 恭喜0329、0331、0492、0519、0734、0860这六位幸运的朋友，获得喜鹊派课堂·开放厨房一日集中体验。 记得带上你的兑奖凭证（三个都需要）： 1.手持奖券拍一张照 2.订单编号 3.手机号码 找到你下单购买平台的花雅客服进行名额兑换（本活动不含机酒）。 最终兑奖截止时间：2026年12月1日。大家尽早找客服核验，尽早来玩啊！！
+- generic: 播放量
+- generic: 6.9w
+- generic: 点赞量
+- generic: 1,352
+- generic: 评论量
+- generic: "31"
+- generic: 土豆的国外花样
+- generic: 播放量
+- generic: 15.3w
+- generic: 点赞量
+- generic: 5,905
+- generic: 评论量
+- generic: "47"
+- generic: 怎么将一堆叶子卖出去...
+- generic: 蔬菜美食
+- generic: 减脂美食
+- generic: 播放量
+- generic: 29.2w
+- generic: 点赞量
+- generic: 1.3w
+- generic: 评论量
+- generic: "137"
+- generic: 【摆盘技巧03】摆盘重要思路：主题性
+- generic: 海鲜烹饪
+- generic: 家常菜教程
+- generic: 播放量
+- generic: 10.6w
+- generic: 点赞量
+- generic: 3,250
+- generic: 评论量
+- generic: "34"
+- generic: 没有美术背景，怎么摆盘
+- generic: 播放量
+- generic: 18.6w
+- generic: 点赞量
+- generic: 6,269
+- generic: 评论量
+- generic: "74"
+- generic: 食物太丑，再好吃也减分
+- generic: 播放量
+- generic: 31.4w
+- generic: 点赞量
+- generic: 1.4w
+- generic: 评论量
+- generic: "178"
+- button "" [disabled]:
+  - generic: 
+- list:
+  - listitem: "1"
+- button "" [disabled]:
+  - generic: 
+- generic: 内容类型分析
+- generic: 随拍
+- generic: 100%
+- generic: 热词分析
+- group "checkbox-group":
+  - checkbox "评论热词" [checked]:
+    - checkbox "评论热词" [checked]
+    - generic: 评论热词
+  - checkbox "内容热词":
+    - checkbox "内容热词"
+    - generic: 内容热词
+- generic: 暂无数据
+- generic: 加载中...
+
+## 创作栏目与作品列表第1页 · 5
+口径：表现图固定最新15条；作品列表2026-07-17至2026-10-14
+
+- tablist:
+  - tab "达人概览":
+    - generic: 达人概览
+  - tab "商业能力":
+    - generic: 商业能力
+  - tab "创作能力" [selected]:
+    - generic: 创作能力
+  - tab "履约能力":
+    - generic: 履约能力
+  - tab "连接用户":
+    - generic: 连接用户
+- tabpanel "创作能力"
+- heading "最新15个视频表现柱状图" [level=3]
+- group "checkbox-group":
+  - checkbox "排除营销流量"
+  - generic: 排除营销流量
+- group "checkbox-group":
+  - checkbox "全部" [checked]:
+    - checkbox "全部" [checked]
+    - generic: 全部
+  - checkbox "个人视频":
+    - checkbox "个人视频"
+    - generic: 个人视频
+  - checkbox "星图视频":
+    - checkbox "星图视频"
+    - generic: 星图视频
+- generic: 播放量
+- generic: 点赞量
+- generic: 评论量
+- generic: 转发量
+- generic: 结果概览
+- generic: 最新15个视频中最低转发量
+- generic: "28"
+- generic: 最高转发量
+- generic: "4329"
+- generic: 转发量均值为
+- generic: "1491"
+- generic: 个人视频
+- generic: 星图视频
+- paragraph: 均值1491
+- heading "全部视频" [level=3]
+- group "checkbox-group":
+  - checkbox "全部" [checked]:
+    - checkbox "全部" [checked]
+    - generic: 全部
+  - checkbox "个人视频":
+    - checkbox "个人视频"
+    - generic: 个人视频
+  - checkbox "星图视频":
+    - checkbox "星图视频"
+    - generic: 星图视频
+- textbox "请输入关键词搜索"
+- textbox
+- textbox "开始日期": 2026-07-17
+- generic: ~
+- textbox "结束日期": 2026-10-14
+- generic: 全部 (6)
+- generic: 减脂美食 (1)
+- generic: 家常菜教程 (1)
+- generic: 海鲜烹饪 (1)
+- generic: 蔬菜美食 (1)
+- generic: 夏日饮品 (0)
+- generic: 饮品制作 (0)
+- generic: 其他 (4)
+- generic: 【活动】花雅联名活动抽奖公布 恭喜0329、0331、0492、0519、0734、0860这六位幸运的朋友，获得喜鹊派课堂·开放厨房一日集中体验。 记得带上你的兑奖凭证（三个都需要）： 1.手持奖券拍一张照 2.订单编号 3.手机号码 找到你下单购买平台的花雅客服进行名额兑换（本活动不含机酒）。 最终兑奖截止时间：2026年12月1日。大家尽早找客服核验，尽早来玩啊！！
+- generic: 播放量
+- generic: 6.9w
+- generic: 点赞量
+- generic: 1,352
+- generic: 评论量
+- generic: "31"
+- generic: 土豆的国外花样
+- generic: 播放量
+- generic: 15.3w
+- generic: 点赞量
+- generic: 5,905
+- generic: 评论量
+- generic: "47"
+- generic: 怎么将一堆叶子卖出去...
+- generic: 蔬菜美食
+- generic: 减脂美食
+- generic: 播放量
+- generic: 29.2w
+- generic: 点赞量
+- generic: 1.3w
+- generic: 评论量
+- generic: "137"
+- generic: 【摆盘技巧03】摆盘重要思路：主题性
+- generic: 海鲜烹饪
+- generic: 家常菜教程
+- generic: 播放量
+- generic: 10.6w
+- generic: 点赞量
+- generic: 3,250
+- generic: 评论量
+- generic: "34"
+- generic: 没有美术背景，怎么摆盘
+- generic: 播放量
+- generic: 18.6w
+- generic: 点赞量
+- generic: 6,269
+- generic: 评论量
+- generic: "74"
+- generic: 食物太丑，再好吃也减分
+- generic: 播放量
+- generic: 31.4w
+- generic: 点赞量
+- generic: 1.4w
+- generic: 评论量
+- generic: "178"
+- button "" [disabled]:
+  - generic: 
+- list:
+  - listitem: "1"
+- button "" [disabled]:
+  - generic: 
+- generic: 内容类型分析
+- generic: 随拍
+- generic: 100%
+- generic: 热词分析
+- group "checkbox-group":
+  - checkbox "评论热词" [checked]:
+    - checkbox "评论热词" [checked]
+    - generic: 评论热词
+  - checkbox "内容热词":
+    - checkbox "内容热词"
+    - generic: 内容热词
+- generic: 加载中...
+
+## 连接用户 · 粉丝画像（省份） · 1
+口径：平台画像固定口径
+
+- tablist:
+  - tab "达人概览":
+    - generic: 达人概览
+  - tab "商业能力":
+    - generic: 商业能力
+  - tab "创作能力":
+    - generic: 创作能力
+  - tab "履约能力":
+    - generic: 履约能力
+  - tab "连接用户" [selected]:
+    - generic: 连接用户
+- tabpanel "连接用户"
+- heading "连接用户分布" [level=2]
+- textbox
+- generic: 行业：
+- generic: 不限
+- generic: 连接用户数
+- generic: 402,149
+- generic: 30天环比 -32.6%
+- generic: 了解
+- generic: 291,987
+- generic: 30天环比 -30.1%
+- generic: 兴趣
+- generic: 87,597
+- generic: 30天环比 -37.2%
+- generic: 喜欢
+- generic: 22,372
+- generic: 30天环比 -42.6%
+- generic: 追随
+- generic: "193"
+- generic: 30天环比 +18.4%
+- heading "连接用户趋势" [level=2]
+- heading "连接用户漏斗" [level=2]
+- generic: 洞察“达人”和“已观看视频的去重用户”之间的远近关系
+- button "查看全部":
+  - generic: 查看全部
+- generic: 了解
+- generic: 72.6%
+- generic: 29.2w
+- generic: 兴趣
+- generic: 21.8%
+- generic: 8.8w
+- generic: 喜欢
+- generic: 5.6%
+- generic: 2.2w
+- generic: 追随
+- generic: 0%
+- generic: "193"
+- heading "传播型达人" [level=2]
+- generic: 总结
+- paragraph:
+  - text: 月度连接总用户数
+  - strong: 40.2w，环比 -32.6%
+- paragraph:
+  - text: 位于行业内
+  - strong: TOP 50%
+- generic: 连接用户类型
+- paragraph:
+  - text: 触达用户
+  - strong: 18-23岁居多，男性居多
+- paragraph:
+  - text: 集中
+  - strong: 分布在一线城市
+- generic: 连接用户来源
+- generic: 流量来源
+- generic: 内容一级标签
+- button "个人视频":
+  - generic: 个人视频
+- generic: 内容二级标签
+- button "美食":
+  - generic: 美食
+- generic: 连接用户画像
+- group "checkbox-group":
+  - checkbox "观众画像":
+    - checkbox "观众画像"
+    - generic: 观众画像
+  - checkbox "粉丝画像" [checked]:
+    - checkbox "粉丝画像" [checked]
+    - generic: 粉丝画像
+  - checkbox "铁粉画像":
+    - checkbox "铁粉画像"
+    - generic: 铁粉画像
+- paragraph: 性别分布
+- generic: 男性占比
+- generic: 84.4%
+- generic: 女性占比
+- generic: 15.6%
+- paragraph: 年龄分布
+- paragraph: 全国省份分布
+- text: 地域占比 TOP10
+- group "checkbox-group":
+  - checkbox "省份" [checked]:
+    - checkbox "省份" [checked]
+    - generic: 省份
+  - checkbox "城市":
+    - checkbox "城市"
+    - generic: 城市
+- paragraph: 城市等级分布
+- paragraph: 兴趣分布
+- paragraph: 八大人群占比
+- paragraph: 设备分布
+
+## 连接用户 · 铁粉画像（省份） · 1
+口径：平台画像固定口径
+
+- tablist:
+  - tab "达人概览":
+    - generic: 达人概览
+  - tab "商业能力":
+    - generic: 商业能力
+  - tab "创作能力":
+    - generic: 创作能力
+  - tab "履约能力":
+    - generic: 履约能力
+  - tab "连接用户" [selected]:
+    - generic: 连接用户
+- tabpanel "连接用户"
+- heading "连接用户分布" [level=2]
+- textbox
+- generic: 行业：
+- generic: 不限
+- generic: 连接用户数
+- generic: 402,149
+- generic: 30天环比 -32.6%
+- generic: 了解
+- generic: 291,987
+- generic: 30天环比 -30.1%
+- generic: 兴趣
+- generic: 87,597
+- generic: 30天环比 -37.2%
+- generic: 喜欢
+- generic: 22,372
+- generic: 30天环比 -42.6%
+- generic: 追随
+- generic: "193"
+- generic: 30天环比 +18.4%
+- heading "连接用户趋势" [level=2]
+- heading "连接用户漏斗" [level=2]
+- generic: 洞察“达人”和“已观看视频的去重用户”之间的远近关系
+- button "查看全部":
+  - generic: 查看全部
+- generic: 了解
+- generic: 72.6%
+- generic: 29.2w
+- generic: 兴趣
+- generic: 21.8%
+- generic: 8.8w
+- generic: 喜欢
+- generic: 5.6%
+- generic: 2.2w
+- generic: 追随
+- generic: 0%
+- generic: "193"
+- heading "传播型达人" [level=2]
+- generic: 总结
+- paragraph:
+  - text: 月度连接总用户数
+  - strong: 40.2w，环比 -32.6%
+- paragraph:
+  - text: 位于行业内
+  - strong: TOP 50%
+- generic: 连接用户类型
+- paragraph:
+  - text: 触达用户
+  - strong: 18-23岁居多，男性居多
+- paragraph:
+  - text: 集中
+  - strong: 分布在一线城市
+- generic: 连接用户来源
+- generic: 流量来源
+- generic: 内容一级标签
+- button "个人视频":
+  - generic: 个人视频
+- generic: 内容二级标签
+- button "美食":
+  - generic: 美食
+- generic: 连接用户画像
+- group "checkbox-group":
+  - checkbox "观众画像":
+    - checkbox "观众画像"
+    - generic: 观众画像
+  - checkbox "粉丝画像":
+    - checkbox "粉丝画像"
+    - generic: 粉丝画像
+  - checkbox "铁粉画像" [checked]:
+    - checkbox "铁粉画像" [checked]
+    - generic: 铁粉画像
+- paragraph: 年龄分布
+- paragraph: 全国省份分布
+- text: 地域占比 TOP10
+- group "checkbox-group":
+  - checkbox "省份" [checked]:
+    - checkbox "省份"
+    - generic: 省份
+  - checkbox "城市":
+    - checkbox "城市"
+    - generic: 城市
+- paragraph: 城市等级分布
+- paragraph: 兴趣分布
+- paragraph: 八大人群占比
+- paragraph: 设备分布

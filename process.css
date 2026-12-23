@@ -1,0 +1,13 @@
+@font-face{font-family:YHLMark;src:url(assets/fonts/anton-regular.ttf)}
+body[data-native-case]{background:#10110f;color:#f5f3ed}
+body[data-native-case] .site-nav>a:first-child{font:italic 25px YHLMark;letter-spacing:-.04em}
+body[data-native-case] .native-case-heading .ah-copy h1{font-family:"PingFang SC","Noto Sans SC",sans-serif;font-weight:500;letter-spacing:-.06em;font-size:clamp(45px,6.1vw,112px)}
+body[data-native-case] .native-case-heading .ah-name-en{display:none}
+body[data-native-case] .case-links a:hover,body[data-native-case] .site-nav a:hover{color:#ff673e}
+@media(prefers-reduced-motion:no-preference){
+ @keyframes printReveal{from{clip-path:inset(0 0 85% 0);opacity:.25}to{clip-path:inset(0);opacity:1}}
+ .native-case-heading .profile-intro>:nth-child(2){animation:printReveal .76s cubic-bezier(.2,.7,.23,1)}
+ @supports(animation-timeline:view()){
+  .record-item figure{animation:printReveal linear both;animation-timeline:view();animation-range:entry 0% entry 42%}
+ }
+}

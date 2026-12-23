@@ -1,0 +1,586 @@
+[
+  {
+    "slug": "lujunyu",
+    "key": "creative-views",
+    "title": "创作能力 · 播放量",
+    "scope": "平台固定：最新15条，全部视频，未排除营销流量",
+    "image": "lujunyu-creative-views.jpg",
+    "group": "创作能力"
+  },
+  {
+    "slug": "lujunyu",
+    "key": "creative-likes",
+    "title": "创作能力 · 点赞量",
+    "scope": "平台固定：最新15条，全部视频，未排除营销流量",
+    "image": "lujunyu-creative-likes.jpg",
+    "group": "创作能力"
+  },
+  {
+    "slug": "lujunyu",
+    "key": "creative-comments",
+    "title": "创作能力 · 评论量",
+    "scope": "平台固定：最新15条，全部视频，未排除营销流量",
+    "image": "lujunyu-creative-comments.jpg",
+    "group": "创作能力"
+  },
+  {
+    "slug": "lujunyu",
+    "key": "creative-shares",
+    "title": "创作能力 · 转发量",
+    "scope": "平台固定：最新15条，全部视频，未排除营销流量",
+    "image": "lujunyu-creative-shares.jpg",
+    "group": "创作能力"
+  },
+  {
+    "slug": "lujunyu",
+    "key": "business-1",
+    "title": "商业能力完整栏目 · 1",
+    "scope": "近90天，个人视频，未排除营销流量；商单暂无数据",
+    "image": "lujunyu-business-1.jpg",
+    "group": "商业能力"
+  },
+  {
+    "slug": "lujunyu",
+    "key": "business-2",
+    "title": "商业能力完整栏目 · 2",
+    "scope": "近90天，个人视频，未排除营销流量；商单暂无数据",
+    "image": "lujunyu-business-2.jpg",
+    "group": "商业能力"
+  },
+  {
+    "slug": "lujunyu",
+    "key": "business-3",
+    "title": "商业能力完整栏目 · 3",
+    "scope": "近90天，个人视频，未排除营销流量；商单暂无数据",
+    "image": "lujunyu-business-3.jpg",
+    "group": "商业能力"
+  },
+  {
+    "slug": "lujunyu",
+    "key": "business-4",
+    "title": "商业能力完整栏目 · 4",
+    "scope": "近90天，个人视频，未排除营销流量；商单暂无数据",
+    "image": "lujunyu-business-4.jpg",
+    "group": "商业能力"
+  },
+  {
+    "slug": "lujunyu",
+    "key": "fulfillment-1",
+    "title": "履约能力与行业图表 · 1",
+    "scope": "近90天",
+    "image": "lujunyu-fulfillment-1.jpg",
+    "group": "履约能力"
+  },
+  {
+    "slug": "lujunyu",
+    "key": "fulfillment-2",
+    "title": "履约能力与行业图表 · 2",
+    "scope": "近90天",
+    "image": "lujunyu-fulfillment-2.jpg",
+    "group": "履约能力"
+  },
+  {
+    "slug": "lujunyu",
+    "key": "audience-1",
+    "title": "连接用户 · 趋势漏斗和观众画像 · 1",
+    "scope": "平台固定月度及30天环比，行业不限",
+    "image": "lujunyu-audience-1.jpg",
+    "group": "连接用户"
+  },
+  {
+    "slug": "lujunyu",
+    "key": "audience-2",
+    "title": "连接用户 · 趋势漏斗和观众画像 · 2",
+    "scope": "平台固定月度及30天环比，行业不限",
+    "image": "lujunyu-audience-2.jpg",
+    "group": "连接用户"
+  },
+  {
+    "slug": "lujunyu",
+    "key": "audience-3",
+    "title": "连接用户 · 趋势漏斗和观众画像 · 3",
+    "scope": "平台固定月度及30天环比，行业不限",
+    "image": "lujunyu-audience-3.jpg",
+    "group": "连接用户"
+  },
+  {
+    "slug": "lujunyu",
+    "key": "audience-4",
+    "title": "连接用户 · 趋势漏斗和观众画像 · 4",
+    "scope": "平台固定月度及30天环比，行业不限",
+    "image": "lujunyu-audience-4.jpg",
+    "group": "连接用户"
+  },
+  {
+    "slug": "lujunyu",
+    "key": "audience-5",
+    "title": "连接用户 · 趋势漏斗和观众画像 · 5",
+    "scope": "平台固定月度及30天环比，行业不限",
+    "image": "lujunyu-audience-5.jpg",
+    "group": "连接用户"
+  },
+  {
+    "slug": "lujunyu",
+    "key": "audience-6",
+    "title": "连接用户 · 趋势漏斗和观众画像 · 6",
+    "scope": "平台固定月度及30天环比，行业不限",
+    "image": "lujunyu-audience-6.jpg",
+    "group": "连接用户"
+  },
+  {
+    "slug": "lujunyu",
+    "key": "audience-7",
+    "title": "连接用户 · 趋势漏斗和观众画像 · 7",
+    "scope": "平台固定月度及30天环比，行业不限",
+    "image": "lujunyu-audience-7.jpg",
+    "group": "连接用户"
+  },
+  {
+    "slug": "lujunyu",
+    "key": "audience-cities",
+    "title": "观众 · 城市分布",
+    "scope": "平台画像固定口径",
+    "image": "lujunyu-audience-cities.jpg",
+    "group": "连接用户"
+  },
+  {
+    "slug": "lujunyu",
+    "key": "audience-fans-1",
+    "title": "连接用户 · 粉丝画像 · 1",
+    "scope": "平台画像固定口径",
+    "image": "lujunyu-audience-fans-1.jpg",
+    "group": "连接用户"
+  },
+  {
+    "slug": "lujunyu",
+    "key": "audience-fans-3",
+    "title": "连接用户 · 粉丝画像 · 3",
+    "scope": "平台画像固定口径",
+    "image": "lujunyu-audience-fans-3.jpg",
+    "group": "连接用户"
+  },
+  {
+    "slug": "lujunyu",
+    "key": "audience-fans-4",
+    "title": "连接用户 · 粉丝画像 · 4",
+    "scope": "平台画像固定口径",
+    "image": "lujunyu-audience-fans-4.jpg",
+    "group": "连接用户"
+  },
+  {
+    "slug": "lujunyu",
+    "key": "audience-fans-5",
+    "title": "连接用户 · 粉丝画像 · 5",
+    "scope": "平台画像固定口径",
+    "image": "lujunyu-audience-fans-5.jpg",
+    "group": "连接用户"
+  },
+  {
+    "slug": "lujunyu",
+    "key": "audience-fans-6",
+    "title": "连接用户 · 粉丝画像 · 6",
+    "scope": "平台画像固定口径",
+    "image": "lujunyu-audience-fans-6.jpg",
+    "group": "连接用户"
+  },
+  {
+    "slug": "lujunyu",
+    "key": "audience-fans-7",
+    "title": "连接用户 · 粉丝画像 · 7",
+    "scope": "平台画像固定口径",
+    "image": "lujunyu-audience-fans-7.jpg",
+    "group": "连接用户"
+  },
+  {
+    "slug": "lujunyu",
+    "key": "audience-corefans-3",
+    "title": "连接用户 · 铁粉画像 · 3",
+    "scope": "平台画像固定口径",
+    "image": "lujunyu-audience-corefans-3.jpg",
+    "group": "连接用户"
+  },
+  {
+    "slug": "lujunyu",
+    "key": "audience-corefans-4",
+    "title": "连接用户 · 铁粉画像 · 4",
+    "scope": "平台画像固定口径",
+    "image": "lujunyu-audience-corefans-4.jpg",
+    "group": "连接用户"
+  },
+  {
+    "slug": "lujunyu",
+    "key": "audience-corefans-5",
+    "title": "连接用户 · 铁粉画像 · 5",
+    "scope": "平台画像固定口径",
+    "image": "lujunyu-audience-corefans-5.jpg",
+    "group": "连接用户"
+  },
+  {
+    "slug": "lujunyu",
+    "key": "audience-corefans-6",
+    "title": "连接用户 · 铁粉画像 · 6",
+    "scope": "平台画像固定口径",
+    "image": "lujunyu-audience-corefans-6.jpg",
+    "group": "连接用户"
+  },
+  {
+    "slug": "lujunyu",
+    "key": "audience-corefans-7",
+    "title": "连接用户 · 铁粉画像 · 7",
+    "scope": "平台画像固定口径",
+    "image": "lujunyu-audience-corefans-7.jpg",
+    "group": "连接用户"
+  },
+  {
+    "slug": "lujunyu",
+    "key": "overview-1",
+    "title": "达人概览完整栏目 · 1",
+    "scope": "商业与履约近90天；代表作品与月度画像保持平台口径",
+    "image": "lujunyu-overview-1.jpg",
+    "group": "账号与概览"
+  },
+  {
+    "slug": "lujunyu",
+    "key": "overview-2",
+    "title": "达人概览完整栏目 · 2",
+    "scope": "商业与履约近90天；代表作品与月度画像保持平台口径",
+    "image": "lujunyu-overview-2.jpg",
+    "group": "账号与概览"
+  },
+  {
+    "slug": "lujunyu",
+    "key": "overview-3",
+    "title": "达人概览完整栏目 · 3",
+    "scope": "商业与履约近90天；代表作品与月度画像保持平台口径",
+    "image": "lujunyu-overview-3.jpg",
+    "group": "账号与概览"
+  },
+  {
+    "slug": "lujunyu",
+    "key": "profile",
+    "title": "账号基础资料",
+    "scope": "2026-10-14 快照；月度基础指标",
+    "image": "lujunyu-profile.jpg",
+    "group": "账号与概览"
+  },
+  {
+    "slug": "lujunyu",
+    "key": "creative-list90-1",
+    "title": "创作栏目与作品列表第1页 · 1",
+    "scope": "表现图固定最新15条；作品列表2026-07-17至2026-10-14",
+    "image": "lujunyu-creative-list90-1.jpg",
+    "group": "创作能力"
+  },
+  {
+    "slug": "lujunyu",
+    "key": "creative-list90-2",
+    "title": "创作栏目与作品列表第1页 · 2",
+    "scope": "表现图固定最新15条；作品列表2026-07-17至2026-10-14",
+    "image": "lujunyu-creative-list90-2.jpg",
+    "group": "创作能力"
+  },
+  {
+    "slug": "lujunyu",
+    "key": "creative-list90-3",
+    "title": "创作栏目与作品列表第1页 · 3",
+    "scope": "表现图固定最新15条；作品列表2026-07-17至2026-10-14",
+    "image": "lujunyu-creative-list90-3.jpg",
+    "group": "创作能力"
+  },
+  {
+    "slug": "lujunyu",
+    "key": "creative-list90-4",
+    "title": "创作栏目与作品列表第1页 · 4",
+    "scope": "表现图固定最新15条；作品列表2026-07-17至2026-10-14",
+    "image": "lujunyu-creative-list90-4.jpg",
+    "group": "创作能力"
+  },
+  {
+    "slug": "lujunyu",
+    "key": "creative-list90-5",
+    "title": "创作栏目与作品列表第1页 · 5",
+    "scope": "表现图固定最新15条；作品列表2026-07-17至2026-10-14",
+    "image": "lujunyu-creative-list90-5.jpg",
+    "group": "创作能力"
+  },
+  {
+    "slug": "lujunyu",
+    "key": "works-page2-1",
+    "title": "近90天作品列表 · 第2页 · 1",
+    "scope": "2026-07-17 至 2026-10-14；页面原始卡片",
+    "image": "lujunyu-works-page2-1.jpg",
+    "group": "创作能力"
+  },
+  {
+    "slug": "lujunyu",
+    "key": "works-page2-2",
+    "title": "近90天作品列表 · 第2页 · 2",
+    "scope": "2026-07-17 至 2026-10-14；页面原始卡片",
+    "image": "lujunyu-works-page2-2.jpg",
+    "group": "创作能力"
+  },
+  {
+    "slug": "lujunyu",
+    "key": "works-page2-3",
+    "title": "近90天作品列表 · 第2页 · 3",
+    "scope": "2026-07-17 至 2026-10-14；页面原始卡片",
+    "image": "lujunyu-works-page2-3.jpg",
+    "group": "创作能力"
+  },
+  {
+    "slug": "lujunyu",
+    "key": "works-page2-4",
+    "title": "近90天作品列表 · 第2页 · 4",
+    "scope": "2026-07-17 至 2026-10-14；页面原始卡片",
+    "image": "lujunyu-works-page2-4.jpg",
+    "group": "创作能力"
+  },
+  {
+    "slug": "lujunyu",
+    "key": "works-page2-5",
+    "title": "近90天作品列表 · 第2页 · 5",
+    "scope": "2026-07-17 至 2026-10-14；页面原始卡片",
+    "image": "lujunyu-works-page2-5.jpg",
+    "group": "创作能力"
+  },
+  {
+    "slug": "lujunyu",
+    "key": "works-page3-2",
+    "title": "近90天作品列表 · 第3页 · 2",
+    "scope": "2026-07-17 至 2026-10-14；页面原始卡片",
+    "image": "lujunyu-works-page3-2.jpg",
+    "group": "创作能力"
+  },
+  {
+    "slug": "lujunyu",
+    "key": "works-page3-3",
+    "title": "近90天作品列表 · 第3页 · 3",
+    "scope": "2026-07-17 至 2026-10-14；页面原始卡片",
+    "image": "lujunyu-works-page3-3.jpg",
+    "group": "创作能力"
+  },
+  {
+    "slug": "lujunyu",
+    "key": "works-page3-4",
+    "title": "近90天作品列表 · 第3页 · 4",
+    "scope": "2026-07-17 至 2026-10-14；页面原始卡片",
+    "image": "lujunyu-works-page3-4.jpg",
+    "group": "创作能力"
+  },
+  {
+    "slug": "lujunyu",
+    "key": "works-page4-2",
+    "title": "近90天作品列表 · 第4页 · 2",
+    "scope": "2026-07-17 至 2026-10-14；页面原始卡片",
+    "image": "lujunyu-works-page4-2.jpg",
+    "group": "创作能力"
+  },
+  {
+    "slug": "lujunyu",
+    "key": "works-page4-3",
+    "title": "近90天作品列表 · 第4页 · 3",
+    "scope": "2026-07-17 至 2026-10-14；页面原始卡片",
+    "image": "lujunyu-works-page4-3.jpg",
+    "group": "创作能力"
+  },
+  {
+    "slug": "lujunyu",
+    "key": "works-page4-4",
+    "title": "近90天作品列表 · 第4页 · 4",
+    "scope": "2026-07-17 至 2026-10-14；页面原始卡片",
+    "image": "lujunyu-works-page4-4.jpg",
+    "group": "创作能力"
+  },
+  {
+    "slug": "lujunyu",
+    "key": "works-page5-2",
+    "title": "近90天作品列表 · 第5页 · 2",
+    "scope": "2026-07-17 至 2026-10-14；页面原始卡片",
+    "image": "lujunyu-works-page5-2.jpg",
+    "group": "创作能力"
+  },
+  {
+    "slug": "lujunyu",
+    "key": "works-page5-3",
+    "title": "近90天作品列表 · 第5页 · 3",
+    "scope": "2026-07-17 至 2026-10-14；页面原始卡片",
+    "image": "lujunyu-works-page5-3.jpg",
+    "group": "创作能力"
+  },
+  {
+    "slug": "lujunyu",
+    "key": "works-page5-4",
+    "title": "近90天作品列表 · 第5页 · 4",
+    "scope": "2026-07-17 至 2026-10-14；页面原始卡片",
+    "image": "lujunyu-works-page5-4.jpg",
+    "group": "创作能力"
+  },
+  {
+    "slug": "lujunyu",
+    "key": "works-page6-2",
+    "title": "近90天作品列表 · 第6页 · 2",
+    "scope": "2026-07-17 至 2026-10-14；页面原始卡片",
+    "image": "lujunyu-works-page6-2.jpg",
+    "group": "创作能力"
+  },
+  {
+    "slug": "lujunyu",
+    "key": "works-page6-3",
+    "title": "近90天作品列表 · 第6页 · 3",
+    "scope": "2026-07-17 至 2026-10-14；页面原始卡片",
+    "image": "lujunyu-works-page6-3.jpg",
+    "group": "创作能力"
+  },
+  {
+    "slug": "lujunyu",
+    "key": "works-page6-4",
+    "title": "近90天作品列表 · 第6页 · 4",
+    "scope": "2026-07-17 至 2026-10-14；页面原始卡片",
+    "image": "lujunyu-works-page6-4.jpg",
+    "group": "创作能力"
+  },
+  {
+    "slug": "lujunyu",
+    "key": "works-page7-2",
+    "title": "近90天作品列表 · 第7页 · 2",
+    "scope": "2026-07-17 至 2026-10-14；页面原始卡片",
+    "image": "lujunyu-works-page7-2.jpg",
+    "group": "创作能力"
+  },
+  {
+    "slug": "lujunyu",
+    "key": "works-page7-3",
+    "title": "近90天作品列表 · 第7页 · 3",
+    "scope": "2026-07-17 至 2026-10-14；页面原始卡片",
+    "image": "lujunyu-works-page7-3.jpg",
+    "group": "创作能力"
+  },
+  {
+    "slug": "lujunyu",
+    "key": "works-page7-4",
+    "title": "近90天作品列表 · 第7页 · 4",
+    "scope": "2026-07-17 至 2026-10-14；页面原始卡片",
+    "image": "lujunyu-works-page7-4.jpg",
+    "group": "创作能力"
+  },
+  {
+    "slug": "lujunyu",
+    "key": "works-page8-2",
+    "title": "近90天作品列表 · 第8页 · 2",
+    "scope": "2026-07-17 至 2026-10-14；页面原始卡片",
+    "image": "lujunyu-works-page8-2.jpg",
+    "group": "创作能力"
+  },
+  {
+    "slug": "lujunyu",
+    "key": "works-page8-3",
+    "title": "近90天作品列表 · 第8页 · 3",
+    "scope": "2026-07-17 至 2026-10-14；页面原始卡片",
+    "image": "lujunyu-works-page8-3.jpg",
+    "group": "创作能力"
+  },
+  {
+    "slug": "lujunyu",
+    "key": "works-page8-4",
+    "title": "近90天作品列表 · 第8页 · 4",
+    "scope": "2026-07-17 至 2026-10-14；页面原始卡片",
+    "image": "lujunyu-works-page8-4.jpg",
+    "group": "创作能力"
+  },
+  {
+    "slug": "lujunyu",
+    "key": "works-page9-2",
+    "title": "近90天作品列表 · 第9页 · 2",
+    "scope": "2026-07-17 至 2026-10-14；页面原始卡片",
+    "image": "lujunyu-works-page9-2.jpg",
+    "group": "创作能力"
+  },
+  {
+    "slug": "lujunyu",
+    "key": "works-page9-3",
+    "title": "近90天作品列表 · 第9页 · 3",
+    "scope": "2026-07-17 至 2026-10-14；页面原始卡片",
+    "image": "lujunyu-works-page9-3.jpg",
+    "group": "创作能力"
+  },
+  {
+    "slug": "lujunyu",
+    "key": "works-page9-4",
+    "title": "近90天作品列表 · 第9页 · 4",
+    "scope": "2026-07-17 至 2026-10-14；页面原始卡片",
+    "image": "lujunyu-works-page9-4.jpg",
+    "group": "创作能力"
+  },
+  {
+    "slug": "lujunyu",
+    "key": "works-page9-5",
+    "title": "近90天作品列表 · 第9页 · 5",
+    "scope": "2026-07-17 至 2026-10-14；页面原始卡片",
+    "image": "lujunyu-works-page9-5.jpg",
+    "group": "创作能力"
+  },
+  {
+    "slug": "lujunyu",
+    "key": "audience-fans-provinces-3",
+    "title": "连接用户 · 粉丝画像（省份） · 3",
+    "scope": "平台画像固定口径",
+    "image": "lujunyu-audience-fans-provinces-3.jpg",
+    "group": "连接用户"
+  },
+  {
+    "slug": "lujunyu",
+    "key": "audience-fans-provinces-4",
+    "title": "连接用户 · 粉丝画像（省份） · 4",
+    "scope": "平台画像固定口径",
+    "image": "lujunyu-audience-fans-provinces-4.jpg",
+    "group": "连接用户"
+  },
+  {
+    "slug": "lujunyu",
+    "key": "audience-fans-provinces-5",
+    "title": "连接用户 · 粉丝画像（省份） · 5",
+    "scope": "平台画像固定口径",
+    "image": "lujunyu-audience-fans-provinces-5.jpg",
+    "group": "连接用户"
+  },
+  {
+    "slug": "lujunyu",
+    "key": "audience-viewer-cities-3",
+    "title": "连接用户 · 观众画像（城市） · 3",
+    "scope": "平台画像固定口径",
+    "image": "lujunyu-audience-viewer-cities-3.jpg",
+    "group": "连接用户"
+  },
+  {
+    "slug": "lujunyu",
+    "key": "audience-viewer-cities-4",
+    "title": "连接用户 · 观众画像（城市） · 4",
+    "scope": "平台画像固定口径",
+    "image": "lujunyu-audience-viewer-cities-4.jpg",
+    "group": "连接用户"
+  },
+  {
+    "slug": "lujunyu",
+    "key": "audience-viewer-cities-5",
+    "title": "连接用户 · 观众画像（城市） · 5",
+    "scope": "平台画像固定口径",
+    "image": "lujunyu-audience-viewer-cities-5.jpg",
+    "group": "连接用户"
+  },
+  {
+    "slug": "lujunyu",
+    "key": "audience-viewer-cities-6",
+    "title": "连接用户 · 观众画像（城市） · 6",
+    "scope": "平台画像固定口径",
+    "image": "lujunyu-audience-viewer-cities-6.jpg",
+    "group": "连接用户"
+  },
+  {
+    "slug": "lujunyu",
+    "key": "audience-viewer-cities-7",
+    "title": "连接用户 · 观众画像（城市） · 7",
+    "scope": "平台画像固定口径",
+    "image": "lujunyu-audience-viewer-cities-7.jpg",
+    "group": "连接用户"
+  }
+]

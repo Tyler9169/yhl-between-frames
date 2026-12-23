@@ -1,0 +1,206 @@
+{
+  "verified_at": "2026-10-16",
+  "publication_window": [
+    "2026-07-17",
+    "2026-10-14"
+  ],
+  "metric_scope": "截至采集日累计值，不是近90天新增播放",
+  "profile": {
+    "uid": "572164928",
+    "followers_display": "130.8万",
+    "videos_display": 383,
+    "total_uploads_display": 605,
+    "collections": 10,
+    "courses": 3
+  },
+  "works": [
+    {
+      "bvid": "BV1GJp469ETD",
+      "published_at": "2026-10-09",
+      "title": "甜点不一定是甜的？他究竟在说什么【RE一饭封神2_02】",
+      "plays_display": "8.5万",
+      "danmu_display": "126",
+      "duration": "42:16",
+      "kind": "充电专属",
+      "url": "https://www.bilibili.com/video/BV1GJp469ETD/",
+      "cover": "bilibili-covers/BV1GJp469ETD.webp",
+      "reading_scope": "公开投稿卡片；未完整观看正片"
+    },
+    {
+      "bvid": "BV1sNaf6dEa1",
+      "published_at": "2026-10-02",
+      "title": "我看跟你看可能不太一样【RE一饭封神2_01】",
+      "plays_display": "13万",
+      "danmu_display": "72",
+      "duration": "33:13",
+      "kind": "充电专属",
+      "url": "https://www.bilibili.com/video/BV1sNaf6dEa1/",
+      "cover": "bilibili-covers/BV1sNaf6dEa1.webp",
+      "reading_scope": "公开投稿卡片；未完整观看正片"
+    },
+    {
+      "bvid": "BV1xah26dEdf",
+      "published_at": "2026-09-25",
+      "title": "【活动】花雅联名活动抽奖公布",
+      "plays_display": "1.3万",
+      "danmu_display": "1",
+      "duration": "02:09",
+      "kind": "活动公告",
+      "url": "https://www.bilibili.com/video/BV1xah26dEdf/",
+      "cover": "bilibili-covers/BV1xah26dEdf.webp",
+      "reading_scope": "公开投稿卡片；未完整观看正片"
+    },
+    {
+      "bvid": "BV1k1ec6cEED",
+      "published_at": "2026-09-16",
+      "title": "严重怀疑他们过敏的不是食物，而是里面的毒",
+      "plays_display": "2万",
+      "danmu_display": "11",
+      "duration": "20:15",
+      "kind": "充电专属",
+      "url": "https://www.bilibili.com/video/BV1k1ec6cEED/",
+      "cover": "bilibili-covers/BV1k1ec6cEED.webp",
+      "reading_scope": "公开投稿卡片；未完整观看正片"
+    },
+    {
+      "bvid": "BV1TEYX62E6F",
+      "published_at": "2026-09-12",
+      "title": "土豆的国外花样",
+      "plays_display": "10.4万",
+      "danmu_display": "120",
+      "duration": "08:47",
+      "kind": "公开主内容",
+      "url": "https://www.bilibili.com/video/BV1TEYX62E6F/",
+      "cover": "bilibili-covers/BV1TEYX62E6F.webp",
+      "reading_scope": "公开投稿卡片；未完整观看正片"
+    },
+    {
+      "bvid": "BV1GcYx65EMp",
+      "published_at": "2026-09-09",
+      "title": "很多餐饮老板是乱来的【沸点_RE03】",
+      "plays_display": "1.9万",
+      "danmu_display": "9",
+      "duration": "18:03",
+      "kind": "充电专属",
+      "url": "https://www.bilibili.com/video/BV1GcYx65EMp/",
+      "cover": "bilibili-covers/BV1GcYx65EMp.webp",
+      "reading_scope": "公开投稿卡片；未完整观看正片"
+    },
+    {
+      "bvid": "BV1u2tB6YEkz",
+      "published_at": "2026-09-04",
+      "title": "怎么将一堆叶子卖出去...",
+      "plays_display": "32.8万",
+      "danmu_display": "282",
+      "duration": "06:10",
+      "kind": "公开主内容",
+      "url": "https://www.bilibili.com/video/BV1u2tB6YEkz/",
+      "cover": "bilibili-covers/BV1u2tB6YEkz.webp",
+      "reading_scope": "公开投稿卡片；未完整观看正片"
+    },
+    {
+      "bvid": "BV1JUtD6SENF",
+      "published_at": "2026-09-03",
+      "title": "电影的情节我都经历过【沸点_RE02】",
+      "plays_display": "1.6万",
+      "danmu_display": "8",
+      "duration": "20:19",
+      "kind": "充电专属",
+      "url": "https://www.bilibili.com/video/BV1JUtD6SENF/",
+      "cover": "bilibili-covers/BV1JUtD6SENF.webp",
+      "reading_scope": "公开投稿卡片；未完整观看正片"
+    },
+    {
+      "bvid": "BV117tb6hE9m",
+      "published_at": "2026-08-31",
+      "title": "【摆盘技巧03】摆盘重要思路：主题性",
+      "plays_display": "2.1万",
+      "danmu_display": "42",
+      "duration": "05:46",
+      "kind": "公开主内容",
+      "url": "https://www.bilibili.com/video/BV117tb6hE9m/",
+      "cover": "bilibili-covers/BV117tb6hE9m.webp",
+      "reading_scope": "公开投稿卡片；未完整观看正片"
+    },
+    {
+      "bvid": "BV1v1836KE3x",
+      "published_at": "2026-08-18",
+      "title": "非常喜欢的电影，但外行可能看不懂【沸点_RE01】",
+      "plays_display": "4.1万",
+      "danmu_display": "7",
+      "duration": "24:37",
+      "kind": "充电专属",
+      "url": "https://www.bilibili.com/video/BV1v1836KE3x/",
+      "cover": "bilibili-covers/BV1v1836KE3x.webp",
+      "reading_scope": "公开投稿卡片；未完整观看正片"
+    },
+    {
+      "bvid": "BV1SkgP6xEmA",
+      "published_at": "2026-08-14",
+      "title": "没有美术背景，怎么摆盘",
+      "plays_display": "4万",
+      "danmu_display": "81",
+      "duration": "07:58",
+      "kind": "公开主内容",
+      "url": "https://www.bilibili.com/video/BV1SkgP6xEmA/",
+      "cover": "bilibili-covers/BV1SkgP6xEmA.webp",
+      "reading_scope": "公开投稿卡片；未完整观看正片"
+    },
+    {
+      "bvid": "BV1yXuT6pEMJ",
+      "published_at": "2026-08-08",
+      "title": "为什么摆盘跟画画不一样",
+      "plays_display": "6.9万",
+      "danmu_display": "394",
+      "duration": "15:17",
+      "kind": "公开主内容",
+      "url": "https://www.bilibili.com/video/BV1yXuT6pEMJ/",
+      "cover": "bilibili-covers/BV1yXuT6pEMJ.webp",
+      "reading_scope": "公开投稿卡片；未完整观看正片"
+    },
+    {
+      "bvid": "BV1wmGg6NE7r",
+      "published_at": "2026-08-01",
+      "title": "赶出了一个美好的结局【东京大饭店特别篇_RE05】",
+      "plays_display": "1.2万",
+      "danmu_display": "12",
+      "duration": "13:52",
+      "kind": "充电专属",
+      "url": "https://www.bilibili.com/video/BV1wmGg6NE7r/",
+      "cover": "bilibili-covers/BV1wmGg6NE7r.webp",
+      "reading_scope": "公开投稿卡片；未完整观看正片"
+    },
+    {
+      "bvid": "BV1HhgY64EBC",
+      "published_at": "2026-07-24",
+      "title": "厨师最怕丢的三个东西：笔，小刀和...【东京大饭店特别篇_RE04】",
+      "plays_display": "1.7万",
+      "danmu_display": "11",
+      "duration": "16:57",
+      "kind": "充电专属",
+      "url": "https://www.bilibili.com/video/BV1HhgY64EBC/",
+      "cover": "bilibili-covers/BV1HhgY64EBC.webp",
+      "reading_scope": "公开投稿卡片；未完整观看正片"
+    },
+    {
+      "bvid": "BV1bRNR6QEsZ",
+      "published_at": "2026-07-17",
+      "title": "“按教课本的方式做龙虾，鲜味会迅速下降”【东京大饭店特别篇_RE03】",
+      "plays_display": "3.5万",
+      "danmu_display": "19",
+      "duration": "14:49",
+      "kind": "充电专属",
+      "url": "https://www.bilibili.com/video/BV1bRNR6QEsZ/",
+      "cover": "bilibili-covers/BV1bRNR6QEsZ.webp",
+      "reading_scope": "公开投稿卡片；未完整观看正片"
+    }
+  ],
+  "demographics_status": "未取得B站后台，年龄/性别/地域/新老观众占比未知",
+  "detail_sample": {
+    "bvid": "BV1u2tB6YEkz",
+    "likes": 9739,
+    "coins": 1171,
+    "favorites": 2391,
+    "shares": 466
+  }
+}

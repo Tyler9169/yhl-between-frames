@@ -1,0 +1,4347 @@
+卢俊宇 · 星图可见页面记录
+采集日期：2026-10-14
+
+## 创作能力 · 播放量
+口径：平台固定：最新15条，全部视频，未排除营销流量
+
+- tablist:
+  - tab "达人概览":
+    - generic: 达人概览
+  - tab "商业能力":
+    - generic: 商业能力
+  - tab "创作能力" [selected]:
+    - generic: 创作能力
+  - tab "履约能力":
+    - generic: 履约能力
+  - tab "连接用户":
+    - generic: 连接用户
+- tabpanel "创作能力"
+- heading "最新15个视频表现柱状图" [level=3]
+- group "checkbox-group":
+  - checkbox "排除营销流量"
+  - generic: 排除营销流量
+- group "checkbox-group":
+  - checkbox "全部" [checked]:
+    - checkbox "全部" [checked]
+    - generic: 全部
+  - checkbox "个人视频":
+    - checkbox "个人视频"
+    - generic: 个人视频
+  - checkbox "星图视频":
+    - checkbox "星图视频"
+    - generic: 星图视频
+- generic: 播放量
+- generic: 点赞量
+- generic: 评论量
+- generic: 转发量
+- generic: 结果概览
+- generic: 最新15个视频中最低播放量
+- generic: 2.6w
+- generic: 最高播放量
+- generic: 80.7w
+- generic: 播放量均值为
+- generic: 18.9w
+- generic: 个人视频
+- generic: 星图视频
+- paragraph: 均值18.9w
+- heading "全部视频" [level=3]
+- group "checkbox-group":
+  - checkbox "全部" [checked]:
+    - checkbox "全部" [checked]
+    - generic: 全部
+  - checkbox "个人视频":
+    - checkbox "个人视频"
+    - generic: 个人视频
+  - checkbox "星图视频":
+    - checkbox "星图视频"
+    - generic: 星图视频
+- textbox "请输入关键词搜索"
+- textbox
+- textbox "开始日期"
+- generic: ~
+- textbox "结束日期"
+- generic: 全部 (121)
+- generic: 广东美食 (4)
+- generic: 美食探店 (3)
+- generic: 传统美食 (2)
+- generic: 科技科普 (2)
+- generic: 地方美食 (1)
+- generic: 宠物狗训练 (1)
+- generic: 家居除醛 (1)
+- generic: 明星演绎 (1)
+- generic: 水产资讯 (1)
+- generic: 美食吃播 (1)
+- generic: 其他 (110)
+- button "展开":
+  - generic: 展开
+- generic: "来个广东人说下 一脚油门是多远？ #内容过于真实 #吃货"
+- generic: 播放量
+- generic: 11.6w
+- generic: 点赞量
+- generic: 1,778
+- generic: 评论量
+- generic: "180"
+- generic: 广东人的嘴有多刁呢？
+- generic: 播放量
+- generic: 8.5w
+- generic: 点赞量
+- generic: 1,180
+- generic: 评论量
+- generic: "50"
+- generic: "你们说这对吗？ #夫妻日常 #一定要看到结尾"
+- generic: 播放量
+- generic: 23.9w
+- generic: 点赞量
+- generic: 2,136
+- generic: 评论量
+- generic: "156"
+- generic: 接到陌生电话请沉默三秒
+- generic: 播放量
+- generic: 6.1w
+- generic: 点赞量
+- generic: 1,120
+- generic: 评论量
+- generic: "91"
+- generic: 刷到即躲过，一定要告诉家里人
+- generic: 私人银行
+- generic: 播放量
+- generic: 4.1w
+- generic: 点赞量
+- generic: "659"
+- generic: 评论量
+- generic: "11"
+- generic: "祝亲爱的祖国繁荣昌盛 国泰民安 #给祖国庆生 #国庆"
+- generic: 播放量
+- generic: 15.8w
+- generic: 点赞量
+- generic: 3,162
+- generic: 评论量
+- generic: "126"
+- generic: "高手间的博弈 往往没那么简单 #电影侦战 #古天乐 #任达华 #谢君豪 #港片"
+- generic: 播放量
+- generic: 2.9w
+- generic: 点赞量
+- generic: 3,660
+- generic: 评论量
+- generic: "50"
+- generic: "广东话真的很简单 #粤语 #一定要看到最后"
+- generic: 播放量
+- generic: 11.4w
+- generic: 点赞量
+- generic: 1,251
+- generic: 评论量
+- generic: "25"
+- button "" [disabled]:
+  - generic: 
+- list:
+  - listitem: "1"
+  - listitem: "2"
+  - listitem: "3"
+  - listitem: "4"
+  - listitem: ...
+  - listitem: "16"
+- button "":
+  - generic: 
+
+## 创作能力 · 点赞量
+口径：平台固定：最新15条，全部视频，未排除营销流量
+
+- tablist:
+  - tab "达人概览":
+    - generic: 达人概览
+  - tab "商业能力":
+    - generic: 商业能力
+  - tab "创作能力" [selected]:
+    - generic: 创作能力
+  - tab "履约能力":
+    - generic: 履约能力
+  - tab "连接用户":
+    - generic: 连接用户
+- tabpanel "创作能力"
+- heading "最新15个视频表现柱状图" [level=3]
+- group "checkbox-group":
+  - checkbox "排除营销流量"
+  - generic: 排除营销流量
+- group "checkbox-group":
+  - checkbox "全部" [checked]:
+    - checkbox "全部" [checked]
+    - generic: 全部
+  - checkbox "个人视频":
+    - checkbox "个人视频"
+    - generic: 个人视频
+  - checkbox "星图视频":
+    - checkbox "星图视频"
+    - generic: 星图视频
+- generic: 播放量
+- generic: 点赞量
+- generic: 评论量
+- generic: 转发量
+- generic: 结果概览
+- generic: 最新15个视频中最低点赞量
+- generic: "314"
+- generic: 最高点赞量
+- generic: 1.3w
+- generic: 点赞量均值为
+- generic: "2762"
+- generic: 个人视频
+- generic: 星图视频
+- paragraph: 均值2762
+- heading "全部视频" [level=3]
+- group "checkbox-group":
+  - checkbox "全部" [checked]:
+    - checkbox "全部" [checked]
+    - generic: 全部
+  - checkbox "个人视频":
+    - checkbox "个人视频"
+    - generic: 个人视频
+  - checkbox "星图视频":
+    - checkbox "星图视频"
+    - generic: 星图视频
+- textbox "请输入关键词搜索"
+- textbox
+- textbox "开始日期"
+- generic: ~
+- textbox "结束日期"
+- generic: 全部 (121)
+- generic: 广东美食 (4)
+- generic: 美食探店 (3)
+- generic: 传统美食 (2)
+- generic: 科技科普 (2)
+- generic: 地方美食 (1)
+- generic: 宠物狗训练 (1)
+- generic: 家居除醛 (1)
+- generic: 明星演绎 (1)
+- generic: 水产资讯 (1)
+- generic: 美食吃播 (1)
+- generic: 其他 (110)
+- button "展开":
+  - generic: 展开
+- generic: "来个广东人说下 一脚油门是多远？ #内容过于真实 #吃货"
+- generic: 播放量
+- generic: 11.6w
+- generic: 点赞量
+- generic: 1,778
+- generic: 评论量
+- generic: "180"
+- generic: 广东人的嘴有多刁呢？
+- generic: 播放量
+- generic: 8.5w
+- generic: 点赞量
+- generic: 1,180
+- generic: 评论量
+- generic: "50"
+- generic: "你们说这对吗？ #夫妻日常 #一定要看到结尾"
+- generic: 播放量
+- generic: 23.9w
+- generic: 点赞量
+- generic: 2,136
+- generic: 评论量
+- generic: "156"
+- generic: 接到陌生电话请沉默三秒
+- generic: 播放量
+- generic: 6.1w
+- generic: 点赞量
+- generic: 1,120
+- generic: 评论量
+- generic: "91"
+- generic: 刷到即躲过，一定要告诉家里人
+- generic: 私人银行
+- generic: 播放量
+- generic: 4.1w
+- generic: 点赞量
+- generic: "659"
+- generic: 评论量
+- generic: "11"
+- generic: "祝亲爱的祖国繁荣昌盛 国泰民安 #给祖国庆生 #国庆"
+- generic: 播放量
+- generic: 15.8w
+- generic: 点赞量
+- generic: 3,162
+- generic: 评论量
+- generic: "126"
+- generic: "高手间的博弈 往往没那么简单 #电影侦战 #古天乐 #任达华 #谢君豪 #港片"
+- generic: 播放量
+- generic: 2.9w
+- generic: 点赞量
+- generic: 3,660
+- generic: 评论量
+- generic: "50"
+- generic: "广东话真的很简单 #粤语 #一定要看到最后"
+- generic: 播放量
+- generic: 11.4w
+- generic: 点赞量
+- generic: 1,251
+- generic: 评论量
+- generic: "25"
+- button "" [disabled]:
+  - generic: 
+- list:
+  - listitem: "1"
+  - listitem: "2"
+  - listitem: "3"
+  - listitem: "4"
+  - listitem: ...
+  - listitem: "16"
+- button "":
+  - generic: 
+
+## 创作能力 · 评论量
+口径：平台固定：最新15条，全部视频，未排除营销流量
+
+- tablist:
+  - tab "达人概览":
+    - generic: 达人概览
+  - tab "商业能力":
+    - generic: 商业能力
+  - tab "创作能力" [selected]:
+    - generic: 创作能力
+  - tab "履约能力":
+    - generic: 履约能力
+  - tab "连接用户":
+    - generic: 连接用户
+- tabpanel "创作能力"
+- heading "最新15个视频表现柱状图" [level=3]
+- group "checkbox-group":
+  - checkbox "排除营销流量"
+  - generic: 排除营销流量
+- group "checkbox-group":
+  - checkbox "全部" [checked]:
+    - checkbox "全部" [checked]
+    - generic: 全部
+  - checkbox "个人视频":
+    - checkbox "个人视频"
+    - generic: 个人视频
+  - checkbox "星图视频":
+    - checkbox "星图视频"
+    - generic: 星图视频
+- generic: 播放量
+- generic: 点赞量
+- generic: 评论量
+- generic: 转发量
+- generic: 结果概览
+- generic: 最新15个视频中最低评论量
+- generic: "10"
+- generic: 最高评论量
+- generic: "3649"
+- generic: 评论量均值为
+- generic: "336"
+- generic: 个人视频
+- generic: 星图视频
+- paragraph: 均值336
+- heading "全部视频" [level=3]
+- group "checkbox-group":
+  - checkbox "全部" [checked]:
+    - checkbox "全部" [checked]
+    - generic: 全部
+  - checkbox "个人视频":
+    - checkbox "个人视频"
+    - generic: 个人视频
+  - checkbox "星图视频":
+    - checkbox "星图视频"
+    - generic: 星图视频
+- textbox "请输入关键词搜索"
+- textbox
+- textbox "开始日期"
+- generic: ~
+- textbox "结束日期"
+- generic: 全部 (121)
+- generic: 广东美食 (4)
+- generic: 美食探店 (3)
+- generic: 传统美食 (2)
+- generic: 科技科普 (2)
+- generic: 地方美食 (1)
+- generic: 宠物狗训练 (1)
+- generic: 家居除醛 (1)
+- generic: 明星演绎 (1)
+- generic: 水产资讯 (1)
+- generic: 美食吃播 (1)
+- generic: 其他 (110)
+- button "展开":
+  - generic: 展开
+- generic: "来个广东人说下 一脚油门是多远？ #内容过于真实 #吃货"
+- generic: 播放量
+- generic: 11.6w
+- generic: 点赞量
+- generic: 1,778
+- generic: 评论量
+- generic: "180"
+- generic: 广东人的嘴有多刁呢？
+- generic: 播放量
+- generic: 8.5w
+- generic: 点赞量
+- generic: 1,180
+- generic: 评论量
+- generic: "50"
+- generic: "你们说这对吗？ #夫妻日常 #一定要看到结尾"
+- generic: 播放量
+- generic: 23.9w
+- generic: 点赞量
+- generic: 2,136
+- generic: 评论量
+- generic: "156"
+- generic: 接到陌生电话请沉默三秒
+- generic: 播放量
+- generic: 6.1w
+- generic: 点赞量
+- generic: 1,120
+- generic: 评论量
+- generic: "91"
+- generic: 刷到即躲过，一定要告诉家里人
+- generic: 私人银行
+- generic: 播放量
+- generic: 4.1w
+- generic: 点赞量
+- generic: "659"
+- generic: 评论量
+- generic: "11"
+- generic: "祝亲爱的祖国繁荣昌盛 国泰民安 #给祖国庆生 #国庆"
+- generic: 播放量
+- generic: 15.8w
+- generic: 点赞量
+- generic: 3,162
+- generic: 评论量
+- generic: "126"
+- generic: "高手间的博弈 往往没那么简单 #电影侦战 #古天乐 #任达华 #谢君豪 #港片"
+- generic: 播放量
+- generic: 2.9w
+- generic: 点赞量
+- generic: 3,660
+- generic: 评论量
+- generic: "50"
+- generic: "广东话真的很简单 #粤语 #一定要看到最后"
+- generic: 播放量
+- generic: 11.4w
+- generic: 点赞量
+- generic: 1,251
+- generic: 评论量
+- generic: "25"
+- button "" [disabled]:
+  - generic: 
+- list:
+  - listitem: "1"
+  - listitem: "2"
+  - listitem: "3"
+  - listitem: "4"
+  - listitem: ...
+  - listitem: "16"
+- button "":
+  - generic: 
+
+## 创作能力 · 转发量
+口径：平台固定：最新15条，全部视频，未排除营销流量
+
+- tablist:
+  - tab "达人概览":
+    - generic: 达人概览
+  - tab "商业能力":
+    - generic: 商业能力
+  - tab "创作能力" [selected]:
+    - generic: 创作能力
+  - tab "履约能力":
+    - generic: 履约能力
+  - tab "连接用户":
+    - generic: 连接用户
+- tabpanel "创作能力"
+- heading "最新15个视频表现柱状图" [level=3]
+- group "checkbox-group":
+  - checkbox "排除营销流量"
+  - generic: 排除营销流量
+- group "checkbox-group":
+  - checkbox "全部" [checked]:
+    - checkbox "全部" [checked]
+    - generic: 全部
+  - checkbox "个人视频":
+    - checkbox "个人视频"
+    - generic: 个人视频
+  - checkbox "星图视频":
+    - checkbox "星图视频"
+    - generic: 星图视频
+- generic: 播放量
+- generic: 点赞量
+- generic: 评论量
+- generic: 转发量
+- generic: 结果概览
+- generic: 最新15个视频中最低转发量
+- generic: "27"
+- generic: 最高转发量
+- generic: "8952"
+- generic: 转发量均值为
+- generic: "1199"
+- generic: 个人视频
+- generic: 星图视频
+- paragraph: 均值1199
+- heading "全部视频" [level=3]
+- group "checkbox-group":
+  - checkbox "全部" [checked]:
+    - checkbox "全部" [checked]
+    - generic: 全部
+  - checkbox "个人视频":
+    - checkbox "个人视频"
+    - generic: 个人视频
+  - checkbox "星图视频":
+    - checkbox "星图视频"
+    - generic: 星图视频
+- textbox "请输入关键词搜索"
+- textbox
+- textbox "开始日期"
+- generic: ~
+- textbox "结束日期"
+- generic: 全部 (121)
+- generic: 广东美食 (4)
+- generic: 美食探店 (3)
+- generic: 传统美食 (2)
+- generic: 科技科普 (2)
+- generic: 地方美食 (1)
+- generic: 宠物狗训练 (1)
+- generic: 家居除醛 (1)
+- generic: 明星演绎 (1)
+- generic: 水产资讯 (1)
+- generic: 美食吃播 (1)
+- generic: 其他 (110)
+- button "展开":
+  - generic: 展开
+- generic: "来个广东人说下 一脚油门是多远？ #内容过于真实 #吃货"
+- generic: 播放量
+- generic: 11.6w
+- generic: 点赞量
+- generic: 1,778
+- generic: 评论量
+- generic: "180"
+- generic: 广东人的嘴有多刁呢？
+- generic: 播放量
+- generic: 8.5w
+- generic: 点赞量
+- generic: 1,180
+- generic: 评论量
+- generic: "50"
+- generic: "你们说这对吗？ #夫妻日常 #一定要看到结尾"
+- generic: 播放量
+- generic: 23.9w
+- generic: 点赞量
+- generic: 2,136
+- generic: 评论量
+- generic: "156"
+- generic: 接到陌生电话请沉默三秒
+- generic: 播放量
+- generic: 6.1w
+- generic: 点赞量
+- generic: 1,120
+- generic: 评论量
+- generic: "91"
+- generic: 刷到即躲过，一定要告诉家里人
+- generic: 私人银行
+- generic: 播放量
+- generic: 4.1w
+- generic: 点赞量
+- generic: "659"
+- generic: 评论量
+- generic: "11"
+- generic: "祝亲爱的祖国繁荣昌盛 国泰民安 #给祖国庆生 #国庆"
+- generic: 播放量
+- generic: 15.8w
+- generic: 点赞量
+- generic: 3,162
+- generic: 评论量
+- generic: "126"
+- generic: "高手间的博弈 往往没那么简单 #电影侦战 #古天乐 #任达华 #谢君豪 #港片"
+- generic: 播放量
+- generic: 2.9w
+- generic: 点赞量
+- generic: 3,660
+- generic: 评论量
+- generic: "50"
+- generic: "广东话真的很简单 #粤语 #一定要看到最后"
+- generic: 播放量
+- generic: 11.4w
+- generic: 点赞量
+- generic: 1,251
+- generic: 评论量
+- generic: "25"
+- button "" [disabled]:
+  - generic: 
+- list:
+  - listitem: "1"
+  - listitem: "2"
+  - listitem: "3"
+  - listitem: "4"
+  - listitem: ...
+  - listitem: "16"
+- button "":
+  - generic: 
+
+## 商业能力完整栏目 · 1
+口径：近90天，个人视频，未排除营销流量；商单暂无数据
+
+- tablist:
+  - tab "达人概览":
+    - generic: 达人概览
+  - tab "商业能力" [selected]:
+    - generic: 商业能力
+  - tab "创作能力":
+    - generic: 创作能力
+  - tab "履约能力":
+    - generic: 履约能力
+  - tab "连接用户":
+    - generic: 连接用户
+- tabpanel "商业能力"
+- heading "传播价值" [level=2]
+- generic: 内容数据
+- generic: 该达人近90天内暂无商单数据
+- group "checkbox-group":
+  - checkbox "排除营销流量"
+  - generic: 排除营销流量
+- group "checkbox-group":
+  - checkbox "个人视频" [checked]:
+    - checkbox "个人视频" [checked]
+    - generic: 个人视频
+  - checkbox "星图视频" [disabled]:
+    - checkbox "星图视频" [disabled]
+    - generic: 星图视频
+- textbox
+- generic: 数据范围：
+- generic: 近90天
+- generic: 播放量中位数
+- generic: 7w
+- generic: 优于
+- generic: 96.94%
+- generic: 同类型达人
+- generic: 完播率
+- generic: 18.6%
+- generic: 优于
+- generic: 82.72%
+- generic: 同类型达人
+- generic: 互动率
+- generic: 3.7%
+- generic: 优于
+- generic: 67.58%
+- generic: 同类型达人
+- generic: 发布作品
+- generic: "71"
+- generic: 平均时长
+- generic: 110s
+- generic: 平均点赞
+- generic: 5,189
+- generic: 平均评论
+- generic: "360"
+- generic: 平均转发
+- generic: 4,928
+- generic: 性价比/效果预估
+- checkbox "排除营销流量"
+- generic: 排除营销流量
+- textbox
+- generic: 视频类型：
+- generic: 植入视频
+- generic: 预期CPM
+- generic: "568.1"
+- generic: 预期CPE
+- generic: "35.6"
+- generic: 预期播放量
+- generic: 8.8w
+- generic: 爆文率
+- generic: "-"
+- generic: 优秀传播视频
+- generic: "你们说这小蛋糕对吗？ #老式男友 #一定要看到结尾"
+- generic: 播放量
+- generic: 34.5w
+- generic: 点赞量
+- generic: 6,210
+- generic: 评论量
+- generic: "152"
+- generic: "十几年夫妻的相处之道 #夫妻 #情感 #共鸣"
+- generic: 播放量
+- generic: 73.3w
+- generic: 点赞量
+- generic: 1.3w
+- generic: 评论量
+- generic: "416"
+- generic: "你是哪一批呢？ #国庆 #假期"
+- generic: 播放量
+- generic: 80.7w
+- generic: 点赞量
+- generic: 6,278
+- generic: 评论量
+- generic: 3,649
+- generic: "什么是三观不合？ #夫妻日常 #观念"
+- generic: 播放量
+- generic: 726.2w
+- generic: 点赞量
+- generic: 18.6w
+- generic: 评论量
+- generic: 6,669
+- heading "种草价值" [level=2]
+- textbox
+- generic: 数据范围：
+- generic: 近90天
+- generic: 该达人近90天内暂无商单数据
+- heading "转化价值" [level=2]
+- textbox
+- generic: 数据范围：
+- generic: 近90天
+- generic: 该达人近90天内商单中暂未挂载组件
+
+## 履约能力与行业图表 · 1
+口径：近90天
+
+- tablist:
+  - tab "达人概览":
+    - generic: 达人概览
+  - tab "商业能力":
+    - generic: 商业能力
+  - tab "创作能力":
+    - generic: 创作能力
+  - tab "履约能力" [selected]:
+    - generic: 履约能力
+  - tab "连接用户":
+    - generic: 连接用户
+- tabpanel "履约能力"
+- heading "履约能力分析" [level=2]
+- textbox
+- generic: 数据范围：
+- generic: 近90天
+- generic: 48h消息回复率
+- heading "0" [level=2]
+- generic: "%"
+- generic: 好评率
+- heading "-" [level=2]
+- generic: 信用分
+- heading "70" [level=2]
+- generic: 信用普通
+- generic: 合作行业数
+- heading "-" [level=2]
+- generic: 合作商单数
+- heading "0" [level=2]
+- generic: 进行中任务数
+- heading "0" [level=2]
+- generic: 最大同时进行任务数
+- heading "-" [level=2]
+- generic: 合作行业商单分析
+- generic: 暂无数据
+- generic: 合作行业播放量分析
+- generic: 暂无数据
+
+## 连接用户 · 趋势漏斗和观众画像 · 1
+口径：平台固定月度及30天环比，行业不限
+
+- tablist:
+  - tab "达人概览":
+    - generic: 达人概览
+  - tab "商业能力":
+    - generic: 商业能力
+  - tab "创作能力":
+    - generic: 创作能力
+  - tab "履约能力":
+    - generic: 履约能力
+  - tab "连接用户" [selected]:
+    - generic: 连接用户
+- tabpanel "连接用户"
+- heading "连接用户分布" [level=2]
+- textbox
+- generic: 行业：
+- generic: 不限
+- generic: 连接用户数
+- generic: 7,158,202
+- generic: 30天环比 +263.7%
+- generic: 了解
+- generic: 3,329,445
+- generic: 30天环比 +238.1%
+- generic: 兴趣
+- generic: 3,656,219
+- generic: 30天环比 +288.6%
+- generic: 喜欢
+- generic: 172,531
+- generic: 30天环比 +305.5%
+- generic: 追随
+- generic: "7"
+- generic: 30天环比 +133.3%
+- heading "连接用户趋势" [level=2]
+- heading "连接用户漏斗" [level=2]
+- generic: 洞察“达人”和“已观看视频的去重用户”之间的远近关系
+- button "查看全部":
+  - generic: 查看全部
+- generic: 了解
+- generic: 46.5%
+- generic: 332.9w
+- generic: 兴趣
+- generic: 51.1%
+- generic: 365.6w
+- generic: 喜欢
+- generic: 2.4%
+- generic: 17.3w
+- generic: 追随
+- generic: 0%
+- generic: "7"
+- heading "传播型达人" [level=2]
+- generic: 总结
+- paragraph:
+  - text: 月度连接总用户数
+  - strong: 715.8w，环比 +263.7%
+- paragraph:
+  - text: 位于行业内
+  - strong: TOP 10%
+- generic: 连接用户类型
+- paragraph:
+  - text: 触达用户
+  - strong: 24-30岁居多，男性居多
+- paragraph:
+  - text: 集中
+  - strong: 分布在一线城市
+
+## 连接用户 · 趋势漏斗和观众画像 · 2
+口径：平台固定月度及30天环比，行业不限
+
+- tablist:
+  - tab "达人概览":
+    - generic: 达人概览
+  - tab "商业能力":
+    - generic: 商业能力
+  - tab "创作能力":
+    - generic: 创作能力
+  - tab "履约能力":
+    - generic: 履约能力
+  - tab "连接用户" [selected]:
+    - generic: 连接用户
+- tabpanel "连接用户"
+- heading "连接用户分布" [level=2]
+- textbox
+- generic: 行业：
+- generic: 不限
+- generic: 连接用户数
+- generic: 7,158,202
+- generic: 30天环比 +263.7%
+- generic: 了解
+- generic: 3,329,445
+- generic: 30天环比 +238.1%
+- generic: 兴趣
+- generic: 3,656,219
+- generic: 30天环比 +288.6%
+- generic: 喜欢
+- generic: 172,531
+- generic: 30天环比 +305.5%
+- generic: 追随
+- generic: "7"
+- generic: 30天环比 +133.3%
+- heading "连接用户趋势" [level=2]
+- heading "连接用户漏斗" [level=2]
+- generic: 洞察“达人”和“已观看视频的去重用户”之间的远近关系
+- button "查看全部":
+  - generic: 查看全部
+- generic: 了解
+- generic: 46.5%
+- generic: 332.9w
+- generic: 兴趣
+- generic: 51.1%
+- generic: 365.6w
+- generic: 喜欢
+- generic: 2.4%
+- generic: 17.3w
+- generic: 追随
+- generic: 0%
+- generic: "7"
+- heading "传播型达人" [level=2]
+- generic: 总结
+- paragraph:
+  - text: 月度连接总用户数
+  - strong: 715.8w，环比 +263.7%
+- paragraph:
+  - text: 位于行业内
+  - strong: TOP 10%
+- generic: 连接用户类型
+- paragraph:
+  - text: 触达用户
+  - strong: 24-30岁居多，男性居多
+- paragraph:
+  - text: 集中
+  - strong: 分布在一线城市
+- generic: 连接用户来源
+- generic: 流量来源
+- generic: 内容一级标签
+- button "个人视频":
+  - generic: 个人视频
+- generic: 内容二级标签
+- button "情感":
+  - generic: 情感
+- generic: 连接用户画像
+- group "checkbox-group":
+  - checkbox "观众画像" [checked]:
+    - checkbox "观众画像" [checked]
+    - generic: 观众画像
+  - checkbox "粉丝画像":
+    - checkbox "粉丝画像"
+    - generic: 粉丝画像
+  - checkbox "铁粉画像":
+    - checkbox "铁粉画像"
+    - generic: 铁粉画像
+- paragraph: 性别分布
+- generic: 男性占比
+- generic: 61.3%
+- generic: 女性占比
+- generic: 38.7%
+- paragraph: 年龄分布
+- paragraph: 全国省份分布
+- text: 地域占比 TOP10
+- group "checkbox-group":
+  - checkbox "省份" [checked]:
+    - checkbox "省份" [checked]
+    - generic: 省份
+  - checkbox "城市":
+    - checkbox "城市"
+    - generic: 城市
+- paragraph: 城市等级分布
+- paragraph: 兴趣分布
+- paragraph: 八大人群占比
+- paragraph: 设备分布
+- generic: 加载中...
+
+## 连接用户 · 趋势漏斗和观众画像 · 3
+口径：平台固定月度及30天环比，行业不限
+
+- tablist:
+  - tab "达人概览":
+    - generic: 达人概览
+  - tab "商业能力":
+    - generic: 商业能力
+  - tab "创作能力":
+    - generic: 创作能力
+  - tab "履约能力":
+    - generic: 履约能力
+  - tab "连接用户" [selected]:
+    - generic: 连接用户
+- tabpanel "连接用户"
+- heading "连接用户分布" [level=2]
+- textbox
+- generic: 行业：
+- generic: 不限
+- generic: 连接用户数
+- generic: 7,158,202
+- generic: 30天环比 +263.7%
+- generic: 了解
+- generic: 3,329,445
+- generic: 30天环比 +238.1%
+- generic: 兴趣
+- generic: 3,656,219
+- generic: 30天环比 +288.6%
+- generic: 喜欢
+- generic: 172,531
+- generic: 30天环比 +305.5%
+- generic: 追随
+- generic: "7"
+- generic: 30天环比 +133.3%
+- heading "连接用户趋势" [level=2]
+- heading "连接用户漏斗" [level=2]
+- generic: 洞察“达人”和“已观看视频的去重用户”之间的远近关系
+- button "查看全部":
+  - generic: 查看全部
+- generic: 了解
+- generic: 46.5%
+- generic: 332.9w
+- generic: 兴趣
+- generic: 51.1%
+- generic: 365.6w
+- generic: 喜欢
+- generic: 2.4%
+- generic: 17.3w
+- generic: 追随
+- generic: 0%
+- generic: "7"
+- heading "传播型达人" [level=2]
+- generic: 总结
+- paragraph:
+  - text: 月度连接总用户数
+  - strong: 715.8w，环比 +263.7%
+- paragraph:
+  - text: 位于行业内
+  - strong: TOP 10%
+- generic: 连接用户类型
+- paragraph:
+  - text: 触达用户
+  - strong: 24-30岁居多，男性居多
+- paragraph:
+  - text: 集中
+  - strong: 分布在一线城市
+- generic: 连接用户来源
+- generic: 流量来源
+- generic: 内容一级标签
+- button "个人视频":
+  - generic: 个人视频
+- generic: 内容二级标签
+- button "情感":
+  - generic: 情感
+- generic: 连接用户画像
+- group "checkbox-group":
+  - checkbox "观众画像" [checked]:
+    - checkbox "观众画像" [checked]
+    - generic: 观众画像
+  - checkbox "粉丝画像":
+    - checkbox "粉丝画像"
+    - generic: 粉丝画像
+  - checkbox "铁粉画像":
+    - checkbox "铁粉画像"
+    - generic: 铁粉画像
+- paragraph: 性别分布
+- generic: 男性占比
+- generic: 61.3%
+- generic: 女性占比
+- generic: 38.7%
+- paragraph: 年龄分布
+- paragraph: 全国省份分布
+- text: 地域占比 TOP10
+- group "checkbox-group":
+  - checkbox "省份" [checked]:
+    - checkbox "省份" [checked]
+    - generic: 省份
+  - checkbox "城市":
+    - checkbox "城市"
+    - generic: 城市
+- paragraph: 城市等级分布
+- paragraph: 兴趣分布
+- paragraph: 八大人群占比
+- paragraph: 设备分布
+
+## 观众 · 城市分布
+口径：平台画像固定口径
+
+- tablist:
+  - tab "达人概览":
+    - generic: 达人概览
+  - tab "商业能力":
+    - generic: 商业能力
+  - tab "创作能力":
+    - generic: 创作能力
+  - tab "履约能力":
+    - generic: 履约能力
+  - tab "连接用户" [selected]:
+    - generic: 连接用户
+- tabpanel "连接用户"
+- heading "连接用户分布" [level=2]
+- textbox
+- generic: 行业：
+- generic: 不限
+- generic: 连接用户数
+- generic: 7,158,202
+- generic: 30天环比 +263.7%
+- generic: 了解
+- generic: 3,329,445
+- generic: 30天环比 +238.1%
+- generic: 兴趣
+- generic: 3,656,219
+- generic: 30天环比 +288.6%
+- generic: 喜欢
+- generic: 172,531
+- generic: 30天环比 +305.5%
+- generic: 追随
+- generic: "7"
+- generic: 30天环比 +133.3%
+- heading "连接用户趋势" [level=2]
+- heading "连接用户漏斗" [level=2]
+- generic: 洞察“达人”和“已观看视频的去重用户”之间的远近关系
+- button "查看全部":
+  - generic: 查看全部
+- generic: 了解
+- generic: 46.5%
+- generic: 332.9w
+- generic: 兴趣
+- generic: 51.1%
+- generic: 365.6w
+- generic: 喜欢
+- generic: 2.4%
+- generic: 17.3w
+- generic: 追随
+- generic: 0%
+- generic: "7"
+- heading "传播型达人" [level=2]
+- generic: 总结
+- paragraph:
+  - text: 月度连接总用户数
+  - strong: 715.8w，环比 +263.7%
+- paragraph:
+  - text: 位于行业内
+  - strong: TOP 10%
+- generic: 连接用户类型
+- paragraph:
+  - text: 触达用户
+  - strong: 24-30岁居多，男性居多
+- paragraph:
+  - text: 集中
+  - strong: 分布在一线城市
+- generic: 连接用户来源
+- generic: 流量来源
+- generic: 内容一级标签
+- button "个人视频":
+  - generic: 个人视频
+- generic: 内容二级标签
+- button "情感":
+  - generic: 情感
+- generic: 连接用户画像
+- group "checkbox-group":
+  - checkbox "观众画像" [checked]:
+    - checkbox "观众画像" [checked]
+    - generic: 观众画像
+  - checkbox "粉丝画像":
+    - checkbox "粉丝画像"
+    - generic: 粉丝画像
+  - checkbox "铁粉画像":
+    - checkbox "铁粉画像"
+    - generic: 铁粉画像
+- paragraph: 性别分布
+- generic: 男性占比
+- generic: 61.3%
+- generic: 女性占比
+- generic: 38.7%
+- paragraph: 年龄分布
+- paragraph: 全国省份分布
+- text: 地域占比 TOP10
+- group "checkbox-group":
+  - checkbox "省份":
+    - checkbox "省份"
+    - generic: 省份
+  - checkbox "城市" [checked]:
+    - checkbox "城市" [checked]
+    - generic: 城市
+- paragraph: 城市等级分布
+- paragraph: 兴趣分布
+- paragraph: 八大人群占比
+- paragraph: 设备分布
+
+## 连接用户 · 粉丝画像 · 1
+口径：平台画像固定口径
+
+- tablist:
+  - tab "达人概览":
+    - generic: 达人概览
+  - tab "商业能力":
+    - generic: 商业能力
+  - tab "创作能力":
+    - generic: 创作能力
+  - tab "履约能力":
+    - generic: 履约能力
+  - tab "连接用户" [selected]:
+    - generic: 连接用户
+- tabpanel "连接用户"
+- heading "连接用户分布" [level=2]
+- textbox
+- generic: 行业：
+- generic: 不限
+- generic: 连接用户数
+- generic: 7,158,202
+- generic: 30天环比 +263.7%
+- generic: 了解
+- generic: 3,329,445
+- generic: 30天环比 +238.1%
+- generic: 兴趣
+- generic: 3,656,219
+- generic: 30天环比 +288.6%
+- generic: 喜欢
+- generic: 172,531
+- generic: 30天环比 +305.5%
+- generic: 追随
+- generic: "7"
+- generic: 30天环比 +133.3%
+- heading "连接用户趋势" [level=2]
+- heading "连接用户漏斗" [level=2]
+- generic: 洞察“达人”和“已观看视频的去重用户”之间的远近关系
+- button "查看全部":
+  - generic: 查看全部
+- generic: 了解
+- generic: 46.5%
+- generic: 332.9w
+- generic: 兴趣
+- generic: 51.1%
+- generic: 365.6w
+- generic: 喜欢
+- generic: 2.4%
+- generic: 17.3w
+- generic: 追随
+- generic: 0%
+- generic: "7"
+- heading "传播型达人" [level=2]
+- generic: 总结
+- paragraph:
+  - text: 月度连接总用户数
+  - strong: 715.8w，环比 +263.7%
+- paragraph:
+  - text: 位于行业内
+  - strong: TOP 10%
+- generic: 连接用户类型
+- paragraph:
+  - text: 触达用户
+  - strong: 24-30岁居多，男性居多
+- paragraph:
+  - text: 集中
+  - strong: 分布在一线城市
+- generic: 连接用户来源
+- generic: 流量来源
+- generic: 内容一级标签
+- button "个人视频":
+  - generic: 个人视频
+- generic: 内容二级标签
+- button "情感":
+  - generic: 情感
+- generic: 连接用户画像
+- group "checkbox-group":
+  - checkbox "观众画像":
+    - checkbox "观众画像"
+    - generic: 观众画像
+  - checkbox "粉丝画像" [checked]:
+    - checkbox "粉丝画像" [checked]
+    - generic: 粉丝画像
+  - checkbox "铁粉画像":
+    - checkbox "铁粉画像"
+    - generic: 铁粉画像
+- paragraph: 性别分布
+- generic: 男性占比
+- generic: 62.5%
+- generic: 女性占比
+- generic: 37.5%
+- paragraph: 年龄分布
+- paragraph: 全国省份分布
+- text: 地域占比 TOP10
+- group "checkbox-group":
+  - checkbox "省份":
+    - checkbox "省份"
+    - generic: 省份
+  - checkbox "城市" [checked]:
+    - checkbox "城市" [checked]
+    - generic: 城市
+- paragraph: 城市等级分布
+- paragraph: 兴趣分布
+- paragraph: 八大人群占比
+- paragraph: 设备分布
+
+## 连接用户 · 铁粉画像 · 1
+口径：平台画像固定口径
+
+- tablist:
+  - tab "达人概览":
+    - generic: 达人概览
+  - tab "商业能力":
+    - generic: 商业能力
+  - tab "创作能力":
+    - generic: 创作能力
+  - tab "履约能力":
+    - generic: 履约能力
+  - tab "连接用户" [selected]:
+    - generic: 连接用户
+- tabpanel "连接用户"
+- heading "连接用户分布" [level=2]
+- textbox
+- generic: 行业：
+- generic: 不限
+- generic: 连接用户数
+- generic: 7,158,202
+- generic: 30天环比 +263.7%
+- generic: 了解
+- generic: 3,329,445
+- generic: 30天环比 +238.1%
+- generic: 兴趣
+- generic: 3,656,219
+- generic: 30天环比 +288.6%
+- generic: 喜欢
+- generic: 172,531
+- generic: 30天环比 +305.5%
+- generic: 追随
+- generic: "7"
+- generic: 30天环比 +133.3%
+- heading "连接用户趋势" [level=2]
+- heading "连接用户漏斗" [level=2]
+- generic: 洞察“达人”和“已观看视频的去重用户”之间的远近关系
+- button "查看全部":
+  - generic: 查看全部
+- generic: 了解
+- generic: 46.5%
+- generic: 332.9w
+- generic: 兴趣
+- generic: 51.1%
+- generic: 365.6w
+- generic: 喜欢
+- generic: 2.4%
+- generic: 17.3w
+- generic: 追随
+- generic: 0%
+- generic: "7"
+- heading "传播型达人" [level=2]
+- generic: 总结
+- paragraph:
+  - text: 月度连接总用户数
+  - strong: 715.8w，环比 +263.7%
+- paragraph:
+  - text: 位于行业内
+  - strong: TOP 10%
+- generic: 连接用户类型
+- paragraph:
+  - text: 触达用户
+  - strong: 24-30岁居多，男性居多
+- paragraph:
+  - text: 集中
+  - strong: 分布在一线城市
+- generic: 连接用户来源
+- generic: 流量来源
+- generic: 内容一级标签
+- button "个人视频":
+  - generic: 个人视频
+- generic: 内容二级标签
+- button "情感":
+  - generic: 情感
+- generic: 连接用户画像
+- group "checkbox-group":
+  - checkbox "观众画像":
+    - checkbox "观众画像"
+    - generic: 观众画像
+  - checkbox "粉丝画像":
+    - checkbox "粉丝画像"
+    - generic: 粉丝画像
+  - checkbox "铁粉画像" [checked]:
+    - checkbox "铁粉画像" [checked]
+    - generic: 铁粉画像
+- paragraph: 年龄分布
+- paragraph: 全国省份分布
+- text: 地域占比 TOP10
+- group "checkbox-group":
+  - checkbox "省份":
+    - checkbox "省份"
+    - generic: 省份
+  - checkbox "城市" [checked]:
+    - checkbox "城市" [checked]
+    - generic: 城市
+- paragraph: 城市等级分布
+- paragraph: 兴趣分布
+- paragraph: 八大人群占比
+- paragraph: 设备分布
+
+## 达人概览完整栏目 · 1
+口径：商业与履约近90天；代表作品与月度画像保持平台口径
+
+- tablist:
+  - tab "达人概览" [selected]:
+    - generic: 达人概览
+  - tab "商业能力":
+    - generic: 商业能力
+  - tab "创作能力":
+    - generic: 创作能力
+  - tab "履约能力":
+    - generic: 履约能力
+  - tab "连接用户":
+    - generic: 连接用户
+- tabpanel "达人概览"
+- heading "商业能力" [level=2]
+- generic: 衡量达人过往商单效果
+- generic: 该达人近90天内暂无商单数据
+- textbox
+- generic: 数据范围：
+- generic: 近90天
+- button "查看全部":
+  - generic: 查看全部
+- generic: 达人主页升级后，原星图指数五维图已下线，你可通过查看下方数据评估达人的「传播价值」「种草价值」和「转化价值」。
+- generic: 传播价值
+- generic: 个人视频
+- generic: 星图视频
+- group "checkbox-group":
+  - checkbox "排除营销流量"
+  - generic: 排除营销流量
+- generic: 播放量中位数
+- generic: 7w
+- generic: 优于
+- generic: 96.94%
+- generic: 同类型达人
+- generic: 预期CPM
+- generic: "568.1"
+- generic: 完播率
+- generic: 18.6%
+- generic: 优于
+- generic: 82.72%
+- generic: 同类型达人
+- generic: 互动率
+- generic: 3.7%
+- generic: 优于
+- generic: 67.58%
+- generic: 同类型达人
+- heading "创作能力" [level=2]
+- generic: 包括达人内容类型及内容数据表现
+- textbox "请输入关键词搜索"
+- button "查看全部":
+  - generic: 查看全部
+- generic: 个人爆文
+- generic: "什么是三观不合？ #夫妻日常 #观念"
+- generic: 播放量
+- generic: 726.2w
+- generic: 点赞量
+- generic: 18.6w
+- generic: 评论量
+- generic: 6,669
+- generic: 代表视频
+- generic: "未来5年，孩子上学有这些大变化 #教育 #学历 #义务教育"
+- generic: 播放量
+- generic: 102.9w
+- generic: 点赞量
+- generic: 1w
+- generic: 评论量
+- generic: "784"
+- generic: 代表视频
+- generic: "你是哪一批呢？ #国庆 #假期"
+- generic: 播放量
+- generic: 80.7w
+- generic: 点赞量
+- generic: 6,278
+- generic: 评论量
+- generic: 3,649
+- generic: 最新视频
+- generic: "夫妻没话说，从哪句敷衍开始？ #感悟人生 #内容过于真实"
+- generic: 播放量
+- generic: 6.2w
+- generic: 点赞量
+- generic: 1,219
+- generic: 评论量
+- generic: "54"
+- heading "履约能力" [level=2]
+- generic: 达人过往的履约情况及合作表现
+- textbox
+- generic: 数据范围：
+- generic: 近90天
+- button "查看全部":
+  - generic: 查看全部
+- generic: 48h消息回复率
+- heading "0" [level=2]
+- generic: "%"
+- generic: 好评率
+- heading "-" [level=2]
+- generic: 信用分
+- heading "70" [level=2]
+- heading "连接用户漏斗" [level=2]
+- generic: 洞察“达人”和“已观看视频的去重用户”之间的远近关系
+- textbox
+- generic: 行业：
+- generic: 不限
+- button "查看全部":
+  - generic: 查看全部
+- generic: 了解
+- generic: 46.5%
+- generic: 332.9w
+- generic: 兴趣
+- generic: 51.1%
+- generic: 365.6w
+- generic: 喜欢
+- generic: 2.4%
+- generic: 17.3w
+- generic: 追随
+- generic: 0%
+- generic: "7"
+- heading "传播型达人" [level=2]
+- generic: 总结
+- paragraph:
+  - text: 月度连接总用户数
+  - strong: 715.8w，环比 +263.7%
+- paragraph:
+  - text: 位于行业内
+  - strong: TOP 10%
+- generic: 连接用户类型
+- paragraph:
+  - text: 触达用户
+  - strong: 24-30岁居多，男性居多
+- paragraph:
+  - text: 集中
+  - strong: 分布在一线城市
+
+## 创作栏目与作品列表第1页 · 1
+口径：表现图固定最新15条；作品列表2026-07-17至2026-10-14
+
+- tablist:
+  - tab "达人概览":
+    - generic: 达人概览
+  - tab "商业能力":
+    - generic: 商业能力
+  - tab "创作能力" [selected]:
+    - generic: 创作能力
+  - tab "履约能力":
+    - generic: 履约能力
+  - tab "连接用户":
+    - generic: 连接用户
+- tabpanel "创作能力"
+- heading "最新15个视频表现柱状图" [level=3]
+- group "checkbox-group":
+  - checkbox "排除营销流量"
+  - generic: 排除营销流量
+- group "checkbox-group":
+  - checkbox "全部" [checked]:
+    - checkbox "全部" [checked]
+    - generic: 全部
+  - checkbox "个人视频":
+    - checkbox "个人视频"
+    - generic: 个人视频
+  - checkbox "星图视频":
+    - checkbox "星图视频"
+    - generic: 星图视频
+- generic: 播放量
+- generic: 点赞量
+- generic: 评论量
+- generic: 转发量
+- generic: 结果概览
+- generic: 最新15个视频中最低转发量
+- generic: "27"
+- generic: 最高转发量
+- generic: "8952"
+- generic: 转发量均值为
+- generic: "1199"
+- generic: 个人视频
+- generic: 星图视频
+- paragraph: 均值1199
+- generic: 接到陌生电话请沉默三秒
+- generic: 转发量 1,108
+- generic: 2026-10-06 18:23
+- heading "全部视频" [level=3]
+- group "checkbox-group":
+  - checkbox "全部" [checked]:
+    - checkbox "全部" [checked]
+    - generic: 全部
+  - checkbox "个人视频":
+    - checkbox "个人视频"
+    - generic: 个人视频
+  - checkbox "星图视频":
+    - checkbox "星图视频"
+    - generic: 星图视频
+- textbox "请输入关键词搜索"
+- textbox
+- textbox "开始日期": 2026-07-17
+- generic: ~
+- textbox "结束日期": 2026-10-14
+- generic: 全部 (68)
+- generic: 广东美食 (3)
+- generic: 传统美食 (2)
+- generic: 科技科普 (2)
+- generic: 美食探店 (2)
+- generic: 宠物狗训练 (1)
+- generic: 家居除醛 (1)
+- generic: 明星演绎 (1)
+- generic: 水产资讯 (1)
+- generic: 美食吃播 (1)
+- generic: 地方美食 (0)
+- generic: 其他 (58)
+- button "展开":
+  - generic: 展开
+- generic: "来个广东人说下 一脚油门是多远？ #内容过于真实 #吃货"
+- generic: 播放量
+- generic: 11.6w
+- generic: 点赞量
+- generic: 1,786
+- generic: 评论量
+- generic: "181"
+- generic: 广东人的嘴有多刁呢？
+- generic: 播放量
+- generic: 8.6w
+- generic: 点赞量
+- generic: 1,184
+- generic: 评论量
+- generic: "50"
+- generic: "你们说这对吗？ #夫妻日常 #一定要看到结尾"
+- generic: 播放量
+- generic: 24w
+- generic: 点赞量
+- generic: 2,139
+- generic: 评论量
+- generic: "156"
+- generic: 接到陌生电话请沉默三秒
+- generic: 播放量
+- generic: 6.1w
+- generic: 点赞量
+- generic: 1,126
+- generic: 评论量
+- generic: "91"
+- generic: 刷到即躲过，一定要告诉家里人
+- generic: 私人银行
+- generic: 播放量
+- generic: 4.1w
+- generic: 点赞量
+- generic: "660"
+- generic: 评论量
+- generic: "11"
+- generic: "祝亲爱的祖国繁荣昌盛 国泰民安 #给祖国庆生 #国庆"
+- generic: 播放量
+- generic: 15.8w
+- generic: 点赞量
+- generic: 3,166
+- generic: 评论量
+- generic: "126"
+- generic: "高手间的博弈 往往没那么简单 #电影侦战 #古天乐 #任达华 #谢君豪 #港片"
+- generic: 播放量
+- generic: 2.9w
+- generic: 点赞量
+- generic: 3,660
+- generic: 评论量
+- generic: "50"
+- generic: "广东话真的很简单 #粤语 #一定要看到最后"
+- generic: 播放量
+- generic: 11.4w
+- generic: 点赞量
+- generic: 1,251
+- generic: 评论量
+- generic: "25"
+- button "" [disabled]:
+  - generic: 
+- list:
+  - listitem: "1"
+  - listitem: "2"
+  - listitem: "3"
+  - listitem: "4"
+  - listitem: ...
+  - listitem: "9"
+- button "":
+  - generic: 
+
+## 创作栏目与作品列表第1页 · 2
+口径：表现图固定最新15条；作品列表2026-07-17至2026-10-14
+
+- tablist:
+  - tab "达人概览":
+    - generic: 达人概览
+  - tab "商业能力":
+    - generic: 商业能力
+  - tab "创作能力" [selected]:
+    - generic: 创作能力
+  - tab "履约能力":
+    - generic: 履约能力
+  - tab "连接用户":
+    - generic: 连接用户
+- tabpanel "创作能力"
+- heading "最新15个视频表现柱状图" [level=3]
+- group "checkbox-group":
+  - checkbox "排除营销流量"
+  - generic: 排除营销流量
+- group "checkbox-group":
+  - checkbox "全部" [checked]:
+    - checkbox "全部" [checked]
+    - generic: 全部
+  - checkbox "个人视频":
+    - checkbox "个人视频"
+    - generic: 个人视频
+  - checkbox "星图视频":
+    - checkbox "星图视频"
+    - generic: 星图视频
+- generic: 播放量
+- generic: 点赞量
+- generic: 评论量
+- generic: 转发量
+- generic: 结果概览
+- generic: 最新15个视频中最低转发量
+- generic: "27"
+- generic: 最高转发量
+- generic: "8952"
+- generic: 转发量均值为
+- generic: "1199"
+- generic: 个人视频
+- generic: 星图视频
+- paragraph: 均值1199
+- heading "全部视频" [level=3]
+- group "checkbox-group":
+  - checkbox "全部" [checked]:
+    - checkbox "全部" [checked]
+    - generic: 全部
+  - checkbox "个人视频":
+    - checkbox "个人视频"
+    - generic: 个人视频
+  - checkbox "星图视频":
+    - checkbox "星图视频"
+    - generic: 星图视频
+- textbox "请输入关键词搜索"
+- textbox
+- textbox "开始日期": 2026-07-17
+- generic: ~
+- textbox "结束日期": 2026-10-14
+- generic: 全部 (68)
+- generic: 广东美食 (3)
+- generic: 传统美食 (2)
+- generic: 科技科普 (2)
+- generic: 美食探店 (2)
+- generic: 宠物狗训练 (1)
+- generic: 家居除醛 (1)
+- generic: 明星演绎 (1)
+- generic: 水产资讯 (1)
+- generic: 美食吃播 (1)
+- generic: 地方美食 (0)
+- generic: 其他 (58)
+- button "展开":
+  - generic: 展开
+- generic: "来个广东人说下 一脚油门是多远？ #内容过于真实 #吃货"
+- generic: 播放量
+- generic: 11.6w
+- generic: 点赞量
+- generic: 1,786
+- generic: 评论量
+- generic: "181"
+- generic: 广东人的嘴有多刁呢？
+- generic: 播放量
+- generic: 8.6w
+- generic: 点赞量
+- generic: 1,184
+- generic: 评论量
+- generic: "50"
+- generic: "你们说这对吗？ #夫妻日常 #一定要看到结尾"
+- generic: 播放量
+- generic: 24w
+- generic: 点赞量
+- generic: 2,139
+- generic: 评论量
+- generic: "156"
+- generic: 接到陌生电话请沉默三秒
+- generic: 播放量
+- generic: 6.1w
+- generic: 点赞量
+- generic: 1,126
+- generic: 评论量
+- generic: "91"
+- generic: 刷到即躲过，一定要告诉家里人
+- generic: 私人银行
+- generic: 播放量
+- generic: 4.1w
+- generic: 点赞量
+- generic: "660"
+- generic: 评论量
+- generic: "11"
+- generic: "祝亲爱的祖国繁荣昌盛 国泰民安 #给祖国庆生 #国庆"
+- generic: 播放量
+- generic: 15.8w
+- generic: 点赞量
+- generic: 3,166
+- generic: 评论量
+- generic: "126"
+- generic: "高手间的博弈 往往没那么简单 #电影侦战 #古天乐 #任达华 #谢君豪 #港片"
+- generic: 播放量
+- generic: 2.9w
+- generic: 点赞量
+- generic: 3,660
+- generic: 评论量
+- generic: "50"
+- generic: "广东话真的很简单 #粤语 #一定要看到最后"
+- generic: 播放量
+- generic: 11.4w
+- generic: 点赞量
+- generic: 1,251
+- generic: 评论量
+- generic: "25"
+- button "" [disabled]:
+  - generic: 
+- list:
+  - listitem: "1"
+  - listitem: "2"
+  - listitem: "3"
+  - listitem: "4"
+  - listitem: ...
+  - listitem: "9"
+- button "":
+  - generic: 
+
+## 创作栏目与作品列表第1页 · 4
+口径：表现图固定最新15条；作品列表2026-07-17至2026-10-14
+
+- tablist:
+  - tab "达人概览":
+    - generic: 达人概览
+  - tab "商业能力":
+    - generic: 商业能力
+  - tab "创作能力" [selected]:
+    - generic: 创作能力
+  - tab "履约能力":
+    - generic: 履约能力
+  - tab "连接用户":
+    - generic: 连接用户
+- tabpanel "创作能力"
+- heading "最新15个视频表现柱状图" [level=3]
+- group "checkbox-group":
+  - checkbox "排除营销流量"
+  - generic: 排除营销流量
+- group "checkbox-group":
+  - checkbox "全部" [checked]:
+    - checkbox "全部" [checked]
+    - generic: 全部
+  - checkbox "个人视频":
+    - checkbox "个人视频"
+    - generic: 个人视频
+  - checkbox "星图视频":
+    - checkbox "星图视频"
+    - generic: 星图视频
+- generic: 播放量
+- generic: 点赞量
+- generic: 评论量
+- generic: 转发量
+- generic: 结果概览
+- generic: 最新15个视频中最低转发量
+- generic: "27"
+- generic: 最高转发量
+- generic: "8952"
+- generic: 转发量均值为
+- generic: "1199"
+- generic: 个人视频
+- generic: 星图视频
+- paragraph: 均值1199
+- heading "全部视频" [level=3]
+- group "checkbox-group":
+  - checkbox "全部" [checked]:
+    - checkbox "全部" [checked]
+    - generic: 全部
+  - checkbox "个人视频":
+    - checkbox "个人视频"
+    - generic: 个人视频
+  - checkbox "星图视频":
+    - checkbox "星图视频"
+    - generic: 星图视频
+- textbox "请输入关键词搜索"
+- textbox
+- textbox "开始日期": 2026-07-17
+- generic: ~
+- textbox "结束日期": 2026-10-14
+- generic: 全部 (68)
+- generic: 广东美食 (3)
+- generic: 传统美食 (2)
+- generic: 科技科普 (2)
+- generic: 美食探店 (2)
+- generic: 宠物狗训练 (1)
+- generic: 家居除醛 (1)
+- generic: 明星演绎 (1)
+- generic: 水产资讯 (1)
+- generic: 美食吃播 (1)
+- generic: 地方美食 (0)
+- generic: 其他 (58)
+- button "展开":
+  - generic: 展开
+- generic: "来个广东人说下 一脚油门是多远？ #内容过于真实 #吃货"
+- generic: 播放量
+- generic: 11.6w
+- generic: 点赞量
+- generic: 1,786
+- generic: 评论量
+- generic: "181"
+- generic: 广东人的嘴有多刁呢？
+- generic: 播放量
+- generic: 8.6w
+- generic: 点赞量
+- generic: 1,184
+- generic: 评论量
+- generic: "50"
+- generic: "你们说这对吗？ #夫妻日常 #一定要看到结尾"
+- generic: 播放量
+- generic: 24w
+- generic: 点赞量
+- generic: 2,139
+- generic: 评论量
+- generic: "156"
+- generic: 接到陌生电话请沉默三秒
+- generic: 播放量
+- generic: 6.1w
+- generic: 点赞量
+- generic: 1,126
+- generic: 评论量
+- generic: "91"
+- generic: 刷到即躲过，一定要告诉家里人
+- generic: 私人银行
+- generic: 播放量
+- generic: 4.1w
+- generic: 点赞量
+- generic: "660"
+- generic: 评论量
+- generic: "11"
+- generic: "祝亲爱的祖国繁荣昌盛 国泰民安 #给祖国庆生 #国庆"
+- generic: 播放量
+- generic: 15.8w
+- generic: 点赞量
+- generic: 3,166
+- generic: 评论量
+- generic: "126"
+- generic: "高手间的博弈 往往没那么简单 #电影侦战 #古天乐 #任达华 #谢君豪 #港片"
+- generic: 播放量
+- generic: 2.9w
+- generic: 点赞量
+- generic: 3,660
+- generic: 评论量
+- generic: "50"
+- generic: "广东话真的很简单 #粤语 #一定要看到最后"
+- generic: 播放量
+- generic: 11.4w
+- generic: 点赞量
+- generic: 1,251
+- generic: 评论量
+- generic: "25"
+- button "" [disabled]:
+  - generic: 
+- list:
+  - listitem: "1"
+  - listitem: "2"
+  - listitem: "3"
+  - listitem: "4"
+  - listitem: ...
+  - listitem: "9"
+- button "":
+  - generic: 
+- generic: 内容类型分析
+- generic: 剧情
+- generic: 30%
+- generic: 生活记录
+- generic: 10%
+- generic: 财经
+- generic: 10%
+- generic: 情感
+- generic: 10%
+- generic: 科技
+- generic: 10%
+- generic: 社会时政
+- generic: 6.7%
+- generic: 美食
+- generic: 6.7%
+- generic: 其他
+- generic: 6.7%
+- generic: 汽车
+- generic: 3.3%
+- generic: 科普
+- generic: 3.3%
+- generic: 随拍
+- generic: 3.3%
+- generic: 热词分析
+- group "checkbox-group":
+  - checkbox "评论热词" [checked]:
+    - checkbox "评论热词" [checked]
+    - generic: 评论热词
+  - checkbox "内容热词":
+    - checkbox "内容热词"
+    - generic: 内容热词
+- generic: 暂无数据
+- generic: 加载中...
+
+## 创作栏目与作品列表第1页 · 5
+口径：表现图固定最新15条；作品列表2026-07-17至2026-10-14
+
+- tablist:
+  - tab "达人概览":
+    - generic: 达人概览
+  - tab "商业能力":
+    - generic: 商业能力
+  - tab "创作能力" [selected]:
+    - generic: 创作能力
+  - tab "履约能力":
+    - generic: 履约能力
+  - tab "连接用户":
+    - generic: 连接用户
+- tabpanel "创作能力"
+- heading "最新15个视频表现柱状图" [level=3]
+- group "checkbox-group":
+  - checkbox "排除营销流量"
+  - generic: 排除营销流量
+- group "checkbox-group":
+  - checkbox "全部" [checked]:
+    - checkbox "全部" [checked]
+    - generic: 全部
+  - checkbox "个人视频":
+    - checkbox "个人视频"
+    - generic: 个人视频
+  - checkbox "星图视频":
+    - checkbox "星图视频"
+    - generic: 星图视频
+- generic: 播放量
+- generic: 点赞量
+- generic: 评论量
+- generic: 转发量
+- generic: 结果概览
+- generic: 最新15个视频中最低转发量
+- generic: "27"
+- generic: 最高转发量
+- generic: "8952"
+- generic: 转发量均值为
+- generic: "1199"
+- generic: 个人视频
+- generic: 星图视频
+- paragraph: 均值1199
+- heading "全部视频" [level=3]
+- group "checkbox-group":
+  - checkbox "全部" [checked]:
+    - checkbox "全部" [checked]
+    - generic: 全部
+  - checkbox "个人视频":
+    - checkbox "个人视频"
+    - generic: 个人视频
+  - checkbox "星图视频":
+    - checkbox "星图视频"
+    - generic: 星图视频
+- textbox "请输入关键词搜索"
+- textbox
+- textbox "开始日期": 2026-07-17
+- generic: ~
+- textbox "结束日期": 2026-10-14
+- generic: 全部 (68)
+- generic: 广东美食 (3)
+- generic: 传统美食 (2)
+- generic: 科技科普 (2)
+- generic: 美食探店 (2)
+- generic: 宠物狗训练 (1)
+- generic: 家居除醛 (1)
+- generic: 明星演绎 (1)
+- generic: 水产资讯 (1)
+- generic: 美食吃播 (1)
+- generic: 地方美食 (0)
+- generic: 其他 (58)
+- button "展开":
+  - generic: 展开
+- generic: "来个广东人说下 一脚油门是多远？ #内容过于真实 #吃货"
+- generic: 播放量
+- generic: 11.6w
+- generic: 点赞量
+- generic: 1,786
+- generic: 评论量
+- generic: "181"
+- generic: 广东人的嘴有多刁呢？
+- generic: 播放量
+- generic: 8.6w
+- generic: 点赞量
+- generic: 1,184
+- generic: 评论量
+- generic: "50"
+- generic: "你们说这对吗？ #夫妻日常 #一定要看到结尾"
+- generic: 播放量
+- generic: 24w
+- generic: 点赞量
+- generic: 2,139
+- generic: 评论量
+- generic: "156"
+- generic: 接到陌生电话请沉默三秒
+- generic: 播放量
+- generic: 6.1w
+- generic: 点赞量
+- generic: 1,126
+- generic: 评论量
+- generic: "91"
+- generic: 刷到即躲过，一定要告诉家里人
+- generic: 私人银行
+- generic: 播放量
+- generic: 4.1w
+- generic: 点赞量
+- generic: "660"
+- generic: 评论量
+- generic: "11"
+- generic: "祝亲爱的祖国繁荣昌盛 国泰民安 #给祖国庆生 #国庆"
+- generic: 播放量
+- generic: 15.8w
+- generic: 点赞量
+- generic: 3,166
+- generic: 评论量
+- generic: "126"
+- generic: "高手间的博弈 往往没那么简单 #电影侦战 #古天乐 #任达华 #谢君豪 #港片"
+- generic: 播放量
+- generic: 2.9w
+- generic: 点赞量
+- generic: 3,660
+- generic: 评论量
+- generic: "50"
+- generic: "广东话真的很简单 #粤语 #一定要看到最后"
+- generic: 播放量
+- generic: 11.4w
+- generic: 点赞量
+- generic: 1,251
+- generic: 评论量
+- generic: "25"
+- button "" [disabled]:
+  - generic: 
+- list:
+  - listitem: "1"
+  - listitem: "2"
+  - listitem: "3"
+  - listitem: "4"
+  - listitem: ...
+  - listitem: "9"
+- button "":
+  - generic: 
+- generic: 内容类型分析
+- generic: 剧情
+- generic: 30%
+- generic: 生活记录
+- generic: 10%
+- generic: 财经
+- generic: 10%
+- generic: 情感
+- generic: 10%
+- generic: 科技
+- generic: 10%
+- generic: 社会时政
+- generic: 6.7%
+- generic: 美食
+- generic: 6.7%
+- generic: 其他
+- generic: 6.7%
+- generic: 汽车
+- generic: 3.3%
+- generic: 科普
+- generic: 3.3%
+- generic: 随拍
+- generic: 3.3%
+- generic: 热词分析
+- group "checkbox-group":
+  - checkbox "评论热词" [checked]:
+    - checkbox "评论热词" [checked]
+    - generic: 评论热词
+  - checkbox "内容热词":
+    - checkbox "内容热词"
+    - generic: 内容热词
+- generic: 加载中...
+
+## 近90天作品列表 · 第2页 · 1
+口径：2026-07-17 至 2026-10-14；页面原始卡片
+
+- tablist:
+  - tab "达人概览":
+    - generic: 达人概览
+  - tab "商业能力":
+    - generic: 商业能力
+  - tab "创作能力" [selected]:
+    - generic: 创作能力
+  - tab "履约能力":
+    - generic: 履约能力
+  - tab "连接用户":
+    - generic: 连接用户
+- tabpanel "创作能力"
+- heading "最新15个视频表现柱状图" [level=3]
+- group "checkbox-group":
+  - checkbox "排除营销流量"
+  - generic: 排除营销流量
+- group "checkbox-group":
+  - checkbox "全部" [checked]:
+    - checkbox "全部" [checked]
+    - generic: 全部
+  - checkbox "个人视频":
+    - checkbox "个人视频"
+    - generic: 个人视频
+  - checkbox "星图视频":
+    - checkbox "星图视频"
+    - generic: 星图视频
+- generic: 播放量
+- generic: 点赞量
+- generic: 评论量
+- generic: 转发量
+- generic: 结果概览
+- generic: 最新15个视频中最低转发量
+- generic: "27"
+- generic: 最高转发量
+- generic: "8952"
+- generic: 转发量均值为
+- generic: "1199"
+- generic: 个人视频
+- generic: 星图视频
+- paragraph: 均值1199
+- heading "全部视频" [level=3]
+- group "checkbox-group":
+  - checkbox "全部" [checked]:
+    - checkbox "全部" [checked]
+    - generic: 全部
+  - checkbox "个人视频":
+    - checkbox "个人视频"
+    - generic: 个人视频
+  - checkbox "星图视频":
+    - checkbox "星图视频"
+    - generic: 星图视频
+- textbox "请输入关键词搜索"
+- textbox
+- textbox "开始日期": 2026-07-17
+- generic: ~
+- textbox "结束日期": 2026-10-14
+- generic: 全部 (68)
+- generic: 广东美食 (3)
+- generic: 传统美食 (2)
+- generic: 科技科普 (2)
+- generic: 美食探店 (2)
+- generic: 宠物狗训练 (1)
+- generic: 家居除醛 (1)
+- generic: 明星演绎 (1)
+- generic: 水产资讯 (1)
+- generic: 美食吃播 (1)
+- generic: 地方美食 (0)
+- generic: 其他 (58)
+- button "展开":
+  - generic: 展开
+- generic: "广东爸妈常说：可以但要有分寸 #人生感悟 #教育"
+- generic: 播放量
+- generic: 12.4w
+- generic: 点赞量
+- generic: 2,578
+- generic: 评论量
+- generic: "98"
+- generic: "十几年夫妻的相处之道 #夫妻 #情感 #共鸣"
+- generic: 播放量
+- generic: 73.8w
+- generic: 点赞量
+- generic: 1.3w
+- generic: 评论量
+- generic: "418"
+- generic: "9.30号当天的你，准备好放假了吗 #国庆"
+- generic: 播放量
+- generic: 13.5w
+- generic: 点赞量
+- generic: 1,779
+- generic: 评论量
+- generic: "37"
+- generic: "你是哪一批呢？ #国庆 #假期"
+- generic: 播放量
+- generic: 80.7w
+- generic: 点赞量
+- generic: 6,278
+- generic: 评论量
+- generic: 3,649
+- generic: "抢票加速包真的有用吗？ #高铁"
+- generic: 铁路工程
+- generic: 播放量
+- generic: 2.6w
+- generic: 点赞量
+- generic: "314"
+- generic: 评论量
+- generic: "10"
+- generic: "以后没有机顶盒了？ #实用生活技巧"
+- generic: 智能影音设备
+- generic: 家用电器
+- generic: 播放量
+- generic: 3.7w
+- generic: 点赞量
+- generic: "692"
+- generic: 评论量
+- generic: "81"
+- generic: "不可能的食物搭配 真夫妻就要真打 #一定要看到结尾"
+- generic: 播放量
+- generic: 2.6w
+- generic: 点赞量
+- generic: "380"
+- generic: 评论量
+- generic: "13"
+- generic: "南北方吃月饼的不同 #一定要看到最后 #中秋"
+- generic: 播放量
+- generic: 9.4w
+- generic: 点赞量
+- generic: 1,029
+- generic: 评论量
+- generic: "112"
+- button "":
+  - generic: 
+- list:
+  - listitem: "1"
+  - listitem: "2"
+  - listitem: "3"
+  - listitem: "4"
+  - listitem: ...
+  - listitem: "9"
+- button "":
+  - generic: 
+- generic: 内容类型分析
+- generic: 剧情
+- generic: 30%
+- generic: 生活记录
+- generic: 10%
+- generic: 财经
+- generic: 10%
+- generic: 情感
+- generic: 10%
+- generic: 科技
+- generic: 10%
+- generic: 社会时政
+- generic: 6.7%
+- generic: 美食
+- generic: 6.7%
+- generic: 其他
+- generic: 6.7%
+- generic: 汽车
+- generic: 3.3%
+- generic: 科普
+- generic: 3.3%
+- generic: 随拍
+- generic: 3.3%
+- generic: 热词分析
+- group "checkbox-group":
+  - checkbox "评论热词" [checked]:
+    - checkbox "评论热词" [checked]
+    - generic: 评论热词
+  - checkbox "内容热词":
+    - checkbox "内容热词"
+    - generic: 内容热词
+
+## 近90天作品列表 · 第3页 · 1
+口径：2026-07-17 至 2026-10-14；页面原始卡片
+
+- tablist:
+  - tab "达人概览":
+    - generic: 达人概览
+  - tab "商业能力":
+    - generic: 商业能力
+  - tab "创作能力" [selected]:
+    - generic: 创作能力
+  - tab "履约能力":
+    - generic: 履约能力
+  - tab "连接用户":
+    - generic: 连接用户
+- tabpanel "创作能力"
+- heading "最新15个视频表现柱状图" [level=3]
+- group "checkbox-group":
+  - checkbox "排除营销流量"
+  - generic: 排除营销流量
+- group "checkbox-group":
+  - checkbox "全部" [checked]:
+    - checkbox "全部" [checked]
+    - generic: 全部
+  - checkbox "个人视频":
+    - checkbox "个人视频"
+    - generic: 个人视频
+  - checkbox "星图视频":
+    - checkbox "星图视频"
+    - generic: 星图视频
+- generic: 播放量
+- generic: 点赞量
+- generic: 评论量
+- generic: 转发量
+- generic: 结果概览
+- generic: 最新15个视频中最低转发量
+- generic: "27"
+- generic: 最高转发量
+- generic: "8952"
+- generic: 转发量均值为
+- generic: "1199"
+- generic: 个人视频
+- generic: 星图视频
+- paragraph: 均值1199
+- heading "全部视频" [level=3]
+- group "checkbox-group":
+  - checkbox "全部" [checked]:
+    - checkbox "全部" [checked]
+    - generic: 全部
+  - checkbox "个人视频":
+    - checkbox "个人视频"
+    - generic: 个人视频
+  - checkbox "星图视频":
+    - checkbox "星图视频"
+    - generic: 星图视频
+- textbox "请输入关键词搜索"
+- textbox
+- textbox "开始日期": 2026-07-17
+- generic: ~
+- textbox "结束日期": 2026-10-14
+- generic: 全部 (68)
+- generic: 广东美食 (3)
+- generic: 传统美食 (2)
+- generic: 科技科普 (2)
+- generic: 美食探店 (2)
+- generic: 宠物狗训练 (1)
+- generic: 家居除醛 (1)
+- generic: 明星演绎 (1)
+- generic: 水产资讯 (1)
+- generic: 美食吃播 (1)
+- generic: 地方美食 (0)
+- generic: 其他 (58)
+- button "展开":
+  - generic: 展开
+- button "":
+  - generic: 
+- list:
+  - listitem: "1"
+  - listitem: "2"
+  - listitem: "3"
+  - listitem: "4"
+  - listitem: ...
+  - listitem: "9"
+- button "":
+  - generic: 
+- generic: 内容类型分析
+- generic: 剧情
+- generic: 30%
+- generic: 生活记录
+- generic: 10%
+- generic: 财经
+- generic: 10%
+- generic: 情感
+- generic: 10%
+- generic: 科技
+- generic: 10%
+- generic: 社会时政
+- generic: 6.7%
+- generic: 美食
+- generic: 6.7%
+- generic: 其他
+- generic: 6.7%
+- generic: 汽车
+- generic: 3.3%
+- generic: 科普
+- generic: 3.3%
+- generic: 随拍
+- generic: 3.3%
+- generic: 热词分析
+- group "checkbox-group":
+  - checkbox "评论热词" [checked]:
+    - checkbox "评论热词" [checked]
+    - generic: 评论热词
+  - checkbox "内容热词":
+    - checkbox "内容热词"
+    - generic: 内容热词
+
+## 近90天作品列表 · 第3页 · 2
+口径：2026-07-17 至 2026-10-14；页面原始卡片
+
+- tablist:
+  - tab "达人概览":
+    - generic: 达人概览
+  - tab "商业能力":
+    - generic: 商业能力
+  - tab "创作能力" [selected]:
+    - generic: 创作能力
+  - tab "履约能力":
+    - generic: 履约能力
+  - tab "连接用户":
+    - generic: 连接用户
+- tabpanel "创作能力"
+- heading "最新15个视频表现柱状图" [level=3]
+- group "checkbox-group":
+  - checkbox "排除营销流量"
+  - generic: 排除营销流量
+- group "checkbox-group":
+  - checkbox "全部" [checked]:
+    - checkbox "全部" [checked]
+    - generic: 全部
+  - checkbox "个人视频":
+    - checkbox "个人视频"
+    - generic: 个人视频
+  - checkbox "星图视频":
+    - checkbox "星图视频"
+    - generic: 星图视频
+- generic: 播放量
+- generic: 点赞量
+- generic: 评论量
+- generic: 转发量
+- generic: 结果概览
+- generic: 最新15个视频中最低转发量
+- generic: "27"
+- generic: 最高转发量
+- generic: "8952"
+- generic: 转发量均值为
+- generic: "1199"
+- generic: 个人视频
+- generic: 星图视频
+- paragraph: 均值1199
+- heading "全部视频" [level=3]
+- group "checkbox-group":
+  - checkbox "全部" [checked]:
+    - checkbox "全部" [checked]
+    - generic: 全部
+  - checkbox "个人视频":
+    - checkbox "个人视频"
+    - generic: 个人视频
+  - checkbox "星图视频":
+    - checkbox "星图视频"
+    - generic: 星图视频
+- textbox "请输入关键词搜索"
+- textbox
+- textbox "开始日期": 2026-07-17
+- generic: ~
+- textbox "结束日期": 2026-10-14
+- generic: 全部 (68)
+- generic: 广东美食 (3)
+- generic: 传统美食 (2)
+- generic: 科技科普 (2)
+- generic: 美食探店 (2)
+- generic: 宠物狗训练 (1)
+- generic: 家居除醛 (1)
+- generic: 明星演绎 (1)
+- generic: 水产资讯 (1)
+- generic: 美食吃播 (1)
+- generic: 地方美食 (0)
+- generic: 其他 (58)
+- button "展开":
+  - generic: 展开
+- generic: "当我意识到月饼只是一种形态 #中秋 #月饼"
+- generic: 月饼测评
+- generic: 传统美食
+- generic: 播放量
+- generic: 3w
+- generic: 点赞量
+- generic: "554"
+- generic: 评论量
+- generic: "22"
+- generic: "广东人还在争五仁，广式月饼已经上了外国超市货架 #广式月饼 #中秋 #广东人"
+- generic: 播放量
+- generic: 1w
+- generic: 点赞量
+- generic: "159"
+- generic: 评论量
+- generic: "9"
+- generic: "婚姻不是找一个完美的人 #人生感悟 #婚姻 #家庭"
+- generic: 播放量
+- generic: 27.7w
+- generic: 点赞量
+- generic: 4,403
+- generic: 评论量
+- generic: "159"
+- generic: "你们说这小蛋糕对吗？ #老式男友 #一定要看到结尾"
+- generic: 播放量
+- generic: 34.6w
+- generic: 点赞量
+- generic: 6,222
+- generic: 评论量
+- generic: "152"
+- generic: "带上节点坐飞机 #机场打卡地"
+- generic: 播放量
+- generic: 3w
+- generic: 点赞量
+- generic: "556"
+- generic: 评论量
+- generic: "23"
+- generic: "今天去看一套会移动的“房子” #启境GX7 #广汽 #鸿蒙智行"
+- generic: 播放量
+- generic: 17.6w
+- generic: 点赞量
+- generic: "367"
+- generic: 评论量
+- generic: "121"
+- generic: "南北月饼测评 #中秋 #月饼 #南北差异"
+- generic: 播放量
+- generic: 1.2w
+- generic: 点赞量
+- generic: "186"
+- generic: 评论量
+- generic: "12"
+- generic: 今天来完成一年前的约定
+- generic: 家庭亲子生活
+- generic: 家庭生活记录
+- generic: 播放量
+- generic: 5w
+- generic: 点赞量
+- generic: "820"
+- generic: 评论量
+- generic: "15"
+- button "":
+  - generic: 
+- list:
+  - listitem: "1"
+  - listitem: "2"
+  - listitem: "3"
+  - listitem: "4"
+  - listitem: ...
+  - listitem: "9"
+- button "":
+  - generic: 
+- generic: 内容类型分析
+- generic: 剧情
+- generic: 30%
+- generic: 生活记录
+- generic: 10%
+- generic: 财经
+- generic: 10%
+- generic: 情感
+- generic: 10%
+- generic: 科技
+- generic: 10%
+- generic: 社会时政
+- generic: 6.7%
+- generic: 美食
+- generic: 6.7%
+- generic: 其他
+- generic: 6.7%
+- generic: 汽车
+- generic: 3.3%
+- generic: 科普
+- generic: 3.3%
+- generic: 随拍
+- generic: 3.3%
+- generic: 热词分析
+- group "checkbox-group":
+  - checkbox "评论热词" [checked]:
+    - checkbox "评论热词" [checked]
+    - generic: 评论热词
+  - checkbox "内容热词":
+    - checkbox "内容热词"
+    - generic: 内容热词
+
+## 近90天作品列表 · 第4页 · 1
+口径：2026-07-17 至 2026-10-14；页面原始卡片
+
+- tablist:
+  - tab "达人概览":
+    - generic: 达人概览
+  - tab "商业能力":
+    - generic: 商业能力
+  - tab "创作能力" [selected]:
+    - generic: 创作能力
+  - tab "履约能力":
+    - generic: 履约能力
+  - tab "连接用户":
+    - generic: 连接用户
+- tabpanel "创作能力"
+- heading "最新15个视频表现柱状图" [level=3]
+- group "checkbox-group":
+  - checkbox "排除营销流量"
+  - generic: 排除营销流量
+- group "checkbox-group":
+  - checkbox "全部" [checked]:
+    - checkbox "全部" [checked]
+    - generic: 全部
+  - checkbox "个人视频":
+    - checkbox "个人视频"
+    - generic: 个人视频
+  - checkbox "星图视频":
+    - checkbox "星图视频"
+    - generic: 星图视频
+- generic: 播放量
+- generic: 点赞量
+- generic: 评论量
+- generic: 转发量
+- generic: 结果概览
+- generic: 最新15个视频中最低转发量
+- generic: "27"
+- generic: 最高转发量
+- generic: "8952"
+- generic: 转发量均值为
+- generic: "1199"
+- generic: 个人视频
+- generic: 星图视频
+- paragraph: 均值1199
+- heading "全部视频" [level=3]
+- group "checkbox-group":
+  - checkbox "全部" [checked]:
+    - checkbox "全部" [checked]
+    - generic: 全部
+  - checkbox "个人视频":
+    - checkbox "个人视频"
+    - generic: 个人视频
+  - checkbox "星图视频":
+    - checkbox "星图视频"
+    - generic: 星图视频
+- textbox "请输入关键词搜索"
+- textbox
+- textbox "开始日期": 2026-07-17
+- generic: ~
+- textbox "结束日期": 2026-10-14
+- generic: 全部 (68)
+- generic: 广东美食 (3)
+- generic: 传统美食 (2)
+- generic: 科技科普 (2)
+- generic: 美食探店 (2)
+- generic: 宠物狗训练 (1)
+- generic: 家居除醛 (1)
+- generic: 明星演绎 (1)
+- generic: 水产资讯 (1)
+- generic: 美食吃播 (1)
+- generic: 地方美食 (0)
+- generic: 其他 (58)
+- button "展开":
+  - generic: 展开
+- generic: "什么是三观不合？ #夫妻日常 #观念"
+- generic: 夫妻演绎
+- generic: 情感短剧
+- generic: 播放量
+- generic: 726.5w
+- generic: 点赞量
+- generic: 18.6w
+- generic: 评论量
+- generic: 6,672
+- generic: "当我给AI下指令 #夫妻日常"
+- generic: 播放量
+- generic: 9.4w
+- generic: 点赞量
+- generic: 1,175
+- generic: 评论量
+- generic: "48"
+- generic: "广东连续8年，生娃全国第一！#生孩子 #生育率 #广东人"
+- generic: 播放量
+- generic: 19w
+- generic: 点赞量
+- generic: 2,116
+- generic: 评论量
+- generic: 1,033
+- generic: "快告诉家里人！手机这个功能，不用时立刻关闭 #手机 #蓝牙 #卢俊宇 #手机安全"
+- generic: 摄像头安全
+- generic: 手机配件
+- generic: 科技科普
+- generic: 播放量
+- generic: 1.8w
+- generic: 点赞量
+- generic: "237"
+- generic: 评论量
+- generic: "6"
+- generic: "未来的儿媳妇你好~我应该是个慈祥的好婆婆，但你的公公看起来有点凶......#卢俊宇 #婆媳关系 #广东"
+- generic: 播放量
+- generic: 17.9w
+- generic: 点赞量
+- generic: 1,440
+- generic: 评论量
+- generic: "108"
+- generic: "不是高级餐厅去不起，而是菜市场火锅更有性价比！#火锅 #海鲜 #北京路 #卢俊宇"
+- generic: 火锅
+- generic: 美食探店
+- generic: 广东美食
+- generic: 播放量
+- generic: 12.6w
+- generic: 点赞量
+- generic: 1,671
+- generic: 评论量
+- generic: "104"
+- generic: "走！去街坊家送礼品#卢俊宇 #粤语 #广东街坊"
+- generic: 消费体验
+- generic: 播放量
+- generic: 1.9w
+- generic: 点赞量
+- generic: "316"
+- generic: 评论量
+- generic: "5"
+- generic: "郑钦文连续两场逆转 #郑钦文 #美网"
+- generic: 网球赛事
+- generic: 赛事精彩瞬间
+- generic: 体育精神
+- generic: 播放量
+- generic: 6.1w
+- generic: 点赞量
+- generic: "742"
+- generic: 评论量
+- generic: "12"
+- button "":
+  - generic: 
+- list:
+  - listitem: "1"
+  - listitem: ...
+  - listitem: "3"
+  - listitem: "4"
+  - listitem: "5"
+  - listitem: ...
+  - listitem: "9"
+- button "":
+  - generic: 
+- generic: 内容类型分析
+- generic: 剧情
+- generic: 30%
+- generic: 生活记录
+- generic: 10%
+- generic: 财经
+- generic: 10%
+- generic: 情感
+- generic: 10%
+- generic: 科技
+- generic: 10%
+- generic: 社会时政
+- generic: 6.7%
+- generic: 美食
+- generic: 6.7%
+- generic: 其他
+- generic: 6.7%
+- generic: 汽车
+- generic: 3.3%
+- generic: 科普
+- generic: 3.3%
+- generic: 随拍
+- generic: 3.3%
+- generic: 热词分析
+- group "checkbox-group":
+  - checkbox "评论热词" [checked]:
+    - checkbox "评论热词" [checked]
+    - generic: 评论热词
+  - checkbox "内容热词":
+    - checkbox "内容热词"
+    - generic: 内容热词
+
+## 近90天作品列表 · 第5页 · 1
+口径：2026-07-17 至 2026-10-14；页面原始卡片
+
+- tablist:
+  - tab "达人概览":
+    - generic: 达人概览
+  - tab "商业能力":
+    - generic: 商业能力
+  - tab "创作能力" [selected]:
+    - generic: 创作能力
+  - tab "履约能力":
+    - generic: 履约能力
+  - tab "连接用户":
+    - generic: 连接用户
+- tabpanel "创作能力"
+- heading "最新15个视频表现柱状图" [level=3]
+- group "checkbox-group":
+  - checkbox "排除营销流量"
+  - generic: 排除营销流量
+- group "checkbox-group":
+  - checkbox "全部" [checked]:
+    - checkbox "全部" [checked]
+    - generic: 全部
+  - checkbox "个人视频":
+    - checkbox "个人视频"
+    - generic: 个人视频
+  - checkbox "星图视频":
+    - checkbox "星图视频"
+    - generic: 星图视频
+- generic: 播放量
+- generic: 点赞量
+- generic: 评论量
+- generic: 转发量
+- generic: 结果概览
+- generic: 最新15个视频中最低转发量
+- generic: "27"
+- generic: 最高转发量
+- generic: "8952"
+- generic: 转发量均值为
+- generic: "1199"
+- generic: 个人视频
+- generic: 星图视频
+- paragraph: 均值1199
+- heading "全部视频" [level=3]
+- group "checkbox-group":
+  - checkbox "全部" [checked]:
+    - checkbox "全部" [checked]
+    - generic: 全部
+  - checkbox "个人视频":
+    - checkbox "个人视频"
+    - generic: 个人视频
+  - checkbox "星图视频":
+    - checkbox "星图视频"
+    - generic: 星图视频
+- textbox "请输入关键词搜索"
+- textbox
+- textbox "开始日期": 2026-07-17
+- generic: ~
+- textbox "结束日期": 2026-10-14
+- generic: 全部 (68)
+- generic: 广东美食 (3)
+- generic: 传统美食 (2)
+- generic: 科技科普 (2)
+- generic: 美食探店 (2)
+- generic: 宠物狗训练 (1)
+- generic: 家居除醛 (1)
+- generic: 明星演绎 (1)
+- generic: 水产资讯 (1)
+- generic: 美食吃播 (1)
+- generic: 地方美食 (0)
+- generic: 其他 (58)
+- button "展开":
+  - generic: 展开
+- generic: "家里这几样东西越囤越危险！甲醛超标，好多广东家庭都忽略 #甲醛 #纸箱 #保温袋 #科普"
+- generic: 家居除醛
+- generic: 播放量
+- generic: 4.4w
+- generic: 点赞量
+- generic: "700"
+- generic: 评论量
+- generic: "8"
+- generic: "恭喜广东打工人，最低工资又涨了！#广东 #工资"
+- generic: 播放量
+- generic: 49.6w
+- generic: 点赞量
+- generic: 4,349
+- generic: 评论量
+- generic: "357"
+- generic: "同一样东西，南北方的叫法竟然差这么多？#卢俊宇 #粤语 #南北差异"
+- generic: 播放量
+- generic: 20.1w
+- generic: 点赞量
+- generic: 1,477
+- generic: 评论量
+- generic: "186"
+- generic: "和广州警犬搭档一天，是种什么体验？ #卢俊宇 #警犬 #柯基"
+- generic: 宠物狗训练
+- generic: 动物助人
+- generic: 萌犬生活
+- generic: 播放量
+- generic: 9.8w
+- generic: 点赞量
+- generic: 1,387
+- generic: 评论量
+- generic: "41"
+- generic: "听到对方的优点请睁眼！#卢俊宇 #挑战 #粤语 #闭眼挑战"
+- generic: 搞笑挑战
+- generic: 有趣剧情创作
+- generic: 欢乐演绎
+- generic: 播放量
+- generic: 5.5w
+- generic: 点赞量
+- generic: "556"
+- generic: 评论量
+- generic: "14"
+- generic: "别以为是入秋吹秋风！这股风，其实是 “死而复生” 的台风 #台风 #广东天气"
+- generic: 播放量
+- generic: 57.1w
+- generic: 点赞量
+- generic: 4,484
+- generic: 评论量
+- generic: "178"
+- generic: "今日正式开学！首批 “20 后” 登场，广东各校开学仪式太有心思 #开学 #广东 #开学仪式"
+- generic: 播放量
+- generic: 2.3w
+- generic: 点赞量
+- generic: "446"
+- generic: 评论量
+- generic: "5"
+- generic: "出伏后 30 天最关键！记住 “三防三调七不要” #天气 #出伏 #养生"
+- generic: 播放量
+- generic: 3.4w
+- generic: 点赞量
+- generic: "482"
+- generic: 评论量
+- generic: "9"
+- button "":
+  - generic: 
+- list:
+  - listitem: "1"
+  - listitem: ...
+  - listitem: "4"
+  - listitem: "5"
+  - listitem: "6"
+  - listitem: ...
+  - listitem: "9"
+- button "":
+  - generic: 
+- generic: 内容类型分析
+- generic: 剧情
+- generic: 30%
+- generic: 生活记录
+- generic: 10%
+- generic: 财经
+- generic: 10%
+- generic: 情感
+- generic: 10%
+- generic: 科技
+- generic: 10%
+- generic: 社会时政
+- generic: 6.7%
+- generic: 美食
+- generic: 6.7%
+- generic: 其他
+- generic: 6.7%
+- generic: 汽车
+- generic: 3.3%
+- generic: 科普
+- generic: 3.3%
+- generic: 随拍
+- generic: 3.3%
+- generic: 热词分析
+- group "checkbox-group":
+  - checkbox "评论热词" [checked]:
+    - checkbox "评论热词" [checked]
+    - generic: 评论热词
+  - checkbox "内容热词":
+    - checkbox "内容热词"
+    - generic: 内容热词
+
+## 近90天作品列表 · 第6页 · 1
+口径：2026-07-17 至 2026-10-14；页面原始卡片
+
+- tablist:
+  - tab "达人概览":
+    - generic: 达人概览
+  - tab "商业能力":
+    - generic: 商业能力
+  - tab "创作能力" [selected]:
+    - generic: 创作能力
+  - tab "履约能力":
+    - generic: 履约能力
+  - tab "连接用户":
+    - generic: 连接用户
+- tabpanel "创作能力"
+- heading "最新15个视频表现柱状图" [level=3]
+- group "checkbox-group":
+  - checkbox "排除营销流量"
+  - generic: 排除营销流量
+- group "checkbox-group":
+  - checkbox "全部" [checked]:
+    - checkbox "全部" [checked]
+    - generic: 全部
+  - checkbox "个人视频":
+    - checkbox "个人视频"
+    - generic: 个人视频
+  - checkbox "星图视频":
+    - checkbox "星图视频"
+    - generic: 星图视频
+- generic: 播放量
+- generic: 点赞量
+- generic: 评论量
+- generic: 转发量
+- generic: 结果概览
+- generic: 最新15个视频中最低转发量
+- generic: "27"
+- generic: 最高转发量
+- generic: "8952"
+- generic: 转发量均值为
+- generic: "1199"
+- generic: 个人视频
+- generic: 星图视频
+- paragraph: 均值1199
+- heading "全部视频" [level=3]
+- group "checkbox-group":
+  - checkbox "全部" [checked]:
+    - checkbox "全部" [checked]
+    - generic: 全部
+  - checkbox "个人视频":
+    - checkbox "个人视频"
+    - generic: 个人视频
+  - checkbox "星图视频":
+    - checkbox "星图视频"
+    - generic: 星图视频
+- textbox "请输入关键词搜索"
+- textbox
+- textbox "开始日期": 2026-07-17
+- generic: ~
+- textbox "结束日期": 2026-10-14
+- generic: 全部 (68)
+- generic: 广东美食 (3)
+- generic: 传统美食 (2)
+- generic: 科技科普 (2)
+- generic: 美食探店 (2)
+- generic: 宠物狗训练 (1)
+- generic: 家居除醛 (1)
+- generic: 明星演绎 (1)
+- generic: 水产资讯 (1)
+- generic: 美食吃播 (1)
+- generic: 地方美食 (0)
+- generic: 其他 (58)
+- button "展开":
+  - generic: 展开
+- button "":
+  - generic: 
+- list:
+  - listitem: "1"
+  - listitem: ...
+  - listitem: "5"
+  - listitem: "6"
+  - listitem: "7"
+  - listitem: ...
+  - listitem: "9"
+- button "":
+  - generic: 
+- generic: 内容类型分析
+- generic: 剧情
+- generic: 30%
+- generic: 生活记录
+- generic: 10%
+- generic: 财经
+- generic: 10%
+- generic: 情感
+- generic: 10%
+- generic: 科技
+- generic: 10%
+- generic: 社会时政
+- generic: 6.7%
+- generic: 美食
+- generic: 6.7%
+- generic: 其他
+- generic: 6.7%
+- generic: 汽车
+- generic: 3.3%
+- generic: 科普
+- generic: 3.3%
+- generic: 随拍
+- generic: 3.3%
+- generic: 热词分析
+- group "checkbox-group":
+  - checkbox "评论热词" [checked]:
+    - checkbox "评论热词" [checked]
+    - generic: 评论热词
+  - checkbox "内容热词":
+    - checkbox "内容热词"
+    - generic: 内容热词
+
+## 近90天作品列表 · 第6页 · 2
+口径：2026-07-17 至 2026-10-14；页面原始卡片
+
+- tablist:
+  - tab "达人概览":
+    - generic: 达人概览
+  - tab "商业能力":
+    - generic: 商业能力
+  - tab "创作能力" [selected]:
+    - generic: 创作能力
+  - tab "履约能力":
+    - generic: 履约能力
+  - tab "连接用户":
+    - generic: 连接用户
+- tabpanel "创作能力"
+- heading "最新15个视频表现柱状图" [level=3]
+- group "checkbox-group":
+  - checkbox "排除营销流量"
+  - generic: 排除营销流量
+- group "checkbox-group":
+  - checkbox "全部" [checked]:
+    - checkbox "全部" [checked]
+    - generic: 全部
+  - checkbox "个人视频":
+    - checkbox "个人视频"
+    - generic: 个人视频
+  - checkbox "星图视频":
+    - checkbox "星图视频"
+    - generic: 星图视频
+- generic: 播放量
+- generic: 点赞量
+- generic: 评论量
+- generic: 转发量
+- generic: 结果概览
+- generic: 最新15个视频中最低转发量
+- generic: "27"
+- generic: 最高转发量
+- generic: "8952"
+- generic: 转发量均值为
+- generic: "1199"
+- generic: 个人视频
+- generic: 星图视频
+- paragraph: 均值1199
+- heading "全部视频" [level=3]
+- group "checkbox-group":
+  - checkbox "全部" [checked]:
+    - checkbox "全部" [checked]
+    - generic: 全部
+  - checkbox "个人视频":
+    - checkbox "个人视频"
+    - generic: 个人视频
+  - checkbox "星图视频":
+    - checkbox "星图视频"
+    - generic: 星图视频
+- textbox "请输入关键词搜索"
+- textbox
+- textbox "开始日期": 2026-07-17
+- generic: ~
+- textbox "结束日期": 2026-10-14
+- generic: 全部 (68)
+- generic: 广东美食 (3)
+- generic: 传统美食 (2)
+- generic: 科技科普 (2)
+- generic: 美食探店 (2)
+- generic: 宠物狗训练 (1)
+- generic: 家居除醛 (1)
+- generic: 明星演绎 (1)
+- generic: 水产资讯 (1)
+- generic: 美食吃播 (1)
+- generic: 地方美食 (0)
+- generic: 其他 (58)
+- button "展开":
+  - generic: 展开
+- generic: "现捞现吃！原汁原味才“鲜”啊~ #美食 #卢俊宇 #海鲜 #出海"
+- generic: 海鲜美食
+- generic: 广东美食
+- generic: 美食吃播
+- generic: 播放量
+- generic: 32.7w
+- generic: 点赞量
+- generic: 5,208
+- generic: 评论量
+- generic: "434"
+- generic: "一个海上网箱到底能养出多少鱼？ #湛江 #海鲜 #金鲳鱼"
+- generic: 鱼类养殖
+- generic: 水产资讯
+- generic: 播放量
+- generic: 44.4w
+- generic: 点赞量
+- generic: 5,497
+- generic: 评论量
+- generic: "485"
+- generic: "菜市场买大白菜别乱拿！这几样菜要多留个心眼 #白菜 #甲醛 #蔬菜 #食物"
+- generic: 食材选购
+- generic: 播放量
+- generic: 2.8w
+- generic: 点赞量
+- generic: "518"
+- generic: 评论量
+- generic: "39"
+- generic: "三个台风开会，第四个还在门口排队！广东这几天衣服别乱晒 #广东天气 #天气预报 #台风"
+- generic: 播放量
+- generic: 4.4w
+- generic: 点赞量
+- generic: "653"
+- generic: 评论量
+- generic: "20"
+- generic: "广东话有多少水？#广东话 #粤语 #卢俊宇"
+- generic: 播放量
+- generic: 6.5w
+- generic: 点赞量
+- generic: "998"
+- generic: 评论量
+- generic: "74"
+- generic: "这些失传的粤菜，很多广东人都没吃过！#粤菜 #广东美食 #广东 #卢俊宇"
+- generic: 广东美食
+- generic: 传统美食
+- generic: 美食探店
+- generic: 播放量
+- generic: 10.4w
+- generic: 点赞量
+- generic: 1,552
+- generic: 评论量
+- generic: "79"
+- generic: "广东老人听讲座买贵价保健品，10月1日起7天内后悔可以退 #新规 #保健品 #骗局"
+- generic: 播放量
+- generic: 4.1w
+- generic: 点赞量
+- generic: "571"
+- generic: 评论量
+- generic: "21"
+- generic: "看来还是挺有默契的 #比心挑战 #七夕"
+- generic: 播放量
+- generic: 55.9w
+- generic: 点赞量
+- generic: 4,161
+- generic: 评论量
+- generic: "130"
+- button "":
+  - generic: 
+- list:
+  - listitem: "1"
+  - listitem: ...
+  - listitem: "5"
+  - listitem: "6"
+  - listitem: "7"
+  - listitem: ...
+  - listitem: "9"
+- button "":
+  - generic: 
+- generic: 内容类型分析
+- generic: 剧情
+- generic: 30%
+- generic: 生活记录
+- generic: 10%
+- generic: 财经
+- generic: 10%
+- generic: 情感
+- generic: 10%
+- generic: 科技
+- generic: 10%
+- generic: 社会时政
+- generic: 6.7%
+- generic: 美食
+- generic: 6.7%
+- generic: 其他
+- generic: 6.7%
+- generic: 汽车
+- generic: 3.3%
+- generic: 科普
+- generic: 3.3%
+- generic: 随拍
+- generic: 3.3%
+- generic: 热词分析
+- group "checkbox-group":
+  - checkbox "评论热词" [checked]:
+    - checkbox "评论热词" [checked]
+    - generic: 评论热词
+  - checkbox "内容热词":
+    - checkbox "内容热词"
+    - generic: 内容热词
+
+## 近90天作品列表 · 第7页 · 1
+口径：2026-07-17 至 2026-10-14；页面原始卡片
+
+- tablist:
+  - tab "达人概览":
+    - generic: 达人概览
+  - tab "商业能力":
+    - generic: 商业能力
+  - tab "创作能力" [selected]:
+    - generic: 创作能力
+  - tab "履约能力":
+    - generic: 履约能力
+  - tab "连接用户":
+    - generic: 连接用户
+- tabpanel "创作能力"
+- heading "最新15个视频表现柱状图" [level=3]
+- group "checkbox-group":
+  - checkbox "排除营销流量"
+  - generic: 排除营销流量
+- group "checkbox-group":
+  - checkbox "全部" [checked]:
+    - checkbox "全部" [checked]
+    - generic: 全部
+  - checkbox "个人视频":
+    - checkbox "个人视频"
+    - generic: 个人视频
+  - checkbox "星图视频":
+    - checkbox "星图视频"
+    - generic: 星图视频
+- generic: 播放量
+- generic: 点赞量
+- generic: 评论量
+- generic: 转发量
+- generic: 结果概览
+- generic: 最新15个视频中最低转发量
+- generic: "27"
+- generic: 最高转发量
+- generic: "8952"
+- generic: 转发量均值为
+- generic: "1199"
+- generic: 个人视频
+- generic: 星图视频
+- paragraph: 均值1199
+- generic: 接到陌生电话请沉默三秒
+- generic: 转发量 1,108
+- generic: 2026-10-06 18:23
+- heading "全部视频" [level=3]
+- group "checkbox-group":
+  - checkbox "全部" [checked]:
+    - checkbox "全部" [checked]
+    - generic: 全部
+  - checkbox "个人视频":
+    - checkbox "个人视频"
+    - generic: 个人视频
+  - checkbox "星图视频":
+    - checkbox "星图视频"
+    - generic: 星图视频
+- textbox "请输入关键词搜索"
+- textbox
+- textbox "开始日期": 2026-07-17
+- generic: ~
+- textbox "结束日期": 2026-10-14
+- generic: 全部 (68)
+- generic: 广东美食 (3)
+- generic: 传统美食 (2)
+- generic: 科技科普 (2)
+- generic: 美食探店 (2)
+- generic: 宠物狗训练 (1)
+- generic: 家居除醛 (1)
+- generic: 明星演绎 (1)
+- generic: 水产资讯 (1)
+- generic: 美食吃播 (1)
+- generic: 地方美食 (0)
+- generic: 其他 (58)
+- button "展开":
+  - generic: 展开
+- generic: "让座还能收红包？一看就是老广的做法 #广东人 #暖心故事 #正能量"
+- generic: 播放量
+- generic: 13.9w
+- generic: 点赞量
+- generic: 3,946
+- generic: 评论量
+- generic: "217"
+- generic: "DV现场粉丝见面会 #卢俊宇 #DV现场 #新闻主持人"
+- generic: 播放量
+- generic: 2.2w
+- generic: 点赞量
+- generic: "530"
+- generic: 评论量
+- generic: "25"
+- generic: "一个50人的微信群，可能49个人都是托 #诈骗 #投资诈骗 #长辈必看"
+- generic: 播放量
+- generic: 7w
+- generic: 点赞量
+- generic: "955"
+- generic: 评论量
+- generic: "24"
+- generic: "当心这种伪装手机壳！明明没对着你，却全程把你拍下来 #偷拍 #热点"
+- generic: 播放量
+- generic: 73.5w
+- generic: 点赞量
+- generic: 1.6w
+- generic: 评论量
+- generic: 1,159
+- generic: "DV现场的主持服到底多久没洗了？！ #主持人日常 #dv现场 #卢俊宇"
+- generic: 播放量
+- generic: 5w
+- generic: 点赞量
+- generic: "640"
+- generic: 评论量
+- generic: "21"
+- generic: "广东人有自己的情怀聚会！粉丝见面会，硬核宠粉。#卢俊宇 #见面会 #宠粉"
+- generic: 播放量
+- generic: 7,751
+- generic: 点赞量
+- generic: "156"
+- generic: 评论量
+- generic: "8"
+- generic: "豆腐脑是吃甜还是吃咸呢？#南北差异 #豆腐脑 #饮食 #美食"
+- generic: 早餐美食
+- generic: 家常菜谱
+- generic: 播放量
+- generic: 4.9w
+- generic: 点赞量
+- generic: "632"
+- generic: 评论量
+- generic: "48"
+- generic: "这转场对吗 #万万没想到 #一定要看到最后"
+- generic: 播放量
+- generic: 70.3w
+- generic: 点赞量
+- generic: 9,798
+- generic: 评论量
+- generic: "564"
+- button "":
+  - generic: 
+- list:
+  - listitem: "1"
+  - listitem: ...
+  - listitem: "6"
+  - listitem: "7"
+  - listitem: "8"
+  - listitem: "9"
+- button "":
+  - generic: 
+- generic: 内容类型分析
+- generic: 剧情
+- generic: 30%
+- generic: 生活记录
+- generic: 10%
+- generic: 财经
+- generic: 10%
+- generic: 情感
+- generic: 10%
+- generic: 科技
+- generic: 10%
+- generic: 社会时政
+- generic: 6.7%
+- generic: 美食
+- generic: 6.7%
+- generic: 其他
+- generic: 6.7%
+- generic: 汽车
+- generic: 3.3%
+- generic: 科普
+- generic: 3.3%
+- generic: 随拍
+- generic: 3.3%
+- generic: 热词分析
+- group "checkbox-group":
+  - checkbox "评论热词" [checked]:
+    - checkbox "评论热词" [checked]
+    - generic: 评论热词
+  - checkbox "内容热词":
+    - checkbox "内容热词"
+    - generic: 内容热词
+
+## 近90天作品列表 · 第7页 · 2
+口径：2026-07-17 至 2026-10-14；页面原始卡片
+
+- tablist:
+  - tab "达人概览":
+    - generic: 达人概览
+  - tab "商业能力":
+    - generic: 商业能力
+  - tab "创作能力" [selected]:
+    - generic: 创作能力
+  - tab "履约能力":
+    - generic: 履约能力
+  - tab "连接用户":
+    - generic: 连接用户
+- tabpanel "创作能力"
+- heading "最新15个视频表现柱状图" [level=3]
+- group "checkbox-group":
+  - checkbox "排除营销流量"
+  - generic: 排除营销流量
+- group "checkbox-group":
+  - checkbox "全部" [checked]:
+    - checkbox "全部" [checked]
+    - generic: 全部
+  - checkbox "个人视频":
+    - checkbox "个人视频"
+    - generic: 个人视频
+  - checkbox "星图视频":
+    - checkbox "星图视频"
+    - generic: 星图视频
+- generic: 播放量
+- generic: 点赞量
+- generic: 评论量
+- generic: 转发量
+- generic: 结果概览
+- generic: 最新15个视频中最低转发量
+- generic: "27"
+- generic: 最高转发量
+- generic: "8952"
+- generic: 转发量均值为
+- generic: "1199"
+- generic: 个人视频
+- generic: 星图视频
+- paragraph: 均值1199
+- heading "全部视频" [level=3]
+- group "checkbox-group":
+  - checkbox "全部" [checked]:
+    - checkbox "全部" [checked]
+    - generic: 全部
+  - checkbox "个人视频":
+    - checkbox "个人视频"
+    - generic: 个人视频
+  - checkbox "星图视频":
+    - checkbox "星图视频"
+    - generic: 星图视频
+- textbox "请输入关键词搜索"
+- textbox
+- textbox "开始日期": 2026-07-17
+- generic: ~
+- textbox "结束日期": 2026-10-14
+- generic: 全部 (68)
+- generic: 广东美食 (3)
+- generic: 传统美食 (2)
+- generic: 科技科普 (2)
+- generic: 美食探店 (2)
+- generic: 宠物狗训练 (1)
+- generic: 家居除醛 (1)
+- generic: 明星演绎 (1)
+- generic: 水产资讯 (1)
+- generic: 美食吃播 (1)
+- generic: 地方美食 (0)
+- generic: 其他 (58)
+- button "展开":
+  - generic: 展开
+- generic: "让座还能收红包？一看就是老广的做法 #广东人 #暖心故事 #正能量"
+- generic: 播放量
+- generic: 13.9w
+- generic: 点赞量
+- generic: 3,946
+- generic: 评论量
+- generic: "217"
+- generic: "DV现场粉丝见面会 #卢俊宇 #DV现场 #新闻主持人"
+- generic: 播放量
+- generic: 2.2w
+- generic: 点赞量
+- generic: "530"
+- generic: 评论量
+- generic: "25"
+- generic: "一个50人的微信群，可能49个人都是托 #诈骗 #投资诈骗 #长辈必看"
+- generic: 播放量
+- generic: 7w
+- generic: 点赞量
+- generic: "955"
+- generic: 评论量
+- generic: "24"
+- generic: "当心这种伪装手机壳！明明没对着你，却全程把你拍下来 #偷拍 #热点"
+- generic: 播放量
+- generic: 73.5w
+- generic: 点赞量
+- generic: 1.6w
+- generic: 评论量
+- generic: 1,159
+- generic: "DV现场的主持服到底多久没洗了？！ #主持人日常 #dv现场 #卢俊宇"
+- generic: 播放量
+- generic: 5w
+- generic: 点赞量
+- generic: "640"
+- generic: 评论量
+- generic: "21"
+- generic: "广东人有自己的情怀聚会！粉丝见面会，硬核宠粉。#卢俊宇 #见面会 #宠粉"
+- generic: 播放量
+- generic: 7,751
+- generic: 点赞量
+- generic: "156"
+- generic: 评论量
+- generic: "8"
+- generic: "豆腐脑是吃甜还是吃咸呢？#南北差异 #豆腐脑 #饮食 #美食"
+- generic: 早餐美食
+- generic: 家常菜谱
+- generic: 播放量
+- generic: 4.9w
+- generic: 点赞量
+- generic: "632"
+- generic: 评论量
+- generic: "48"
+- generic: "这转场对吗 #万万没想到 #一定要看到最后"
+- generic: 播放量
+- generic: 70.3w
+- generic: 点赞量
+- generic: 9,798
+- generic: 评论量
+- generic: "564"
+- button "":
+  - generic: 
+- list:
+  - listitem: "1"
+  - listitem: ...
+  - listitem: "6"
+  - listitem: "7"
+  - listitem: "8"
+  - listitem: "9"
+- button "":
+  - generic: 
+- generic: 内容类型分析
+- generic: 剧情
+- generic: 30%
+- generic: 生活记录
+- generic: 10%
+- generic: 财经
+- generic: 10%
+- generic: 情感
+- generic: 10%
+- generic: 科技
+- generic: 10%
+- generic: 社会时政
+- generic: 6.7%
+- generic: 美食
+- generic: 6.7%
+- generic: 其他
+- generic: 6.7%
+- generic: 汽车
+- generic: 3.3%
+- generic: 科普
+- generic: 3.3%
+- generic: 随拍
+- generic: 3.3%
+- generic: 热词分析
+- group "checkbox-group":
+  - checkbox "评论热词" [checked]:
+    - checkbox "评论热词" [checked]
+    - generic: 评论热词
+  - checkbox "内容热词":
+    - checkbox "内容热词"
+    - generic: 内容热词
+
+## 近90天作品列表 · 第8页 · 1
+口径：2026-07-17 至 2026-10-14；页面原始卡片
+
+- tablist:
+  - tab "达人概览":
+    - generic: 达人概览
+  - tab "商业能力":
+    - generic: 商业能力
+  - tab "创作能力" [selected]:
+    - generic: 创作能力
+  - tab "履约能力":
+    - generic: 履约能力
+  - tab "连接用户":
+    - generic: 连接用户
+- tabpanel "创作能力"
+- heading "最新15个视频表现柱状图" [level=3]
+- group "checkbox-group":
+  - checkbox "排除营销流量"
+  - generic: 排除营销流量
+- group "checkbox-group":
+  - checkbox "全部" [checked]:
+    - checkbox "全部" [checked]
+    - generic: 全部
+  - checkbox "个人视频":
+    - checkbox "个人视频"
+    - generic: 个人视频
+  - checkbox "星图视频":
+    - checkbox "星图视频"
+    - generic: 星图视频
+- generic: 播放量
+- generic: 点赞量
+- generic: 评论量
+- generic: 转发量
+- generic: 结果概览
+- generic: 最新15个视频中最低转发量
+- generic: "27"
+- generic: 最高转发量
+- generic: "8952"
+- generic: 转发量均值为
+- generic: "1199"
+- generic: 个人视频
+- generic: 星图视频
+- paragraph: 均值1199
+- heading "全部视频" [level=3]
+- group "checkbox-group":
+  - checkbox "全部" [checked]:
+    - checkbox "全部" [checked]
+    - generic: 全部
+  - checkbox "个人视频":
+    - checkbox "个人视频"
+    - generic: 个人视频
+  - checkbox "星图视频":
+    - checkbox "星图视频"
+    - generic: 星图视频
+- textbox "请输入关键词搜索"
+- textbox
+- textbox "开始日期": 2026-07-17
+- generic: ~
+- textbox "结束日期": 2026-10-14
+- generic: 全部 (68)
+- generic: 广东美食 (3)
+- generic: 传统美食 (2)
+- generic: 科技科普 (2)
+- generic: 美食探店 (2)
+- generic: 宠物狗训练 (1)
+- generic: 家居除醛 (1)
+- generic: 明星演绎 (1)
+- generic: 水产资讯 (1)
+- generic: 美食吃播 (1)
+- generic: 地方美食 (0)
+- generic: 其他 (58)
+- button "展开":
+  - generic: 展开
+- button "":
+  - generic: 
+- list:
+  - listitem: "1"
+  - listitem: ...
+  - listitem: "6"
+  - listitem: "7"
+  - listitem: "8"
+  - listitem: "9"
+- button "":
+  - generic: 
+- generic: 内容类型分析
+- generic: 剧情
+- generic: 30%
+- generic: 生活记录
+- generic: 10%
+- generic: 财经
+- generic: 10%
+- generic: 情感
+- generic: 10%
+- generic: 科技
+- generic: 10%
+- generic: 社会时政
+- generic: 6.7%
+- generic: 美食
+- generic: 6.7%
+- generic: 其他
+- generic: 6.7%
+- generic: 汽车
+- generic: 3.3%
+- generic: 科普
+- generic: 3.3%
+- generic: 随拍
+- generic: 3.3%
+- generic: 热词分析
+- group "checkbox-group":
+  - checkbox "评论热词" [checked]:
+    - checkbox "评论热词" [checked]
+    - generic: 评论热词
+  - checkbox "内容热词":
+    - checkbox "内容热词"
+    - generic: 内容热词
+
+## 近90天作品列表 · 第8页 · 2
+口径：2026-07-17 至 2026-10-14；页面原始卡片
+
+- tablist:
+  - tab "达人概览":
+    - generic: 达人概览
+  - tab "商业能力":
+    - generic: 商业能力
+  - tab "创作能力" [selected]:
+    - generic: 创作能力
+  - tab "履约能力":
+    - generic: 履约能力
+  - tab "连接用户":
+    - generic: 连接用户
+- tabpanel "创作能力"
+- heading "最新15个视频表现柱状图" [level=3]
+- group "checkbox-group":
+  - checkbox "排除营销流量"
+  - generic: 排除营销流量
+- group "checkbox-group":
+  - checkbox "全部" [checked]:
+    - checkbox "全部" [checked]
+    - generic: 全部
+  - checkbox "个人视频":
+    - checkbox "个人视频"
+    - generic: 个人视频
+  - checkbox "星图视频":
+    - checkbox "星图视频"
+    - generic: 星图视频
+- generic: 播放量
+- generic: 点赞量
+- generic: 评论量
+- generic: 转发量
+- generic: 结果概览
+- generic: 最新15个视频中最低转发量
+- generic: "27"
+- generic: 最高转发量
+- generic: "8952"
+- generic: 转发量均值为
+- generic: "1199"
+- generic: 个人视频
+- generic: 星图视频
+- paragraph: 均值1199
+- heading "全部视频" [level=3]
+- group "checkbox-group":
+  - checkbox "全部" [checked]:
+    - checkbox "全部" [checked]
+    - generic: 全部
+  - checkbox "个人视频":
+    - checkbox "个人视频"
+    - generic: 个人视频
+  - checkbox "星图视频":
+    - checkbox "星图视频"
+    - generic: 星图视频
+- textbox "请输入关键词搜索"
+- textbox
+- textbox "开始日期": 2026-07-17
+- generic: ~
+- textbox "结束日期": 2026-10-14
+- generic: 全部 (68)
+- generic: 广东美食 (3)
+- generic: 传统美食 (2)
+- generic: 科技科普 (2)
+- generic: 美食探店 (2)
+- generic: 宠物狗训练 (1)
+- generic: 家居除醛 (1)
+- generic: 明星演绎 (1)
+- generic: 水产资讯 (1)
+- generic: 美食吃播 (1)
+- generic: 地方美食 (0)
+- generic: 其他 (58)
+- button "展开":
+  - generic: 展开
+- generic: "对着别人的手机念数字，就可能背上贷款？警方提醒！#诈骗 #AI #贷款"
+- generic: 播放量
+- generic: 1.5w
+- generic: 点赞量
+- generic: "276"
+- generic: 评论量
+- generic: "4"
+- generic: "为什么很多外地人来到广东，最后都不想走了？#人文 #职场 #美食"
+- generic: 美食探索
+- generic: 摆摊经营
+- generic: 个人成长
+- generic: 播放量
+- generic: 3.9w
+- generic: 点赞量
+- generic: "715"
+- generic: 评论量
+- generic: "41"
+- generic: "手机号用得越久，为什么套餐反而越贵？#手机套餐 #手机 #话费"
+- generic: 科技科普
+- generic: 播放量
+- generic: 32.6w
+- generic: 点赞量
+- generic: 7,533
+- generic: 评论量
+- generic: 2,044
+- generic: "广东人常说的“得闲饮茶”，到底是什么意思？ #早茶 #广东话 #得闲饮茶"
+- generic: 播放量
+- generic: 9.6w
+- generic: 点赞量
+- generic: 1,748
+- generic: 评论量
+- generic: "123"
+- generic: "夏天空调越开越臭？不是空调坏了 #空调 #异味 #生活小妙招"
+- generic: 家居清洁
+- generic: 电器护理
+- generic: 播放量
+- generic: 2.5w
+- generic: 点赞量
+- generic: "382"
+- generic: 评论量
+- generic: "5"
+- generic: "3到5毫克就能要命！央视曝光有毒“养生神药”，很多广东人爱吃......#健康 #药材 #喝汤"
+- generic: 播放量
+- generic: 4.3w
+- generic: 点赞量
+- generic: "545"
+- generic: 评论量
+- generic: "15"
+- generic: "粤语绕口令挑战 #绕口令 #粤语"
+- generic: 播放量
+- generic: 3.9w
+- generic: 点赞量
+- generic: "743"
+- generic: 评论量
+- generic: "30"
+- generic: "晾了三天的衣服，终于臭了 #广东天气 #潮湿 #科普"
+- generic: 家居生活
+- generic: 播放量
+- generic: 3.6w
+- generic: 点赞量
+- generic: "518"
+- generic: 评论量
+- generic: "16"
+- button "":
+  - generic: 
+- list:
+  - listitem: "1"
+  - listitem: ...
+  - listitem: "6"
+  - listitem: "7"
+  - listitem: "8"
+  - listitem: "9"
+- button "":
+  - generic: 
+- generic: 内容类型分析
+- generic: 剧情
+- generic: 30%
+- generic: 生活记录
+- generic: 10%
+- generic: 财经
+- generic: 10%
+- generic: 情感
+- generic: 10%
+- generic: 科技
+- generic: 10%
+- generic: 社会时政
+- generic: 6.7%
+- generic: 美食
+- generic: 6.7%
+- generic: 其他
+- generic: 6.7%
+- generic: 汽车
+- generic: 3.3%
+- generic: 科普
+- generic: 3.3%
+- generic: 随拍
+- generic: 3.3%
+- generic: 热词分析
+- group "checkbox-group":
+  - checkbox "评论热词" [checked]:
+    - checkbox "评论热词" [checked]
+    - generic: 评论热词
+  - checkbox "内容热词":
+    - checkbox "内容热词"
+    - generic: 内容热词
+
+## 近90天作品列表 · 第9页 · 1
+口径：2026-07-17 至 2026-10-14；页面原始卡片
+
+- tablist:
+  - tab "达人概览":
+    - generic: 达人概览
+  - tab "商业能力":
+    - generic: 商业能力
+  - tab "创作能力" [selected]:
+    - generic: 创作能力
+  - tab "履约能力":
+    - generic: 履约能力
+  - tab "连接用户":
+    - generic: 连接用户
+- tabpanel "创作能力"
+- heading "最新15个视频表现柱状图" [level=3]
+- group "checkbox-group":
+  - checkbox "排除营销流量"
+  - generic: 排除营销流量
+- group "checkbox-group":
+  - checkbox "全部" [checked]:
+    - checkbox "全部" [checked]
+    - generic: 全部
+  - checkbox "个人视频":
+    - checkbox "个人视频"
+    - generic: 个人视频
+  - checkbox "星图视频":
+    - checkbox "星图视频"
+    - generic: 星图视频
+- generic: 播放量
+- generic: 点赞量
+- generic: 评论量
+- generic: 转发量
+- generic: 结果概览
+- generic: 最新15个视频中最低转发量
+- generic: "27"
+- generic: 最高转发量
+- generic: "8952"
+- generic: 转发量均值为
+- generic: "1199"
+- generic: 个人视频
+- generic: 星图视频
+- paragraph: 均值1199
+- heading "全部视频" [level=3]
+- group "checkbox-group":
+  - checkbox "全部" [checked]:
+    - checkbox "全部" [checked]
+    - generic: 全部
+  - checkbox "个人视频":
+    - checkbox "个人视频"
+    - generic: 个人视频
+  - checkbox "星图视频":
+    - checkbox "星图视频"
+    - generic: 星图视频
+- textbox "请输入关键词搜索"
+- textbox
+- textbox "开始日期": 2026-07-17
+- generic: ~
+- textbox "结束日期": 2026-10-14
+- generic: 全部 (68)
+- generic: 广东美食 (3)
+- generic: 传统美食 (2)
+- generic: 科技科普 (2)
+- generic: 美食探店 (2)
+- generic: 宠物狗训练 (1)
+- generic: 家居除醛 (1)
+- generic: 明星演绎 (1)
+- generic: 水产资讯 (1)
+- generic: 美食吃播 (1)
+- generic: 地方美食 (0)
+- generic: 其他 (58)
+- button "展开":
+  - generic: 展开
+- generic: "又一位港片传奇走了，再见“四哥”谢贤 #谢贤去世 #香港电影 #少林足球 #一代人的回忆"
+- generic: 播放量
+- generic: 49w
+- generic: 点赞量
+- generic: 8,460
+- generic: 评论量
+- generic: "485"
+- generic: 一个夕阳下，一抹嫣红洒碧蓝。我在船上，拍拍，看看，想想。那南海的平行线。
+- generic: 播放量
+- generic: 8,429
+- generic: 点赞量
+- generic: "181"
+- generic: 评论量
+- generic: "1"
+- generic: "星爷！全都回来了！ #功夫女足 #全都回来了 #少林足球 #抖音热门小助手"
+- generic: 明星演绎
+- generic: 播放量
+- generic: 8.1w
+- generic: 点赞量
+- generic: 1,181
+- generic: 评论量
+- generic: "54"
+- generic: "未来5年，孩子上学有这些大变化 #教育 #学历 #义务教育"
+- generic: 播放量
+- generic: 103.2w
+- generic: 点赞量
+- generic: 1w
+- generic: 评论量
+- generic: "786"
+- button "":
+  - generic: 
+- list:
+  - listitem: "1"
+  - listitem: ...
+  - listitem: "6"
+  - listitem: "7"
+  - listitem: "8"
+  - listitem: "9"
+- button "" [disabled]:
+  - generic: 
+- generic: 内容类型分析
+- generic: 剧情
+- generic: 30%
+- generic: 生活记录
+- generic: 10%
+- generic: 财经
+- generic: 10%
+- generic: 情感
+- generic: 10%
+- generic: 科技
+- generic: 10%
+- generic: 社会时政
+- generic: 6.7%
+- generic: 美食
+- generic: 6.7%
+- generic: 其他
+- generic: 6.7%
+- generic: 汽车
+- generic: 3.3%
+- generic: 科普
+- generic: 3.3%
+- generic: 随拍
+- generic: 3.3%
+- generic: 热词分析
+- group "checkbox-group":
+  - checkbox "评论热词" [checked]:
+    - checkbox "评论热词" [checked]
+    - generic: 评论热词
+  - checkbox "内容热词":
+    - checkbox "内容热词"
+    - generic: 内容热词
+
+## 近90天作品列表 · 第9页 · 5
+口径：2026-07-17 至 2026-10-14；页面原始卡片
+
+- tablist:
+  - tab "达人概览":
+    - generic: 达人概览
+  - tab "商业能力":
+    - generic: 商业能力
+  - tab "创作能力" [selected]:
+    - generic: 创作能力
+  - tab "履约能力":
+    - generic: 履约能力
+  - tab "连接用户":
+    - generic: 连接用户
+- tabpanel "创作能力"
+- heading "最新15个视频表现柱状图" [level=3]
+- group "checkbox-group":
+  - checkbox "排除营销流量"
+  - generic: 排除营销流量
+- group "checkbox-group":
+  - checkbox "全部" [checked]:
+    - checkbox "全部" [checked]
+    - generic: 全部
+  - checkbox "个人视频":
+    - checkbox "个人视频"
+    - generic: 个人视频
+  - checkbox "星图视频":
+    - checkbox "星图视频"
+    - generic: 星图视频
+- generic: 播放量
+- generic: 点赞量
+- generic: 评论量
+- generic: 转发量
+- generic: 结果概览
+- generic: 最新15个视频中最低转发量
+- generic: "27"
+- generic: 最高转发量
+- generic: "8952"
+- generic: 转发量均值为
+- generic: "1199"
+- generic: 个人视频
+- generic: 星图视频
+- paragraph: 均值1199
+- heading "全部视频" [level=3]
+- group "checkbox-group":
+  - checkbox "全部" [checked]:
+    - checkbox "全部" [checked]
+    - generic: 全部
+  - checkbox "个人视频":
+    - checkbox "个人视频"
+    - generic: 个人视频
+  - checkbox "星图视频":
+    - checkbox "星图视频"
+    - generic: 星图视频
+- textbox "请输入关键词搜索"
+- textbox
+- textbox "开始日期": 2026-07-17
+- generic: ~
+- textbox "结束日期": 2026-10-14
+- generic: 全部 (68)
+- generic: 广东美食 (3)
+- generic: 传统美食 (2)
+- generic: 科技科普 (2)
+- generic: 美食探店 (2)
+- generic: 宠物狗训练 (1)
+- generic: 家居除醛 (1)
+- generic: 明星演绎 (1)
+- generic: 水产资讯 (1)
+- generic: 美食吃播 (1)
+- generic: 地方美食 (0)
+- generic: 其他 (58)
+- button "展开":
+  - generic: 展开
+- generic: "又一位港片传奇走了，再见“四哥”谢贤 #谢贤去世 #香港电影 #少林足球 #一代人的回忆"
+- generic: 播放量
+- generic: 49w
+- generic: 点赞量
+- generic: 8,460
+- generic: 评论量
+- generic: "485"
+- generic: 一个夕阳下，一抹嫣红洒碧蓝。我在船上，拍拍，看看，想想。那南海的平行线。
+- generic: 播放量
+- generic: 8,429
+- generic: 点赞量
+- generic: "181"
+- generic: 评论量
+- generic: "1"
+- generic: "星爷！全都回来了！ #功夫女足 #全都回来了 #少林足球 #抖音热门小助手"
+- generic: 明星演绎
+- generic: 播放量
+- generic: 8.1w
+- generic: 点赞量
+- generic: 1,181
+- generic: 评论量
+- generic: "54"
+- generic: "未来5年，孩子上学有这些大变化 #教育 #学历 #义务教育"
+- generic: 播放量
+- generic: 103.2w
+- generic: 点赞量
+- generic: 1w
+- generic: 评论量
+- generic: "786"
+- button "":
+  - generic: 
+- list:
+  - listitem: "1"
+  - listitem: ...
+  - listitem: "6"
+  - listitem: "7"
+  - listitem: "8"
+  - listitem: "9"
+- button "" [disabled]:
+  - generic: 
+- generic: 内容类型分析
+- generic: 剧情
+- generic: 30%
+- generic: 生活记录
+- generic: 10%
+- generic: 财经
+- generic: 10%
+- generic: 情感
+- generic: 10%
+- generic: 科技
+- generic: 10%
+- generic: 社会时政
+- generic: 6.7%
+- generic: 美食
+- generic: 6.7%
+- generic: 其他
+- generic: 6.7%
+- generic: 汽车
+- generic: 3.3%
+- generic: 科普
+- generic: 3.3%
+- generic: 随拍
+- generic: 3.3%
+- generic: 热词分析
+- group "checkbox-group":
+  - checkbox "评论热词" [checked]:
+    - checkbox "评论热词" [checked]
+    - generic: 评论热词
+  - checkbox "内容热词":
+    - checkbox "内容热词"
+    - generic: 内容热词
+- generic: 蟑螂
+- generic: 评论数
+- generic: "648"
+
+## 连接用户 · 粉丝画像（省份） · 1
+口径：平台画像固定口径
+
+- tablist:
+  - tab "达人概览":
+    - generic: 达人概览
+  - tab "商业能力":
+    - generic: 商业能力
+  - tab "创作能力":
+    - generic: 创作能力
+  - tab "履约能力":
+    - generic: 履约能力
+  - tab "连接用户" [selected]:
+    - generic: 连接用户
+- tabpanel "连接用户"
+- heading "连接用户分布" [level=2]
+- textbox
+- generic: 行业：
+- generic: 不限
+- generic: 连接用户数
+- generic: 7,158,202
+- generic: 30天环比 +263.7%
+- generic: 了解
+- generic: 3,329,445
+- generic: 30天环比 +238.1%
+- generic: 兴趣
+- generic: 3,656,219
+- generic: 30天环比 +288.6%
+- generic: 喜欢
+- generic: 172,531
+- generic: 30天环比 +305.5%
+- generic: 追随
+- generic: "7"
+- generic: 30天环比 +133.3%
+- heading "连接用户趋势" [level=2]
+- heading "连接用户漏斗" [level=2]
+- generic: 洞察“达人”和“已观看视频的去重用户”之间的远近关系
+- button "查看全部":
+  - generic: 查看全部
+- generic: 了解
+- generic: 46.5%
+- generic: 332.9w
+- generic: 兴趣
+- generic: 51.1%
+- generic: 365.6w
+- generic: 喜欢
+- generic: 2.4%
+- generic: 17.3w
+- generic: 追随
+- generic: 0%
+- generic: "7"
+- heading "传播型达人" [level=2]
+- generic: 总结
+- paragraph:
+  - text: 月度连接总用户数
+  - strong: 715.8w，环比 +263.7%
+- paragraph:
+  - text: 位于行业内
+  - strong: TOP 10%
+- generic: 连接用户类型
+- paragraph:
+  - text: 触达用户
+  - strong: 24-30岁居多，男性居多
+- paragraph:
+  - text: 集中
+  - strong: 分布在一线城市
+- generic: 连接用户来源
+- generic: 流量来源
+- generic: 内容一级标签
+- button "个人视频":
+  - generic: 个人视频
+- generic: 内容二级标签
+- button "情感":
+  - generic: 情感
+- generic: 连接用户画像
+- group "checkbox-group":
+  - checkbox "观众画像":
+    - checkbox "观众画像"
+    - generic: 观众画像
+  - checkbox "粉丝画像":
+    - checkbox "粉丝画像"
+    - generic: 粉丝画像
+  - checkbox "铁粉画像" [checked]:
+    - checkbox "铁粉画像" [checked]
+    - generic: 铁粉画像
+- paragraph: 年龄分布
+- paragraph: 全国省份分布
+- text: 地域占比 TOP10
+- group "checkbox-group":
+  - checkbox "省份" [checked]:
+    - checkbox "省份" [checked]
+    - generic: 省份
+  - checkbox "城市":
+    - checkbox "城市"
+    - generic: 城市
+- paragraph: 城市等级分布
+- paragraph: 兴趣分布
+- paragraph: 八大人群占比
+- paragraph: 设备分布
+
+## 连接用户 · 铁粉画像（省份） · 1
+口径：平台画像固定口径
+
+- tablist:
+  - tab "达人概览":
+    - generic: 达人概览
+  - tab "商业能力":
+    - generic: 商业能力
+  - tab "创作能力":
+    - generic: 创作能力
+  - tab "履约能力":
+    - generic: 履约能力
+  - tab "连接用户" [selected]:
+    - generic: 连接用户
+- tabpanel "连接用户"
+- heading "连接用户分布" [level=2]
+- textbox
+- generic: 行业：
+- generic: 不限
+- generic: 连接用户数
+- generic: 7,158,202
+- generic: 30天环比 +263.7%
+- generic: 了解
+- generic: 3,329,445
+- generic: 30天环比 +238.1%
+- generic: 兴趣
+- generic: 3,656,219
+- generic: 30天环比 +288.6%
+- generic: 喜欢
+- generic: 172,531
+- generic: 30天环比 +305.5%
+- generic: 追随
+- generic: "7"
+- generic: 30天环比 +133.3%
+- heading "连接用户趋势" [level=2]
+- heading "连接用户漏斗" [level=2]
+- generic: 洞察“达人”和“已观看视频的去重用户”之间的远近关系
+- button "查看全部":
+  - generic: 查看全部
+- generic: 了解
+- generic: 46.5%
+- generic: 332.9w
+- generic: 兴趣
+- generic: 51.1%
+- generic: 365.6w
+- generic: 喜欢
+- generic: 2.4%
+- generic: 17.3w
+- generic: 追随
+- generic: 0%
+- generic: "7"
+- heading "传播型达人" [level=2]
+- generic: 总结
+- paragraph:
+  - text: 月度连接总用户数
+  - strong: 715.8w，环比 +263.7%
+- paragraph:
+  - text: 位于行业内
+  - strong: TOP 10%
+- generic: 连接用户类型
+- paragraph:
+  - text: 触达用户
+  - strong: 24-30岁居多，男性居多
+- paragraph:
+  - text: 集中
+  - strong: 分布在一线城市
+- generic: 连接用户来源
+- generic: 流量来源
+- generic: 内容一级标签
+- button "个人视频":
+  - generic: 个人视频
+- generic: 内容二级标签
+- button "情感":
+  - generic: 情感
+- generic: 连接用户画像
+- group "checkbox-group":
+  - checkbox "观众画像":
+    - checkbox "观众画像"
+    - generic: 观众画像
+  - checkbox "粉丝画像":
+    - checkbox "粉丝画像"
+    - generic: 粉丝画像
+  - checkbox "铁粉画像" [checked]:
+    - checkbox "铁粉画像"
+    - generic: 铁粉画像
+- paragraph: 年龄分布
+- paragraph: 全国省份分布
+- text: 地域占比 TOP10
+- group "checkbox-group":
+  - checkbox "省份" [checked]:
+    - checkbox "省份"
+    - generic: 省份
+  - checkbox "城市":
+    - checkbox "城市"
+    - generic: 城市
+- paragraph: 城市等级分布
+- paragraph: 兴趣分布
+- paragraph: 八大人群占比
+- paragraph: 设备分布

@@ -1,0 +1,44 @@
+<!doctype html><html lang="zh-CN"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>叶昊霖 — Between Frames</title>
+<link rel="icon" href="favicon.svg"><link rel="stylesheet" href="ui.css"><link rel="stylesheet" href="light.css">
+<script defer src="vendor/gsap/gsap.min.js"></script><script defer src="clips.js"></script><script defer src="intuition-works-data.js"></script><script defer src="matrix.js"></script><script defer src="light.js"></script><script defer src="sound.js"></script>
+<link rel="stylesheet" href="motion.css"><link rel="stylesheet" href="film.css"><link rel="stylesheet" href="matrix.css"><link rel="stylesheet" href="studio.css"></head><body class="boot">
+<div id="opening" aria-hidden="true"><div class="cut"><i></i><i></i><i></i><i></i><i></i></div><strong>YHL</strong><span>叶昊霖　 /　 BETWEEN FRAMES</span></div>
+<button id="skip">跳过开场　↗</button>
+<header>
+<a class="brand" href="#home" aria-label="回到主页，位于顶部时重播开场" title="回到顶部 · 重播开场">YHL</a>
+<nav><a href="#experience">作品</a><a href="#about">关于</a><button data-open="menu" id="menu">菜单</button></nav>
+</header>
+<main>
+<section id="home">
+<div class="screen">
+<div class="image"></div>
+<canvas id="scene" aria-hidden="true"></canvas>
+<h1 class="signature" aria-label="叶昊霖 · Ye Haolin">
+<svg viewBox="0 0 540 166" fill="none" stroke="currentColor" stroke-width="3.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+<g transform="rotate(-5 270 83)">
+<path pathLength="1" d="M9 47 Q64 2 48 51 C19 136 95 38 110 17 C92 58 36 171 15 132 Q8 110 108 77 C144 64 120 49 103 77 Q83 109 145 80"/>
+<path pathLength="1" d="M148 51 Q237 -17 200 37 L151 116 M145 86 Q191 61 277 59 M286 15 Q207 147 249 99 L281 74"/>
+<path pathLength="1" d="M304 74 C295 56 249 102 273 99 Q285 98 307 69 Q279 116 328 78 C306 116 358 93 350 73 C344 61 321 86 363 76 Q388 68 411 31 C429 -3 388 32 370 78 Q354 122 410 71 Q385 121 443 71 L426 101 Q487 43 466 84 Q447 121 530 72 M422 49 l-3 4"/>
+</g></svg></h1>
+<div class="byline">叶昊霖 <span>剪辑与内容运营</span></div>
+<a class="downCue" href="#experience" aria-label="浏览作品"><svg width="32" height="50" viewBox="0 0 32 50" stroke="currentColor" fill="none" stroke-width="1.6" aria-hidden="true"><path d="M16 3V45M3 32L16 45L29 32"/></svg></a>
+<span class="dragCue" aria-hidden="true"><svg width="34" height="12" viewBox="0 0 34 12" fill="none" stroke="currentColor"><path d="M6 1 1 6l5 5M1 6h32m-5-5 5 5-5 5"/></svg>拖动浏览</span><div class="info"><small>精选项目</small><button id="focusProject">直觉向量 ↗</button></div><button class="openList" data-open="search">全部作品 ↗</button>
+<div class="fallback"></div>
+</div>
+<div id="experience"></div>
+</section>
+<section id="about">
+<div class="endShot"><img src="assets/travel-02.webp" alt="叶昊霖站在窗前"></div>
+<div class="signoff"><h2>叶昊霖</h2><p>广州　 /　 视频剪辑与内容运营</p>
+<button data-open="film">▶　自我介绍</button><button data-open="contact">联系我　↗</button><a class="notes" href="about.html">个人说明书 ↗</a></div>
+<a class="backTop" href="#home" aria-label="回到顶部">↑</a>
+</section></main>
+<template id="film"><video src="v3/assets/self-introduction.mp4" playsinline controls preload="none"></video></template>
+<template id="menuPage"><div class="menuGrid"><div class="menuImages"></div><div class="menuNav"><a href="#home">首页</a><a href="#experience">精选项目</a><button data-open="search">全部作品</button><a href="#about">关于我</a><button data-open="tools">创作工具</button><button data-open="contact">联系我</button><button data-open="film">自我介绍</button></div><div class="menuDocs"><a href="documents/resume.pdf" target="_blank">简历 ↗</a><a href="documents/portfolio.pdf" target="_blank">作品集 ↗</a><button data-replay>重播开场 ↺</button></div></div></template>
+<dialog aria-labelledby="title"><div class="bar"><span id="title"></span><div class="settings"><button id="audio" aria-pressed="false" aria-label="开启声音"><i></i><i></i><i></i><i></i><i></i><span>声音关</span></button><button id="pause" aria-label="暂停动画">Ⅱ</button></div><button hidden id="backMenu">返回菜单</button><button id="close" aria-label="关闭">关闭　×</button></div><div id="inside"></div></dialog>
+<template id="tools"><div class="links"><a href="https://wild-ai-topic-radar.yefengtage614.chatgpt.site" target="_blank" rel="noopener">AI 选题雷达 <small>跟进资讯，筛选选题</small><i>↗</i></a><a href="https://story-workbench-tyler-20261014.yefengtage614.chatgpt.site" target="_blank" rel="noopener">文案工作台 <small>拆解参考，比较脚本</small><i>↗</i></a><a href="https://tyler9169.github.io/motion-shot-library/" target="_blank" rel="noopener">动效镜头库 <small>预览字幕与镜头转场</small><i>↗</i></a><a href="creator-studio/index.html" target="_blank" rel="noopener">创作工作室 <small>剪辑与制作</small><i>↗</i></a></div></template>
+<template id="bio"><div class="bio"><img src="assets/travel-01.webp" alt="叶昊霖"><div><h2>叶昊霖</h2><small>广州应用科技学院 · 广州</small><p>剪直播问答时，我会先听完一整段，找到那个让对话转向的问题。拍后厨时，我等的是锅里的变化。做 AI 教程，我就自己先跑一遍，记下卡住的地方。</p><a href="about.html">个人说明书 ↗</a></div></div></template>
+<template id="contact"><div class="contactBody"><small>微信</small><button id="wx">alpha-deadpool <u>复制</u></button></div></template>
+</body></html>

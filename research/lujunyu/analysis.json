@@ -1,0 +1,129 @@
+{
+  "scope": "50条非随机精选样本",
+  "categories": [
+    {
+      "category": "健康与居家安全",
+      "orders": [
+        4,
+        5,
+        13,
+        14,
+        15,
+        19,
+        24,
+        26,
+        28,
+        32
+      ],
+      "count": 10,
+      "median_likes": 11500.0,
+      "at_least_10000": 6
+    },
+    {
+      "category": "反诈与隐私",
+      "orders": [
+        6,
+        10,
+        17,
+        18,
+        20,
+        21,
+        25,
+        29,
+        36,
+        43,
+        44
+      ],
+      "count": 11,
+      "median_likes": 1634,
+      "at_least_10000": 4
+    },
+    {
+      "category": "民生权益与政策",
+      "orders": [
+        9,
+        30,
+        33,
+        34,
+        37,
+        48
+      ],
+      "count": 6,
+      "median_likes": 8766.5,
+      "at_least_10000": 3
+    },
+    {
+      "category": "广东文化与家庭观念",
+      "orders": [
+        11,
+        12,
+        22,
+        41,
+        42
+      ],
+      "count": 5,
+      "median_likes": 2512,
+      "at_least_10000": 1
+    },
+    {
+      "category": "夫妻关系与日常",
+      "orders": [
+        35,
+        38,
+        40,
+        45,
+        49
+      ],
+      "count": 5,
+      "median_likes": 9798,
+      "at_least_10000": 2
+    },
+    {
+      "category": "天气提醒",
+      "orders": [
+        2,
+        7,
+        50
+      ],
+      "count": 3,
+      "median_likes": 7420,
+      "at_least_10000": 1
+    },
+    {
+      "category": "社会热点与公共情绪",
+      "orders": [
+        1,
+        3,
+        8,
+        16,
+        23,
+        31,
+        39
+      ],
+      "count": 7,
+      "median_likes": 1389,
+      "at_least_10000": 1
+    },
+    {
+      "category": "美食探店",
+      "orders": [
+        27,
+        46,
+        47
+      ],
+      "count": 3,
+      "median_likes": 1180,
+      "at_least_10000": 0
+    }
+  ],
+  "top5": [
+    38,
+    11,
+    9,
+    21,
+    19
+  ],
+  "content_source": "用户提供豆包总结与作品标题",
+  "metric_source": "2026-10-14抖音主页累计点赞",
+  "independently_watched": false
+}
