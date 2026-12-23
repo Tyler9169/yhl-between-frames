@@ -216,14 +216,35 @@
  .caseView .sequence .next:hover .panorama img{scale:1.04}
 }
 @media(min-width:801px){
- /* Keep the vertical clip at its natural ratio, backed by the edition artwork. */
- .caseView .bin .caseHero,.caseView .next.to-bin .panorama{background:linear-gradient(90deg,#0b1118cc,#0a172c22),url(assets/frames/edition-1.jpg) center 44%/cover}
- .caseView .next.to-bin .panorama img{display:none}
- .caseView .next.to-bin.rolling .panorama:after,.caseView .sequence .next.to-bin.rolling .panorama:after,.caseView .bin .caseHero:after{background:linear-gradient(90deg,#080d18aa,transparent 58%)}
- .caseView .sequence .next.to-bin .panorama video,.caseView .next.to-bin.bridge .panorama video,.caseView .bin .caseHero video{
-   right:16%;width:27%;height:100%;object-position:50% 50%;object-fit:contain;mask-image:none;translate:0 0
+ /* The reel and its control share a single, uncropped portrait frame. */
+ .caseView .bin .caseHero,.caseView .next.to-bin .panorama{
+  --reel:min(32vw,45svh);
+  background:radial-gradient(ellipse at 72% 48%,#103448 0,#081927 34%,#060e16 62%,#060a0d);
  }
- .caseView .sequence .next.to-bin .panorama video{right:16%}
+ .caseView .bin .caseHero{height:calc(91svh - 56px);align-items:center;padding:0 0 4svh 10vw}
+ .caseView .bin .caseHero:after,.caseView .next.to-bin .panorama:after{display:none}
+ .caseView .bin .caseHero canvas{
+  position:absolute;left:0;bottom:-10%;width:100%;height:64%;opacity:.84;pointer-events:none;z-index:-3;
+  mask-image:linear-gradient(90deg,#000,transparent 92%);
+ }
+ .caseView .bin .story small{color:#afcede;letter-spacing:.045em}
+ .caseView .bin .story h2{margin:2.1svh 0 3.1svh;font-size:clamp(50px,min(7.35vw,12svh),178px);letter-spacing:-.055em}
+ .caseView .bin .story :is(a,button){margin:0 2vw 0 0;padding:5px 0 9px}
+ .caseView .bin .caseHero video,.caseView .next.to-bin.bridge .panorama video{
+  right:13%;width:var(--reel);height:100%;object-position:center;object-fit:contain;mask-image:none;translate:none
+ }
+ .caseView .bin .freeze{
+  bottom:max(0px,calc((100% - var(--reel) * 512 / 290) / 2));
+  right:calc(13% + max(0px,(var(--reel) - (91svh - 56px) * 290 / 512) / 2));
+  background:linear-gradient(135deg,transparent,#000a);padding:16px;font-size:13px;color:#fff;
+ }
+ .caseView .sequence .next.to-bin .panorama :is(video,img),.caseView .next.to-bin.bridge .panorama img{
+  inset:0 13% 0 auto;width:var(--reel);height:100%;translate:none;object-fit:cover;
+  object-position:50% 41%;mask-image:linear-gradient(90deg,transparent,#000 20%,#000 80%,transparent);
+ }
+ .caseView .bin .sequence{background:#060b10}
+ .caseView .bin .films .still img{object-fit:contain}
+ body:not(.paused) .caseView .bin .films .watch:is(:hover,:focus-visible) img{scale:1;filter:brightness(1.1)}
  .caseView .films .watch:is(:hover,:focus-visible) img{transform-origin:center center}
  .caseView .films .watch .still img{inset:0;display:block}
 }

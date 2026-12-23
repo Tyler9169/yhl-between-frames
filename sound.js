@@ -37,5 +37,5 @@ document.addEventListener('click',e=>{
 const pauseButton=$('#pause');
 if(location.protocol==='file:'){
  const offline=document.createElement('script');offline.src='offline-field.js';document.head.append(offline)
-}else import('./field.js?v=blue3').catch(still);
+}else import('./field.js?v=points4').catch(still);
 let lastTick=0;

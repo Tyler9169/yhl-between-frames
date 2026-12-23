@@ -35,15 +35,21 @@
    const w=canvas.width,h=canvas.height;
    ctx.clearRect(0,0,w,h);ctx.save();ctx.scale(w/1000,h/600);
    ctx.globalCompositeOperation='lighter';
-   for(let j=0;j<3;j++){
-    const phase=t+j*1.93;
-    ctx.strokeStyle=['#479aff','#a8dcff','#4bffe4'][j];
-    for(let n=0;n<54;n++){
-     const f=n/53-.5,dy=f*175;
-     ctx.lineWidth=.82;ctx.globalAlpha=.19+.34*Math.pow(Math.cos(f*3.1),4);
-     ctx.beginPath();ctx.moveTo(-20,470+dy+30*Math.sin(phase));
-     ctx.bezierCurveTo(300,520+dy,390,70+Math.sin(phase)*280+dy*2,610,285+Math.cos(phase)*106+offset*152+dy*.48);
-     ctx.bezierCurveTo(820,475+Math.sin(phase+f)*240-dy*3,845,50+dy*2,1050,215+Math.sin(phase+f)*130+dy*1.4);ctx.stroke()
+   // Independent luminous grains along a travelling sound envelope.
+   for(let j=0;j<4;j++){
+    const phase=t+j*.64;
+    ctx.fillStyle=['#257dff','#389aff','#3ff6de','#cffcff'][j];
+    ctx.globalAlpha=[.54,.65,.68,.9][j];
+    const count=j===3?1380:3000;
+    for(let n=0;n<count;n++){
+     const u=(n*.61803399+t*(.043+j*.007))%1;
+     const seed=Math.sin(n*8.041+j*52),depth=Math.sin(n*.76+j);
+     const x=u*1000;
+     const swell=Math.sin(7*u+phase);
+     const y=322+102*swell+58*Math.cos(u*12-t+phase*.24)+offset*130+
+       seed*depth*(j===3?8:19+57*swell*swell);
+     const size=.95+1.28*depth*depth+(n%29===0?1.3:0);
+     ctx.fillRect(x,y,size,size)
     }
    }
    ctx.restore();if(!reduce())raf=requestAnimationFrame(paint)

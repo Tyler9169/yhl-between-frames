@@ -47,13 +47,21 @@ if(document.hidden)document.addEventListener('visibilitychange',beginIfVisible,{
 if(noMotion()||location.hash||scrollY>8)complete();
 // Navigation stays available even on a slow connection.
 setTimeout(()=>{if(!ready)complete()},3200);
+const binPicks=[];
+for(const [original,release] of window.binReleases){
+ const work=library.find(w=>w.project==='bin'&&w.url===original);
+ if(!work)continue;
+ Object.assign(work,release);
+ posters[release.url]=release.cover;
+ binPicks.push(work)
+}
 const allFor=k=>library.filter(w=>w.project===k);
 const feature={
  gaohan:[1,4,0].map(i=>allFor('gaohan')[i]),
- bin:[11,19,10].map(i=>allFor('bin')[i])
+ bin:binPicks
 };
 // Same releases, full-size art from their corresponding channel uploads.
-const frames={gaohan:['BV1DgCCB2E5i','BV1vp2JBwES4','BV18R2uB8EUv'],bin:['BV1EWh1zpEmg','BV1sjgJzzEBq','BV1tAabzdESB']};
+const frames={gaohan:['BV1DgCCB2E5i','BV1vp2JBwES4','BV18R2uB8EUv']};
 for(const key of Object.keys(frames))feature[key].forEach((work,i)=>posters[work.url]='assets/frames/'+frames[key][i]+'.jpg');
 const bios=['AI 内容运营','美食现场','直播问答'];
 
@@ -75,7 +83,7 @@ function nextScene(key){
  if(key==='intuition'){
   const c=document.createElement('canvas');c.width=1350;c.height=540;media.append(c);stop=paintStreams(c)
  }else{
-  media.append(image(covers[keys.indexOf(key)]));
+  media.append(image(key==='bin'?'reels/bin.jpg':covers[keys.indexOf(key)]));
   if(innerWidth>800&&!noMotion()){
    const film=document.createElement('video');
    film.muted=true;film.loop=true;film.playsInline=true;film.preload='metadata';
@@ -119,7 +127,7 @@ function nextScene(key){
   gsap.set(sheet.querySelectorAll('.jumpLabel,i'),{y:lift});
   gsap.set(sheet.firstChild,{top:rect.top-12,bottom:innerHeight-rect.bottom-12});
   if(reel){
-   const frame=key==='gaohan'?{objectPosition:'55% 50%'}:{width:'27%',right:'16%',objectPosition:'50% 50%'};
+   const frame=key==='gaohan'?{objectPosition:'55% 50%'}:{width:'min(32vw,45svh)',right:'13%',objectPosition:'50% 50%'};
    gsap.to(reel,{...frame,duration:.54,ease:'power3.inOut'})
   }
   gsap.timeline({onComplete:()=>sheet.remove()})
@@ -160,13 +168,18 @@ function showProject(key){
  still.onclick=()=>{if(v.paused)v.play().catch(()=>{});else v.pause()};
  v.onplay=()=>still.textContent='暂停片段';v.onpause=()=>still.textContent='播放片段';
  still.textContent='播放片段';
+ let stopFlow=()=>{};
+ if(key==='bin'&&innerWidth>800){
+  const flow=node('canvas','');flow.width=1680;flow.height=580;flow.setAttribute('aria-hidden','true');
+  hero.append(flow);stopFlow=paintStreams(flow)
+ }
  hero.append(v,copy,still);
  const films=node('section','');films.className='films';
  const labels=key==='gaohan'?['煎鱼的 12 个细节','给 92 岁的师傅做小笼包','用边角料做 XO 酱']:['深读《孙子兵法》','泰戈尔《飞鸟集》','去云南寻找爱情'];
  feature[key].forEach((w,n)=>{
   const a=link(w);a.className='watch';
   const art=node('div','');art.className='still';
-  const src=key==='bin'?'assets/frames/edition-'+n+'.jpg':posters[w.url];
+  const src=w.cover||posters[w.url];
   art.append(image(src,labels[n]));
   a.setAttribute('aria-label',labels[n]+'，在'+w.platform+'播放原片');a.title=w.title;const caption=node('div','');caption.className='caption';caption.append(node('strong',labels[n]),node('small',w.platform+' ↗'));a.append(art,caption);films.append(a)
  });
@@ -193,7 +206,7 @@ function showProject(key){
  }
  panel.onscroll=updateReel;
  dialog.style.setProperty('--read',0);
- cleanup=()=>{watch.disconnect();v.pause();panel.onscroll=null};
+ cleanup=()=>{stopFlow();watch.disconnect();v.pause();panel.onscroll=null};
  sequence.append(nextScene(next));
 }
 let cleanup=()=>{};
@@ -335,7 +348,7 @@ const outro=new IntersectionObserver(([entry])=>{
 },{threshold:.96});
 outro.observe($('#about'));
 if(location.hash==='#archive')openPanel('search');
-if(location.hash==='#intuition')openPanel('intuition');
+if(keys.includes(location.hash.slice(1)))openPanel(location.hash.slice(1));
 if(location.hash==='#tools'||location.hash==='#work')openPanel('tools');
 
 addEventListener('keydown',e=>{if(e.key==='Tab')document.body.classList.add('keysUsed')},true);

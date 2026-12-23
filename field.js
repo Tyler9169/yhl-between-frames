@@ -74,12 +74,10 @@ function createPortrait(world,raw){
  float b=band*.63;
  float curve=.32*sin(x*2.7+tm*.76+b)+.13*cos(x*5.-tm*.93+b);
  vec3 wave=vec3(x,curve+.18+f*.085+.22*k*cos(x*4.+b+tm),k*.8);
- float phi=a+tm*.32;
- float radius=.69+.12*sin(a*3.+tm+b)+k*.18;
- vec3 ring=vec3(cos(phi)*radius,sin(phi)*radius,.26*sin(a*4.+b+tm)+f*.18);
- ring.yz=rot(.64+.55*sin(tm*.44))*ring.yz;
- ring.xy=rot(tm*.16+.55)*ring.xy;ring.y+=.18;
- p=p*weights.x+wave*weights.y+ring*weights.z;
+ vec3 initials=vec3(letter*1.13, .12*k);
+ initials.xz=rot(.25*sin(tm*.66)+turn.x*.42)*initials.xz;
+ initials.y+=.16+.018*sin(6.*letter.x+tm);
+ p=p*weights.x+wave*weights.y+initials*weights.z;
  color=mix(mix(blue,cyan,.5+.5*cos(b+tm*.38)),color,weights.x);
  density=mix(.39+.31*r.y,density,weights.x);
  float dust=0.;
@@ -134,12 +132,32 @@ function createPortrait(world,raw){
  gl_FragColor=vec4(ink.rgb,ink.a*(1.-smoothstep(.0,1.,d)));}`});
  const cloud=new T.Points(geo,material);cloud.frustumCulled=false;cloud.renderOrder=9;world.add(cloud);
 
+ // Share the portrait buffer and shaders, with a separate draw range per panel.
+ function makePanel(wave){
+  const surface=new T.WebGLRenderTarget(960,720,{depthBuffer:false});
+  const scene=new T.Scene(),geometry=new T.BufferGeometry();
+  for(const [name,attr] of Object.entries(geo.attributes))geometry.setAttribute(name,attr);
+  geometry.setDrawRange(0,wave?32000:buffer.count);
+  const panelUniforms={...u,phase:{value:2.4},travel:{value:0},scroll:{value:0},
+   origin:{value:V(0,wave?-.17:-.19)},scale:{value:V(.75,1)},size:{value:wave?1.76:1.58},
+   weights:{value:new T.Vector3(+!wave,+wave,0)},turn:{value:V(0,0)},cursor:{value:V(9,9)},scatter:{value:0}};
+  const points=new T.Points(geometry,new T.ShaderMaterial({
+   vertexShader:material.vertexShader,fragmentShader:material.fragmentShader,uniforms:panelUniforms,
+   transparent:true,depthTest:false,depthWrite:false,blending:T.AdditiveBlending
+  }));
+  points.frustumCulled=false;scene.add(points);
+  return {texture:surface.texture,draw(renderer,camera,mouse){
+   panelUniforms.turn.value.copy(mouse);
+   renderer.setRenderTarget(surface);renderer.render(scene,camera);renderer.setRenderTarget(null)
+  }}
+ }
+ const bust=makePanel(false),pulse=makePanel(true);
  let budget=95000;
  const button=$('#morph'),point=V(9,9),eyes=V(0,0);
  let mode=0,morph;
  function change(){
   mode=(mode+1)%3;
-  button.setAttribute('aria-label','切换粒子形态，当前为'+['人像','声波','星环'][mode]);
+  button.setAttribute('aria-label','切换粒子形态，当前为'+['人像','声波','YHL'][mode]);
   const end={x:+(mode===0),y:+(mode===1),z:+(mode===2)};
   morph?.kill();
   morph=gsap.timeline().to(u.scatter,{value:.31,duration:.42,ease:'power2.inOut'})
@@ -149,6 +167,7 @@ function createPortrait(world,raw){
  }
  button.onclick=change;
  return {
+  bust,pulse,
   resize(w,h,ratio){
    const mobile=w<=760,unit=mobile?Math.min(w*.48,h*.29):Math.min(w*.31,h*.52);
    u.size.value=ratio*Math.max(1.06,unit/258);
@@ -157,13 +176,13 @@ function createPortrait(world,raw){
    budget=mobile?57000:95000
   },
   update(time,dt,travel,target,hover,stopped){
+   u.time.value=time;
    cloud.visible=true;
    u.travel.value=travel;
    geo.setDrawRange(0,travel<.98?budget:9300);
    button.hidden=stopped||travel>.18;
    if(travel>=.98)return;
    if(stopped)morph?.progress(1);
-   u.time.value=time;
    u.scroll.value=T.MathUtils.smoothstep(travel,0,.98);
    eyes.copy(target).multiplyScalar(2);
    if(hover)point.copy(eyes).sub(u.origin.value).divide(u.scale.value);
@@ -188,8 +207,9 @@ async function setup(){
   return r.arrayBuffer()
  });
  // Gallery media can finish decoding while the logo is assembling.
- const urls=['assets/travel-01.webp',...covers,'assets/travel-02.webp','assets/travel-03.webp'];
+ const urls=[null,null,covers[1],covers[2],'assets/travel-02.webp'];
  const images=urls.map(url=>{
+  if(!url)return null;
   const image=new Image();
   image.src=window.localMedia?.[url]||url;
   return image
@@ -239,7 +259,7 @@ async function setup(){
   vec2 uv=st-.5;
   float m=panelRatio/aspect;
   uv*=vec2(min(m,1.),min(1./m,1.));
-  float y=idx==0.?mix(.646,.52,small):(idx==2.||idx==3.?1.:.55);
+  float y=idx==2.||idx==3.?1.:.55;
   uv+=vec2(.5,clamp(y,.5*min(1.,1./m),1.-.5*min(1.,1./m)));
   vec2 delta=screenUV-mouse;delta.x*=ratio;
   float d=length(delta);
@@ -249,33 +269,22 @@ async function setup(){
   uv+=delta*lens*.23;
   uv+=delta*rad*.065*power;
   uv=(uv-.5)*.969+.5+mouse*.014;
-  if(idx==0.)uv=mix(vec2(.5,.66),uv,1.-(.033+.013*sin(time*.65))*(1.-blend));
+
   if(idx==4.){
    vec2 scale=vec2(min(1.,m),min(1.,1./m));
    uv=(st-.5)*scale+vec2(.5,.5+.07*(1.-scale.y));
   }
   vec4 pic=texture2D(img,uv);
   vec3 col=mix(vec3(.19,.2,.195),pic.rgb,pic.a);
-  if(idx==0.){
-    col=pow(col,vec3(.96,.985,1.02));
-    col+=vec3(.12,.07,.035)*rad*power;
-    col.r=mix(col.r,texture2D(img,uv+delta*.048).r,lens);
-  }
-  if(idx==1.){
+  if(idx<=1.){
    vec2 q=(st-.5)*vec2(panelRatio,1.);
-   float t=time*.52+mouse.x*.76; q.y-=mouse.y*.18*power;
-   col=vec3(.018,.044,.067);
-   for(int j=0;j<3;j++){
-    float z=float(j)*.38;
-    float h=q.y+.18*sin(q.x*4.+t+z)+.09*cos(q.x*6.-t*1.5+z*3.);
-    float thickness=.016+.17*pow(.5+.5*sin(q.x*6.-t+z),2.);
-    float v=h/thickness;
-    float thread=pow(.5+.5*cos(v*55.+z*12.+q.x*4.),6.);
-    float light=exp(-abs(v)*1.6);
-    vec3 ink=mix(vec3(.08,.34,1.),vec3(.25,.98,.91),.5+.5*sin(q.x*5.+t+z));
-    float glint=pow(.5+.5*cos(q.x*9.+z*12.-t*3.+v*.7),10.);
-    col+=ink*light*(.32+thread*(1.4+glint*1.6));
-   }
+   vec2 pt=q*vec2(.75,1.)+.5;
+   if(idx<0.)pt=vec2(1.-pt.x,1.-pt.y);
+   pt+=mouse*.015+delta*rad*.075*power;
+   float inside=1.-smoothstep(.485,.5,abs(pt.x-.5));
+   vec3 dots=texture2D(img,pt).rgb;
+   col=vec3(.012,.033,.063)+vec3(.012,.087,.127)*exp(-dot(q,q)*5.);
+   col+=dots*inside*(1.44+rad*power*.55);
   }
   if(dissolve>.001){
    float cr=panelRatio/clipRatio;
@@ -288,36 +297,40 @@ async function setup(){
   float grit=fract(52.982*fract(dot(gl_FragCoord.xy,vec2(.06711,.00584))));
   gl_FragColor=vec4(col+(grit-.5)*.033,1.)*smoothstep(.22,.84,travel);
  }`;
- const films=['aipo','noodles','bin'].map(name=>{
+ const films=[null,'noodles','bin'].map(name=>{
+  if(!name)return null;
   const video=document.createElement('video'),url='reels/'+name+'.mp4';
   video.muted=true;video.loop=true;video.playsInline=true;video.preload='metadata';
   video.src=window.localMedia?.[url]||url;
   return video
  });
- const movieTextures=films.map(video=>new T.VideoTexture(video));
+ const movieTextures=films.map(video=>video&&new T.VideoTexture(video));
  let playing=-1,settled=0,lastAim=-1;
  function selectFilm(index){
   if(index===playing)return;
-  films.forEach((v,i)=>{if(i===index)v.play().catch(()=>{});else v.pause()});
+  films.forEach((v,i)=>{if(!v)return;if(i===index)v.play().catch(()=>{});else v.pause()});
   playing=index
  }
  document.addEventListener('visibilitychange',()=>{if(document.hidden)selectFilm(-1)});
  new MutationObserver(()=>{if(dialog.open)selectFilm(-1)}).observe(dialog,{attributes:true,attributeFilter:['open']});
+ const portrait=createPortrait(world,new Float32Array(bytes));
  const planes=[];
  for(let i=-1;i<=4;i++){
-  const k=i<0?5:i;
+  const k=i<0?1:i;
   const mat=new T.ShaderMaterial({uniforms:{...u,dissolve:{value:0},clipRatio:{value:i===3?290/512:16/9},clip:{value:movieTextures[i-1]||photos[k]},img:{value:photos[k]},idx:{value:i},aspect:{value:1}},vertexShader,fragmentShader,depthTest:false,depthWrite:false});
   const upload=()=>{
    photos[k].image=images[k];photos[k].needsUpdate=true;
    mat.uniforms.aspect.value=images[k].naturalWidth/images[k].naturalHeight;
    start()
   };
-  images[k].decode().then(upload).catch(()=>{
+  if(i<=1){
+   mat.uniforms.img.value=i===0?portrait.bust.texture:portrait.pulse.texture;
+   mat.uniforms.aspect.value=4/3;
+  }else images[k].decode().then(upload).catch(()=>{
    images[k].onload=upload;images[k].src='assets/blue-portrait.jpg'
   });
   const mesh=new T.Mesh(grid,mat);mesh.frustumCulled=false;world.add(mesh);planes.push(mesh)
  }
- const portrait=createPortrait(world,new Float32Array(bytes));
  const morphButton=$('#morph');
  let stopped=motion.matches,active=true,frame=0,last=0,t=0,progress=0,down=null,hover=false,current=-1;
  const target=new T.Vector2(),pause=$('#pause'),info=$('.info'),focus=$('#focusProject');
@@ -372,7 +385,7 @@ async function setup(){
   const over=hover&&hovered>=0&&hovered<=2&&Math.abs(target.y)<.26;
   const cursor=progress<=1?(!morphButton.hidden&&Math.abs(target.x-.2)<.18&&Math.abs(target.y)<.37?'pointer':'crosshair'):progress>=3.55?'auto':down?.moved?'grabbing':over?'pointer':'grab';
   if(canvas.style.cursor!==cursor)canvas.style.cursor=cursor;
-  const aim=locked&&over?hovered:-1;
+  const aim=locked&&over&&hovered>0?hovered:-1;
   if(aim!==lastAim){lastAim=aim;settled=0}
   settled=aim>=0?settled+dt:0;
   selectFilm(settled>.36?aim:-1);
@@ -387,6 +400,8 @@ async function setup(){
    lastPortrait=amount;screen.style.setProperty('--portrait',amount)
   }
   planes.forEach((p,i)=>p.visible=progress>.22&&!!p.material.uniforms.img.value.image&&Math.abs(i-1-Math.max(0,progress-.5))<2.25);
+  if(planes[1].visible)portrait.bust.draw(renderer,cam,u.mouse.value);
+  if(planes[2].visible||planes[0].visible)portrait.pulse.draw(renderer,cam,u.mouse.value);
   renderer.render(world,cam);
   if(!stopped)start()
  }
