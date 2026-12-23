@@ -166,8 +166,10 @@ function showProject(key){
  copy.append(node('small',p.role+'　/　'+p.dates),node('h2',p.name),browse,more);
  const still=node('button','暂停片段');still.className='freeze';
  still.onclick=()=>{if(v.paused)v.play().catch(()=>{});else v.pause()};
- v.onplay=()=>still.textContent='暂停片段';v.onpause=()=>still.textContent='播放片段';
- still.textContent='播放片段';
+ // The transition can hand over a reel that already fired its play event.
+ const syncPlayback=()=>still.textContent=v.paused?'播放片段':'暂停片段';
+ v.onplay=v.onpause=syncPlayback;
+ syncPlayback();
  let stopFlow=()=>{};
  if(key==='bin'&&innerWidth>800){
   const flow=node('canvas','');flow.width=1680;flow.height=580;flow.setAttribute('aria-hidden','true');
