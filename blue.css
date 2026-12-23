@@ -1,0 +1,55 @@
+/* Observe Create — keep the cyan palette local to the portrait. */
+.screen{background:#060a0d;--mint:#77ffe3}
+.screen:before{content:"";position:absolute;inset:0;background:radial-gradient(ellipse 44% 62% at 70% 48%,#0a303e,#071520 46%,transparent 96%);opacity:var(--portrait,1)}
+.screen .image{background:#060a0d url(assets/blue-portrait.jpg) 70% center/cover;filter:none}
+body .screen:after,body.longTake .screen:after{opacity:calc((1 - var(--portrait,1)) * (1 - var(--arrival,0)))}
+.blueLead{position:absolute;left:6vw;top:49%;translate:0 -50%;pointer-events:none;color:#f4f6f4;z-index:2}
+.blueLead .by{display:flex;align-items:center;font:12px/1.6 "SF Mono",Menlo,monospace;letter-spacing:.06em}
+.blueLead .by b{width:7px;height:7px;border-radius:50%;background:var(--mint);box-shadow:0 0 13px #64ffdf99;margin-right:13px}
+.blueLead h1{font:400 clamp(64px,min(11.95vw,19svh),240px)/1 A;letter-spacing:-.014em;margin:3.4svh 0}
+.blueLead h1 span{display:block;overflow:hidden;padding:.05em .06em .045em 0;margin:-.055em 0}
+.blueLead h1 i,.blueLead h1 em{display:inline-block;font-style:normal;color:inherit}
+.blueLead h1 i{pointer-events:auto;transition:color .28s,translate .32s}
+.blueLead h1 em,.blueLead h1 i:hover,.screen .downCue:hover{color:var(--mint)}
+.blueLead p{font-size:clamp(18px,1.52vw,28px);letter-spacing:.035em}
+.blueLead .role{margin-top:14px;color:#a2b2b9;font-size:14px}
+#morph{position:absolute;left:52%;width:36%;top:13%;height:74%;border-radius:48%;pointer-events:none}
+#morph:focus-visible{outline-color:var(--mint)}
+@media(prefers-reduced-motion:no-preference){.blueLead h1 i:hover{translate:0 -.04em}}
+@media(max-width:760px){
+ .blueLead{top:13%;translate:none}
+ .blueLead h1{font-size:min(18vw,10svh);margin:2svh 0}
+ .blueLead .by,.blueLead .role{font-size:11px}
+ .blueLead p{font-size:14px}
+ .blueLead .role{margin-top:6px}
+ #morph{left:21%;width:64%;top:45%;height:50%}
+}
+
+/* The masthead, the gallery and the project overlays share one cool accent. */
+:root{--l:#77ffe3;--tone:var(--l);--paper:#f2f8fc;--ink:#08121c;--g:#a7b9c4;color:var(--paper);background:#060a0d;color-scheme:dark}
+#opening{background:#060a0d;color:#77ffe3}
+#opening .thread{
+ display:block;position:static;width:min(74vw,1050px);height:6px;
+ background:radial-gradient(circle,#9ef9ff 1px,transparent 1.5px) 0 0/6px 6px;
+ mask-image:linear-gradient(90deg,transparent,#000,transparent);
+}
+@media(prefers-reduced-motion:no-preference){
+ #opening .thread{animation:incoming 1.4s ease-in-out infinite alternate}
+ @keyframes incoming{from{opacity:.38;transform:scaleX(.25)}to{opacity:1;transform:scaleX(1)}}
+}
+body.forming #opening{background:none}
+body.forming #opening .thread{display:none}
+#skip{mix-blend-mode:normal;color:#bfe4ef}
+#skip:hover{color:var(--l)}
+.screen .info small,.screen .dragCue{color:#c7dde9}
+.screen .downCue,header{color:#f2f8fc}
+body .screen:after{background:linear-gradient(transparent 57%,#020a1580)}
+dialog:is(.menu,.tools,.caseView,.film,.search,.contact),.search .rail,.caseView .next.bridge{background-color:#070e16;color:var(--paper)}
+.bar{color:#e9f3fb}
+.caseView .caseGrid{--accent:var(--tone)}
+#about .autograph{color:#80f9ec}
+#about .signoff button:hover,.contactBody #wx u,.search .catalog a:hover,.search .rail button:hover,.notes:hover{color:var(--tone)}
+#about .signoff p{color:#dcebf3}
+#about .backTop:hover{color:var(--tone)}
+.caseView .wild .streamNav button[aria-pressed=true],.search .catalog .streamNav button[aria-pressed=true]{border-color:var(--tone)}
+.caseView .wild .streamNav button[aria-pressed=true] span,.catalog .streamNav button[aria-pressed=true] span,.caseView .watch:is(:hover,:focus-visible) .caption small{color:var(--tone)}

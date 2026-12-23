@@ -1,13 +1,13 @@
 @font-face{font-family:Mark;src:url(assets/fonts/anton-regular.ttf)}
 @media(min-width:801px){
- html:root,body{--ink:#f4f1ea;--paper:#0d0e10;--accent:#ff7647;--rule:#ffffff26;--muted:#bab9b6;--lime:#ff805a}
- body[data-native-case],body.experience-overview,body.notesPage{background:#0d0e10;color:#f4f1ea}
- body .site-nav,body .site-header{background:#0d0e10f5;color:#f4f1ea}
+ html:root,body{--ink:#f2f8fc;--paper:#070e16;--accent:#77ffe3;--rule:#ffffff26;--muted:#b6c6d1;--lime:#73e6fb}
+ body[data-native-case],body.experience-overview,body.notesPage{background:#070e16;color:#f2f8fc}
+ body .site-nav,body .site-header{background:#070e16f5;color:#f2f8fc}
  body .case-brand,body .site-nav>a:first-child{font:italic 27px Mark,sans-serif;letter-spacing:-.04em}
  .case-brand span,.notesPage .crumb,.notesPage .hero-kicker,.notesPage .image-caption{display:none}
  .notesPage .handbook-hero{grid-template-columns:.85fr 1.35fr;gap:3vw}
  .notesPage .handbook-hero h1 span{color:var(--ink);font-weight:500;letter-spacing:-.06em}
- .notesPage .handbook-hero h1 span+span{font:italic 6vw/1.2 Mark;color:#ff7145}
+ .notesPage .handbook-hero h1 span+span{font:italic 6vw/1.2 Mark;color:#77ffe3}
  .notesPage .handbook-hero p{font-size:18px}
  .notesPage .handbook-hero img{height:74svh;aspect-ratio:auto;border-radius:0;object-position:50% 44%}
  .notesPage .story-section{padding:5vw 0}
@@ -25,7 +25,7 @@
  body .record-section .record-item{gap:4vw;align-items:center;padding:3vw 0}
  body .record-section .record-item:nth-of-type(even) figure{order:2}
  body .record-section .record-item h3{font-size:clamp(24px,2.1vw,46px);font-weight:500;letter-spacing:-.04em}
- body .record-section .record-numbers dd{color:#ff895d}
+ body .record-section .record-numbers dd{color:#7de6ff}
  .record-item figure,.profile-media .profile-snapshot{overflow:hidden}
  .record-item figure img,.experience-entry img,.profile-media img{transition:scale .7s cubic-bezier(.18,.8,.24,1)}
  .record-item figure:hover img,.profile-media a:hover img{scale:1.035}
@@ -80,7 +80,7 @@
  body.experience-overview .experience-entry img{mask-image:linear-gradient(90deg,transparent,#0002 38%,#000 71%,#0009)}
 }
 @media(min-width:801px){
- body.notesPage .case-end,body[data-native-case] .record-next{background-color:#0d0e10}
+ body.notesPage .case-end,body[data-native-case] .record-next{background-color:#070e16}
  body.notesPage .case-end a{min-height:23svh;align-items:center}
  .notesPage .handbook-list article:before{aspect-ratio:1.6}
  body[data-native-case] .record-section .record-item h3,.notesPage .story-section h2{line-height:1.28;letter-spacing:-.035em}
@@ -93,7 +93,7 @@
  @media(prefers-reduced-motion:no-preference){
   body.experience-overview .experience-entry :is(h2,b),.notesPage .read-source{transition:translate .46s cubic-bezier(.2,.76,.2,1),color .22s}
   body.experience-overview .experience-entry:is(:hover,:focus-visible) h2{translate:.5vw 0}
-  body.experience-overview .experience-entry:is(:hover,:focus-visible) b,.notesPage .read-source:is(:hover,:focus-visible){translate:4px -3px;color:#ff805a}
+  body.experience-overview .experience-entry:is(:hover,:focus-visible) b,.notesPage .read-source:is(:hover,:focus-visible){translate:4px -3px;color:#73e6fb}
   body.experience-overview .experience-entry img{transition:scale .72s cubic-bezier(.22,.75,.2,1),filter .4s}
   .notesPage .handbook-list article:before{transition:filter .45s}
   .notesPage .handbook-list:has(article:hover) article:not(:hover):before{filter:brightness(.72)}

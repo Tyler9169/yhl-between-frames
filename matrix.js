@@ -37,7 +37,7 @@
    ctx.globalCompositeOperation='lighter';
    for(let j=0;j<3;j++){
     const phase=t+j*1.93;
-    ctx.strokeStyle=['#479aff','#a8dcff','#ff8058'][j];
+    ctx.strokeStyle=['#479aff','#a8dcff','#4bffe4'][j];
     for(let n=0;n<54;n++){
      const f=n/53-.5,dy=f*175;
      ctx.lineWidth=.82;ctx.globalAlpha=.19+.34*Math.pow(Math.cos(f*3.1),4);

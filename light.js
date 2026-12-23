@@ -7,35 +7,46 @@ const covers=['assets/intuition/breaker-clean.png','research/gaohan/portrait/gao
 const noMotion=()=>motion.matches||document.body.classList.contains('paused');
 const artwork=['assets/travel-03.webp','research/gaohan/portrait/gaohan-user-selected.png','assets/creator-portraits/bin-upperbody-ai.png','assets/travel-01.webp','assets/edition1218/studio.png','assets/travel-02.webp','assets/travel-01.webp'];
 const image=(src,alt='')=>Object.assign(new Image(),{src,alt});
+// Keep the headline accessible as a phrase while animating each glyph.
+for(const line of document.querySelectorAll('.blueLead h1 span')){
+ const run=line.firstChild;
+ run.replaceWith(...Array.from(run.data,letter=>node('i',letter)));
+}
 let intro,ready=false;
-function complete(){document.body.classList.remove('boot');$('#opening').hidden=true;$('#skip').hidden=true}
+const openingPhase={value:2.4};
+function complete(){
+ openingPhase.value=2.4;
+ document.body.classList.remove('boot','forming');
+ $('#opening').hidden=true;$('#skip').hidden=true
+}
 function skip(){intro?.progress(1,true);complete()}
 function playIntro(){
  if(noMotion()||location.hash&&location.hash!=='#home'||scrollY>8){complete();return}
- window.dispatchEvent(new Event('yhl-replay'));document.body.classList.add('boot');$('#opening').hidden=false;$('#skip').hidden=false;
+ if(!ready)return;
+ intro?.kill();
+ window.dispatchEvent(new Event('yhl-replay'));
+ document.body.classList.add('boot','forming');$('#opening').hidden=false;$('#skip').hidden=false;
  intro=gsap.timeline({onComplete:complete});
- intro.fromTo('#opening',{autoAlpha:1},{autoAlpha:1,duration:.02})
- .fromTo('.cut i',{scaleY:0,yPercent:i=>i%2?65:-65},{scaleY:1,yPercent:0,stagger:.058,duration:.65,ease:'power4.out'},0)
- .fromTo('#opening strong',{yPercent:32,opacity:0,scale:.68},{yPercent:0,opacity:1,scale:1,duration:.65,ease:'expo.out'},.08)
- .fromTo('#opening span',{opacity:0},{opacity:1,duration:.3},.36)
- .to('.cut i',{scale:1.06,duration:.66,stagger:.03,ease:'power2.inOut'},.57)
- .to('.cut i',{yPercent:i=>i<2?-106:106,duration:.76,stagger:{each:.04,from:'center'},ease:'power3.inOut'},.86)
- .to('#opening span',{opacity:0,duration:.18},1)
- .to('#opening strong',{scale:3,opacity:0,duration:.48,ease:'power3.in'},1.11)
- .fromTo('#opening',{clipPath:'inset(0 0 0 0)'},{clipPath:'inset(50% 0 50% 0)',duration:.75,ease:'power3.inOut'},.93)
- .fromTo('#scene',{scale:1.18},{scale:1,duration:1.55,ease:'power3.out'},1.06)
- .fromTo('.signature path',{strokeDasharray:1,strokeDashoffset:1},{strokeDashoffset:0,duration:.62,stagger:.31,ease:'power2.inOut'},1.49)
- .fromTo('header',{y:-12,opacity:0},{y:0,opacity:1,duration:.5,clearProps:'opacity,transform'},1.72)
+ intro.fromTo(openingPhase,{value:0},{value:2.4,duration:2.4,ease:'none'},0)
+ .fromTo('.blueLead h1 i,.blueLead h1 em',{yPercent:108},{yPercent:0,duration:.72,stagger:.026,ease:'power3.out'},1.19)
+ .fromTo('.blueLead .by,.blueLead p,.blueLead .role',{opacity:0,y:14},{opacity:1,y:0,duration:.58,stagger:.075,ease:'power3.out'},1.48)
+ .fromTo('header,.downCue svg',{y:-10,opacity:0},{y:0,opacity:1,duration:.5,clearProps:'opacity,transform'},1.64)
  .call(()=>window.chime?.(293.66),[],.2).call(()=>window.chime?.(440),[],1.52)
 }
 $('#skip').onclick=skip;
 function replayIntro(){history.replaceState(null,'','#home');window.scrollTo({top:0,behavior:'instant'});playIntro()};
 addEventListener('wheel',()=>{if(document.body.classList.contains('boot'))skip()},{passive:true});
 addEventListener('touchmove',()=>{if(document.body.classList.contains('boot'))skip()},{passive:true});
-window.stageReady=()=>{ready=true};
-function still(){$('#scene').hidden=true;$('#pause').hidden=true;$('.openList').style.visibility='visible';$('#home').style.height='100svh';$('#experience').style.top='0';document.querySelector('nav a').onclick=e=>{e.preventDefault();openPanel('search')};ready=true}
+function beginIfVisible(){
+ if(!document.hidden&&document.body.classList.contains('boot'))playIntro()
+}
+window.stageReady=()=>{ready=true;beginIfVisible()};
+function still(){$('#scene').hidden=true;$('#pause').hidden=true;$('.openList').style.visibility='visible';$('#home').style.height='100svh';$('#experience').style.top='0';document.querySelectorAll('a[href="#experience"]').forEach(a=>a.addEventListener('click',e=>{e.preventDefault();openPanel('search')}));ready=true;complete()}
 setTimeout(()=>{if(!ready&&!$('#scene').getContext('webgl2'))still()},4000);
-if(document.hidden)document.addEventListener('visibilitychange',playIntro,{once:true});else playIntro();
+if(document.hidden)document.addEventListener('visibilitychange',beginIfVisible,{once:true});
+if(noMotion()||location.hash||scrollY>8)complete();
+// Navigation stays available even on a slow connection.
+setTimeout(()=>{if(!ready)complete()},3200);
 const allFor=k=>library.filter(w=>w.project===k);
 const feature={
  gaohan:[1,4,0].map(i=>allFor('gaohan')[i]),
@@ -316,9 +327,7 @@ function endScroll(){
  endShot.style.transform=noMotion()?'none':'translateY('+(-fraction*12)+'%) scale('+(1+fraction*.12)+')';
 }
 addEventListener('scroll',endScroll,{passive:true});endScroll();
-const autograph=$('.signature svg').cloneNode(true);
-autograph.classList.add('autograph');
-$('.signoff').prepend(autograph);
+const autograph=$('.signoff .autograph');
 const outro=new IntersectionObserver(([entry])=>{
  if(entry.isIntersecting&&!noMotion()){
   gsap.fromTo(autograph.querySelectorAll('path'),{strokeDasharray:1,strokeDashoffset:1},{strokeDashoffset:0,stagger:.24,duration:.59,ease:'power2.inOut',overwrite:true});

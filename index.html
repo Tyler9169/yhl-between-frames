@@ -1,10 +1,19 @@
 <!doctype html><html lang="zh-CN"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>叶昊霖 — Between Frames</title>
-<link rel="icon" href="favicon.svg"><link rel="stylesheet" href="ui.css"><link rel="stylesheet" href="light.css">
-<script defer src="vendor/gsap/gsap.min.js"></script><script defer src="clips.js"></script><script defer src="intuition-works-data.js"></script><script defer src="matrix.js"></script><script defer src="light.js"></script><script defer src="sound.js"></script>
-<link rel="stylesheet" href="motion.css"><link rel="stylesheet" href="film.css"><link rel="stylesheet" href="matrix.css"><link rel="stylesheet" href="studio.css"></head><body class="boot">
-<div id="opening" aria-hidden="true"><div class="cut"><i></i><i></i><i></i><i></i><i></i></div><strong>YHL</strong><span>叶昊霖　 /　 BETWEEN FRAMES</span></div>
+<script>
+if(location.protocol!=='file:'){
+ for(const [rel,href,as] of [['preload','portrait-surface.bin','fetch'],['preload','assets/fonts/anton-regular.ttf','font'],['modulepreload','field.js?v=blue3','script']]){
+  const tag=document.createElement('link');
+  Object.assign(tag,{rel,href,as,crossOrigin:'anonymous',fetchPriority:'high'});
+  document.head.append(tag)
+ }
+}
+</script>
+<link rel="icon" href="mark.svg"><link rel="stylesheet" href="ui.css"><link rel="stylesheet" href="light.css">
+<script defer src="vendor/gsap/gsap.min.js"></script><script defer src="clips.js"></script><script defer src="intuition-works-data.js"></script><script defer src="matrix.js?v=cyan"></script><script defer src="light.js?v=blue3"></script><script defer src="sound.js?v=blue3"></script>
+<link rel="stylesheet" href="motion.css"><link rel="stylesheet" href="film.css"><link rel="stylesheet" href="matrix.css"><link rel="stylesheet" href="studio.css?v=cyan"><link rel="stylesheet" href="blue.css?v=3"></head><body class="boot">
+<div id="opening" aria-hidden="true"><span class="thread"></span></div>
 <button id="skip">跳过开场　↗</button>
 <header>
 <a class="brand" href="#home" aria-label="回到主页，位于顶部时重播开场" title="回到顶部 · 重播开场">YHL</a>
@@ -15,14 +24,13 @@
 <div class="screen">
 <div class="image"></div>
 <canvas id="scene" aria-hidden="true"></canvas>
-<h1 class="signature" aria-label="叶昊霖 · Ye Haolin">
-<svg viewBox="0 0 540 166" fill="none" stroke="currentColor" stroke-width="3.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-<g transform="rotate(-5 270 83)">
-<path pathLength="1" d="M9 47 Q64 2 48 51 C19 136 95 38 110 17 C92 58 36 171 15 132 Q8 110 108 77 C144 64 120 49 103 77 Q83 109 145 80"/>
-<path pathLength="1" d="M148 51 Q237 -17 200 37 L151 116 M145 86 Q191 61 277 59 M286 15 Q207 147 249 99 L281 74"/>
-<path pathLength="1" d="M304 74 C295 56 249 102 273 99 Q285 98 307 69 Q279 116 328 78 C306 116 358 93 350 73 C344 61 321 86 363 76 Q388 68 411 31 C429 -3 388 32 370 78 Q354 122 410 71 Q385 121 443 71 L426 101 Q487 43 466 84 Q447 121 530 72 M422 49 l-3 4"/>
-</g></svg></h1>
-<div class="byline">叶昊霖 <span>剪辑与内容运营</span></div>
+<div class="blueLead">
+<div class="by"><b></b>叶昊霖　/　GUANGZHOU, CN</div>
+<h1 aria-label="Observe Create"><span>OBSERVE</span><span>CREATE<em>.</em></span></h1>
+<p>用内容和工具，把想法变成作品</p>
+<div class="role">选题策划　/　视频剪辑　/　AI 应用</div>
+</div>
+<button id="morph" aria-label="切换粒子形态，当前为人像" hidden></button>
 <a class="downCue" href="#experience" aria-label="浏览作品"><svg width="32" height="50" viewBox="0 0 32 50" stroke="currentColor" fill="none" stroke-width="1.6" aria-hidden="true"><path d="M16 3V45M3 32L16 45L29 32"/></svg></a>
 <span class="dragCue" aria-hidden="true"><svg width="34" height="12" viewBox="0 0 34 12" fill="none" stroke="currentColor"><path d="M6 1 1 6l5 5M1 6h32m-5-5 5 5-5 5"/></svg>拖动浏览</span><div class="info"><small>精选项目</small><button id="focusProject">直觉向量 ↗</button></div><button class="openList" data-open="search">全部作品 ↗</button>
 <div class="fallback"></div>
@@ -31,7 +39,12 @@
 </section>
 <section id="about">
 <div class="endShot"><img src="assets/travel-02.webp" alt="叶昊霖站在窗前"></div>
-<div class="signoff"><h2>叶昊霖</h2><p>广州　 /　 视频剪辑与内容运营</p>
+<div class="signoff"><svg class="autograph" viewBox="0 0 540 166" fill="none" stroke="currentColor" stroke-width="3.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+<g transform="rotate(-5 270 83)">
+<path pathLength="1" d="M9 47 Q64 2 48 51 C19 136 95 38 110 17 C92 58 36 171 15 132 Q8 110 108 77 C144 64 120 49 103 77 Q83 109 145 80"/>
+<path pathLength="1" d="M148 51 Q237 -17 200 37 L151 116 M145 86 Q191 61 277 59 M286 15 Q207 147 249 99 L281 74"/>
+<path pathLength="1" d="M304 74 C295 56 249 102 273 99 Q285 98 307 69 Q279 116 328 78 C306 116 358 93 350 73 C344 61 321 86 363 76 Q388 68 411 31 C429 -3 388 32 370 78 Q354 122 410 71 Q385 121 443 71 L426 101 Q487 43 466 84 Q447 121 530 72 M422 49 l-3 4"/>
+</g></svg><h2>叶昊霖</h2><p>广州　 /　 视频剪辑与内容运营</p>
 <button data-open="film">▶　自我介绍</button><button data-open="contact">联系我　↗</button><a class="notes" href="about.html">个人说明书 ↗</a></div>
 <a class="backTop" href="#home" aria-label="回到顶部">↑</a>
 </section></main>
