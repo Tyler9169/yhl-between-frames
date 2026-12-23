@@ -122,7 +122,7 @@ function nextScene(key){
   const bottom=Math.max(0,innerHeight-rect.bottom);
   gsap.set(sheet,{top:0,height:innerHeight,width:rect.width,left:rect.left,clipPath:'inset('+rect.top+'px 0px '+bottom+'px 0px)'});
   const desktop=innerWidth>800;
-  const top=desktop?56:0,end=desktop?innerHeight*.09:0;
+  const top=desktop?panel.getBoundingClientRect().top:0;
   const lift=rect.top+h/2-innerHeight/2;
   gsap.set(sheet.querySelectorAll('.jumpLabel,i'),{y:lift});
   gsap.set(sheet.firstChild,{top:rect.top-12,bottom:innerHeight-rect.bottom-12});
@@ -133,7 +133,7 @@ function nextScene(key){
   gsap.timeline({onComplete:()=>sheet.remove()})
    .to(sheet,{clipPath:'inset(0px 0px 0px 0px)',duration:.54,ease:'power3.inOut'},0)
    .to(sheet.querySelectorAll('.jumpLabel,i'),{opacity:0,duration:.15},0)
-   .to(sheet.firstChild,{top,bottom:end,x:0,y:0,duration:.54,ease:'power3.inOut'},0)
+   .to(sheet.firstChild,{top,bottom:0,x:0,y:0,duration:.54,ease:'power3.inOut'},0)
    .call(()=>{
     if(!sheet.isConnected||!dialog.open)return;
     if(reel){

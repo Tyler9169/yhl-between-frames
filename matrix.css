@@ -94,6 +94,8 @@ body[data-native-case=intuition] .case-cover{min-height:0;height:auto}
  .endShot img{will-change:transform}
 }
 body:not(.keysUsed) header :focus-visible{outline:none}
+dialog .bar #close:focus{outline:none}
+body.keysUsed dialog .bar #close:focus{color:var(--l);text-decoration:underline 2px;text-underline-offset:.4em}
 #about .signoff button{min-height:44px}
 #about .backTop{line-height:1}
 .wild .screenShot img{aspect-ratio:auto;max-height:56vh;object-fit:contain;object-position:left top}
@@ -130,8 +132,9 @@ body:not(.keysUsed) header :focus-visible{outline:none}
 /* Desktop project transitions */
 @media(min-width:801px){
  .caseView #inside{scrollbar-width:thin;scrollbar-color:#ffffff40 transparent}
- dialog.caseView .bar{height:56px;background:#0c0d0f}
- dialog.caseView #inside{height:calc(100svh - 56px)}
+ dialog.caseView{--case-bar:56px;--case-height:calc(100svh - var(--case-bar))}
+ dialog.caseView .bar{height:var(--case-bar);background:#0c0d0f}
+ dialog.caseView #inside{height:var(--case-height)}
  .caseView .bar:after{background:#ebebdf}
  .caseView .wild,.caseView .caseGrid{background:#0c0d0f;--space:var(--pad)}
  .caseView .cutStudy{padding:clamp(24px,4svh,56px) 0;grid-template-columns:38% 1fr;gap:5vw;border-top:1px solid #ffffff21}
@@ -144,7 +147,7 @@ body:not(.keysUsed) header :focus-visible{outline:none}
  .caseView .timeline button{padding:12px 0;font-size:13px}
  .caseView .business{padding:3.8vw 0;border-bottom:1px solid #fff2}
  .caseView .business h2{font-size:4.3vw}
- .caseView .caseHero,.caseView .wildHero{min-height:0;height:calc(91svh - 56px)}
+ .caseView .caseHero,.caseView .wildHero{min-height:0;height:var(--case-height)}
  .caseView .story h2,.caseView .wildHero h1{font-size:6.5vw;font-weight:500;letter-spacing:-.065em}
  .caseView .story h2{margin:16px 0}
  .caseView .story :is(.jump,a){margin-top:12px}
